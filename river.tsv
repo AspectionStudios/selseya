@@ -1,0 +1,78 @@
+01 · A place at the table	A	Ti{H02:L} pom toma{H02:R}?	Have you eaten any bread?
+01 · A place at the table	B	Ne.	No.
+01 · A place at the table	A	Mi{H02:L} tes hama{H02:R}.	There’s room at my table.
+01 · A place at the table	B	Mi{H02:L} beram ti{H02:R}.	Let me thank you in front of everyone.
+01 · A place at the table	A	Min{H02:L} din neru{H02:R} yur.	Let’s have tea together.
+02 · The kettle	A	Ti{H02:L} ori nerish neru{H02:R}?	Are you making tea?
+02 · The kettle	B	Nei.	Yes.
+02 · The kettle	A	Nedul{H02:L} padum.	The kettle’s boiling over.
+02 · The kettle	B	Ti{H02:L} thul zom{H02:R} lawo!	Please put out the fire!
+03 · At the window	A	Ti{H02:L} ler dol{H02:R}?	Can you hear the rain?
+03 · At the window	B	Mi{H02:L} lir nai mim{H02:R}.	I can’t hear it from here.
+03 · At the window	A	Mi{H02:L} ler dolen{H02:R}.	I can hear the roof leaking.
+03 · At the window	B	Res{H02:L} hal.	The house is still standing.
+04 · The illness	A	Mey{H02:L} bamer?	Is the child hot to the touch?
+04 · The illness	B	Nei.	Yes.
+04 · The illness	A	Na{H02:L} tamu nuber senim{H02:R}?	Did they take the dose?
+04 · The illness	B	Ne.	No.
+04 · The illness	A	Mi{H02:L} shadir mey{H02:R}.	I’ll tuck the child in.
+05 · Three names for a boat	A	Mi{H02:L} noor kora{H02:R}.	I saw the boat.
+05 · Three names for a boat	B	Ti{H02:L} tamu nar kowa{H02:R}?	You saw the boat?
+05 · Three names for a boat	A	Nei.	Yes.
+05 · Three names for a boat	B	Mi{H02:L} nar nai kura{H02:R}.	I can’t see it.
+05 · Three names for a boat	A	Asnakazé mi sai sel.	I’m telling you what I saw.
+06 · At the mooring	A	Rak{H02:L} ramor kora{H02:R}?	Who’s tying up the boat?
+06 · At the mooring	B	Salun{H02:L}.	The boatkeeper.
+06 · At the mooring	A	Der{H02:L} golir.	The rope is slippery.
+06 · At the mooring	B	Mi{H02:L} bal der{H02:R}.	I’ll take charge.
+06 · At the mooring	A	Ti{H02:L} bal se der{H02:R}!	Take that rope!
+07 · The fare	A	Ti{H02:L} tamu tanem rekal{H02:R}?	Have you paid the return fare?
+07 · The fare	B	Ne.	No.
+07 · The fare	A	Mi{H02:L} pu tanar{H02:R} ga ti.	Here’s some change.
+07 · The fare	B	Mi{H02:L} tanem rekal{H02:R} no.	I’ll pay now.
+08 · Names on water	A	Na{H02:L} shem luma{H02:R}.	They promised something.
+08 · Names on water	B	Na{H02:L} ser tew{H02:R}.	Their promises wash away.
+08 · Names on water	A	Mi{H02:L} riy na{H02:R}.	I trust them.
+08 · Names on water	B	Ti{H02:L} gil wo{H02:R}.	You’ve paid for an empty promise.
+09 · The clerk	A	Ti{H02:L} seram dorer{H02:R}?	Will you sign the work contract?
+09 · The clerk	B	Dorer{H02:L} serush.	It’s unsigned.
+09 · The clerk	A	Mi{H02:L} selurim dorer{H02:R}.	I’ll make a copy.
+09 · The clerk	B	Mi{H02:L} seram dorer{H02:R} rau.	I’ll sign tomorrow.
+10 · The roll call	A	Ti{H02:L} bim wolo{H02:R}?	Are you reading the roll?
+10 · The roll call	B	Nei.	I am.
+10 · The roll call	A	Ti{H02:L} yelar yel{H02:R} dole!	Spell the name slowly.
+10 · The roll call	B	Senuy.	Say that again, please.
+11 · A missed call	A	Ti{H02:L} noor nolunir{H02:R}?	Did you see the missed call?
+11 · A missed call	B	Ne.	No.
+11 · A missed call	A	Nolir{H02:L} zomes?	Is the phone dead?
+11 · A missed call	B	Nei.	Yes.
+11 · A missed call	B	Mi{H02:L} yoi nolirum ti{H02:R} neya.	I’ll call you back later.
+12 · An old grievance	A	Ti{H02:L} goya por zeha{H02:R}?	Are you still nursing a grudge?
+12 · An old grievance	B	Ne.	No.
+12 · An old grievance	B	Mi{H02:L} rue mos luma{H02:R}.	I tend to forget things.
+12 · An old grievance	A	Mi{H02:L} berum.	I’m sorry.
+12 · An old grievance	B	Min{H02:L} ganim.	Let’s make peace.
+13 · The vigil	A	Ti{H02:L} sem?	Did you sleep?
+13 · The vigil	B	Ne.	No.
+13 · The vigil	A	Mi{H02:L} por mor{H02:R} wep ti.	I’ll sit up with you tonight.
+13 · The vigil	B	Mi{H02:L} lorish.	Thank you for taking me in.
+14 · Across the heights	A	Ti{H02:L} dina neleu{H02:R} kunor?	Do you usually drink tea at noon?
+14 · Across the heights	B	Nei.	Yes.
+14 · Across the heights	A	Mi{H02:L} pama doma{H02:R} bore.	I tend to eat bread before dawn.
+14 · Across the heights	B	Min{H02:L} din to{H02:R} no.	Let’s have water now.
+15 · Listen first	A	Ti{H02:L} tes shan{H02:R} lawo!	Please hear me out.
+15 · Listen first	B	Mi{H02:L} shun.	I’m listening.
+15 · Listen first	A	Mi{H02:L} yul yel{H02:R}.	I’m protecting someone’s identity.
+15 · Listen first	B	Mi{H02:L} ne yal yel{H02:R}.	I won’t call out the name.
+16 · Back at the door	A	Mi{H02:L} rok{U02:L} ga res.	I came back home.
+16 · Back at the door	B	Waggamashami ettu hoyoyin.	Welcome back.
+16 · Back at the door	A	Mi{H02:L} molu{R21:UL} shen{H02:R}.	I remembered my friend by their voice.
+16 · Back at the door	B	Ti{H02:L} melu shel{H02:R}.	You remembered you’re welcome here.
+17 · The promise	A	Nekū mãt lous.	There’s something you must live to do.
+17 · The promise	A	Mãt melu{R21:UL}.	Remember them by their voice.
+17 · The promise	B	Teluye mi{H02:L} meeluh{R21:UL} shai{H02:R}.	To keep remembering my friend by their voice.
+17 · The promise	A	Lambu mazkad.	I know myself, and I know you.
+18 · Setting out	A	Ti{H02:L} yoi dun mone?	When will you go?
+18 · Setting out	B	Rauri.	The day after tomorrow.
+18 · Setting out	A	Mi{H02:L} yoi wun sheya.	I’ll wait here.
+18 · Setting out	B	Mi{H02:L} yoi rek.	I’ll come back.

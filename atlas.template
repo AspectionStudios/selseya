@@ -1,0 +1,172 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quadrants · Horrifying Sorrys</title>
+<style>
+*{box-sizing:border-box}body{--teal:#145c59;--rust:#a44428;--line:#d1c7b6;background:#f6f2e8;color:#203638;max-width:1140px;margin:auto;padding:26px 4% 65px;font:16px/1.5 system-ui}header,nav,.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;border-top:3px solid var(--teal);padding-top:12px}small,label,header,h3{font:600 12px/1.4 system-ui;letter-spacing:1.2px;text-transform:uppercase;color:var(--teal)}h1,h2,p{margin:.3em 0}h1,h2{font:normal clamp(32px,5vw,52px)/1.1 Georgia,serif}h2{font-size:26px}section{padding:18px 0;border-top:1px solid var(--line)}select,button{max-width:100%;color:inherit;border:1px solid #9aab9f;border-radius:5px;font:15px system-ui;background:#fffcf6;padding:9px;cursor:pointer}button{background:var(--teal);color:white}button.alt{background:none;color:var(--teal)}button:disabled{opacity:.45}nav{margin:17px 0}#lead{max-width:740px}main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px}#plane{display:block;width:100%;max-height:430px}#strip{background:#f5edda;overflow:auto;margin:10px 0;border-block:1px solid var(--line)}#strip svg{display:block;margin:auto;height:118px}#roman,#sound{overflow-wrap:anywhere;font-size:16px}#sound{color:var(--rust)}#steps{max-height:315px;overflow:auto}#steps button{display:block;width:100%;text-align:left;border:0;background:none;color:#243936;border-bottom:1px solid var(--line);border-radius:0}#steps button.on{background:#dce8df;color:#104c47}#steps b{color:var(--rust)}#status{margin:10px 0;font:600 14px system-ui;color:var(--teal)}#err{color:var(--rust)}#editor label{display:flex;flex-direction:column;gap:5px}details{margin:12px 0}summary{cursor:pointer;color:var(--teal)}input[type=checkbox]{accent-color:var(--teal)}@media(max-width:700px){main{grid-template-columns:1fr;gap:0}#plane{max-height:310px}#strip svg{height:88px}body{padding-top:15px}#steps{max-height:216px}nav select{width:100%}}
+#map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:12px 0}
+#map button{border:1px solid var(--line);background:#fffcf6;color:#234340;text-align:left;line-height:1.4;overflow-wrap:anywhere}
+#map button:hover,#map button:focus-visible{border-color:var(--teal);background:#e4eede}
+#map button b{display:block;color:var(--rust);font-size:12px;font-weight:600}
+#map button:nth-child(5){background:var(--teal);color:white}#map button:nth-child(5) b{color:#efcd9d}
+@media(max-width:520px){#map button{font-size:13px;padding:7px}#map button b{font-size:11px}}
+</style>
+<header>Horrifying Sorrys　 /　 Spatial grammar <select id="hand" aria-label="Writing hand"><option>manuscript</option><option>everyday</option><option>ancestral</option></select></header>
+<h1>Quadrants</h1>
+<p id="lead">Follow a word from the right. Select a stage to see what has happened by that instant, or build another route below.</p>
+<nav><select id="example" aria-label="Comparison"></select><button id="prev" class="alt">Previous</button><button id="next">Next</button></nav>
+<section>
+<small id="source"></small><h2 id="title"></h2><p id="note"></p>
+<div id="strip" tabindex="0" aria-label="Native predicate, scroll from the right"></div>
+<label><input id="zoom" type="checkbox"> Enlarge and scroll</label><div id="roman"></div><div id="sound"></div>
+</section>
+<main><section><small>Trajectory · schematic</small><svg id="plane" viewBox="-180 -180 360 360" role="img" aria-label="Spatial path with numbered stages"></svg>
+<div id="status" aria-live="polite"></div><p id="where"></p></section>
+<section><small>Stages in speaking order</small><p>Choose any row to stop there. Arms on one row share an instant.</p><div id="steps"></div>
+<nav><button id="before" class="alt">Earlier</button><button id="after">Later</button><button id="end" class="alt">Whole path</button></nav>
+</section></main>
+<section><h2>Four quadrants, four axes, one center</h2>
+<p>Choose an original placement to open its example. The numbers are signs of direction. They carry no ranking.</p>
+<div id="map"></div>
+<p>Right can mean something already real that nobody has discovered. Left includes resurrection. A time line alone would miss both judgments.</p></section>
+<section id="editor"><h2>Compose a path</h2><p>Changing the root keeps the route. To start from scratch, clear the stages.</p>
+<nav><label>Root<select id="root"></select></label><label>Operation<select id="op"></select></label><label>Direction<select id="dir"></select></label></nav>
+<div class="row"><label style="display:inline"><input type="checkbox" id="parallel"> Same instant</label><button id="add">Add stage</button><button class="alt" id="undo">Undo last</button><button class="alt" id="clear">Clear</button><button id="save">Save native SVG</button></div><p id="err" role="alert"></p>
+<details><summary>How the writing works</summary><p>The first group on the right is the root. Each smaller grammatical group to its left has an operation sign crossed by C02 and a vowel seat. A begins a new instant. E adds an arm to the same instant. U02 carries direction. A curved corner joint is direct. The two bent joints preserve different orders. The transcription uses ~ to open a stage and &amp; to add an arm. The dot in the reading separates spoken feet.</p><p>The graph is an explanatory aid. The straight or curved route, sequence, orbit and interruption are meaningful. Exact distances, line colors and the rotational direction of the illustration have no assigned meaning. When no starting position is given, the graph draws the first known point. The rust mark identifies the selected stage. A dashed orbit means it continues through a later change.</p></details>
+<details><summary>Evidence and interpretation</summary><p>Numbers refer to lines of the archived transcript. The situations and judgments are the source evidence. The compact spellings, spoken endings and extensions to unfamiliar roots are new proposals. An analogy is a reading to explore. It cannot establish what a speaker intended. The diagram draws only the predicate. The complete example clauses and their analyses are in the book and archive.</p></details>
+</section>
+<script>
+const data=/*DATA*/, $=id=>document.getElementById(id), esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+let stages=[],chosen=0,ix=0,custom=false
+const fill=(id,pairs)=>$(id).replaceChildren(...pairs.map(([v,n])=>new Option(n,v)))
+fill('example',data.examples.map((e,i)=>[i,(i+1)+' · '+e[0]]))
+fill('root',Object.entries(data.roots).map(([r,v])=>[r,r+' · '+v[0]]))
+fill('op',Object.entries(data.modes).map(([k,v])=>[k,k+' · '+v[2]]))
+function dirs(){
+ const kind=data.modes[$('op').value][1]
+ fill('dir',kind==='none'?[['','—']]:Object.keys(data.coords).filter(d=>kind==='place'||d!=='C').map(d=>[d,d]))
+ $('dir').disabled=kind==='none'
+}
+const pos=d=>data.coords[d].map((a,i)=>a*(i?-94:94)), fmt=p=>p.join(','), center=[0,0]
+function arc(a,b){
+ let angle=Math.atan2(a[1],a[0]),change=Math.atan2(b[1],b[0])-angle
+ if(change>Math.PI)change-=2*Math.PI
+ if(change< -Math.PI)change+=2*Math.PI
+ let path=''
+ for(let j=1;j<=36;j++){
+  const u=j/36,t=angle+change*u,r=Math.hypot(...a)*(1-u)+Math.hypot(...b)*u
+  path+=' L'+fmt([r*Math.cos(t),r*Math.sin(t)])
+ }
+ return path
+}
+function compute(groups){
+ let p=[],visual=[],origin=[],orbit=false,known=false,oldOrbit=false,oldKnown=false,paths=[],states=[]
+ for(let i=0;i<groups.length;i++){
+  const g=groups[i],ops=g.map(c=>data.stages[c]),[op,d]=ops[0]
+  const ends=ops.filter(o=>o[1]).map(o=>pos(o[1]))
+  if(g.length>1&&(ops.some(([o])=>!['go','at','out','bend','leap','swing'].includes(o))||new Set(ends.map(fmt)).size!==ends.length))throw Error('Use different destinations and compatible arms within an instant.')
+  if(g.length>1&&(ops.some(([o])=>o==='swing')&&!ops.every(([o])=>o==='swing')))throw Error('Oscillating arms need their own stage.')
+  if(op==='from'&&i)throw Error('The starting phase belongs at the beginning.')
+  if(op==='resume'&&!orbit)throw Error('There is no continuing orbit to resume.')
+  if(op==='stay'&&(orbit||p.length&&(p.length!==1||fmt(p[0])!=='0,0')))throw Error('Arrive before staying at center.')
+  const was=visual;let q=ends.length?ends:p, drawing=''
+  const draw=(path,dash='')=>drawing+='<path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="'+dash+'" d="'+path+'"/>'
+  if(op==='from'){known=d==='C';orbit=false;origin=q;oldKnown=known;oldOrbit=orbit}
+  if(['in','stay'].includes(op)||op==='at'&&d==='C'&&g.length===1){known=true;orbit=false;q=[center]}
+  if(op==='cut'||op==='halt')orbit=false
+  if(op==='near'){q=[[25,-12]];orbit=false}
+  if(op==='back'){q=origin;orbit=oldOrbit;known=oldKnown}
+  if(op==='turn')q=p.map(([x,y])=>[-y,x])
+  if(op==='cross'){known=true;orbit=false}
+  if(op==='orbit'){
+    orbit=true;let pts=[]
+    for(let j=0;j<=144;j++){let a=j*Math.PI/36,r=61+16*Math.sin(3*a);pts.push([r*Math.cos(a),r*Math.sin(a)])}
+    q=[pts.at(-1)];draw('M'+pts.map(fmt).join(' L'))
+  }
+  if(!['at','from','stay','cut','halt','resume'].includes(op)){
+    for(let j=0;j<Math.max(q.length,was.length);j++){
+     let a=was[j%was.length],b=q[j%q.length], [o,route]=ops[j%ops.length]
+     if(!a&&['go','out','bend','leap','cross','swing'].includes(o))a=center
+     if(!a||!b)continue
+     let path='M'+fmt(a)+' '
+     if((orbit||['back','near'].includes(o))&&Math.hypot(...a)&&Math.hypot(...b)){
+      if(route.includes('>')){const elbow=pos(route[0]);path+=arc(a,elbow)+arc(elbow,b)}
+      else path+=arc(a,b)
+     }
+     else if((o==='turn'||o==='bend')&&!route.includes('>'))path+='Q'+(b[0]+55)+','+(a[1]-40)+' '+fmt(b)
+     else {
+     if(o==='cross')path+='L0,0 '
+     if(route.includes('>'))path+='L'+fmt(pos(route[0]))+' '
+     path+='L'+fmt(b)}
+     if(o==='swing')path+=orbit?arc(b,a):' L'+fmt(a)
+     draw(path,o==='leap'?'4 4':'')
+    }
+  }
+  if(op==='swing')q=p
+  if(op==='near'||op==='orbit')q=[]
+  if(op==='near'||op==='orbit')visual=[op==='orbit'?[61,0]:[25,-12]]
+  else visual=q
+  p=q
+
+  if(op==='from')origin=q
+  states.push({p:visual,orbit,known,drawing,phase:op,loc:q})
+ }
+ return states
+}
+function show(){
+ const e=data.examples[ix],r=$('root').value,hand=data.hands[$('hand').value],states=compute(stages),state=states[chosen-1]
+ $('source').textContent=custom?'Your composition':e[3]?'Source judgment · transcript line '+e[3]:'Editorial contrast'
+ $('title').textContent=custom?data.roots[r][0]:e[0]
+ $('note').textContent=custom?'The readings below extend the proposed rules.':e[4]
+ let codes=stages.flat(),width=hand[r][0]+codes.reduce((a,c)=>a+hand[c][0]-16,0)+60,x=width-30
+ let body=''
+ function tile(c,color){let [w,g]=hand[c];x-=w-(c===r?0:16);body+='<g transform="translate('+x+' 44)">'+(color?'<rect x="6" y="-34" width="'+(w-12)+'" height="176" rx="10" fill="#e2d7bb" stroke="none"/>':'')+g+'</g>'}
+ tile(r,false);stages.forEach((group,i)=>group.forEach(c=>tile(c,i+1===chosen)))
+ $('strip').innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+width+' 194" width="'+width+'" height="194" style="width:auto;aspect-ratio:'+width+'/194"><g stroke="#2b251e" stroke-linecap="round" stroke-linejoin="round" fill="none">'+body+'</g></svg>'
+ let strip=$('strip'),native=strip.firstChild
+ if(!$('zoom').checked){native.style.width='100%';native.style.maxWidth=(width*.64)+'px';native.style.height='auto'}
+ let mid=chosen?native.querySelector('rect').getBoundingClientRect():null
+ strip.scrollLeft=mid?mid.x+mid.width/2-strip.getBoundingClientRect().x-strip.clientWidth/2:strip.scrollWidth
+ $('roman').textContent=r+codes.join('')
+ $('sound').textContent=[data.roots[r][2],...codes.map(c=>data.stages[c][2])].join('·')
+ $('steps').innerHTML=stages.map((g,i)=>'<button class="'+(i+1===chosen?'on':'')+'"><b>'+(i+1)+'　'+esc(g.join(''))+'</b><br>'+g.map(c=>esc(data.stages[c][3][r])).join(' ∥ ')+'</button>').join('')
+ Array.from($('steps').children).forEach((b,i)=>b.onclick=()=>seek(i+1))
+ if(chosen)$('steps').scrollTop=$('steps').children[chosen-1].getBoundingClientRect().top-$('steps').getBoundingClientRect().top-85
+ $('before').disabled=chosen<=1;$('after').disabled=chosen>=stages.length
+ let svg='<path stroke="#a4b1a6" d="M-150 0H150 M0 -150V150"/><circle r="5" fill="#244a48"/>'
+ for(let [x,y,t] of [[-108,-138,'II · UL'],[108,-138,'I · UR'],[-108,143,'III · DL'],[108,143,'IV · DR'],[0,-154,'U'],[0,164,'D'],[-160,4,'L'],[160,4,'R']])svg+='<text x="'+x+'" y="'+y+'" font-family="system-ui" font-size="12" fill="#446a66" text-anchor="middle">'+t+'</text>'
+ states.slice(0,chosen).forEach(({drawing,p},i)=>{
+ let active=i===chosen-1
+ svg+='<g color="'+(active?'#aa4320':'#28645e')+'" opacity="'+(active?1:.58)+'">'+drawing+p.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="'+(active?8:4)+'" fill="currentColor"/>'+(active?'<text x="'+(x+10)+'" y="'+(y-9)+'" font-size="13" fill="currentColor">'+chosen+'</text>':'')).join('')+'</g>'})
+ if(state?.orbit&&state.phase!=='orbit')svg+='<circle r="62" stroke="#aa4320" stroke-width="2" stroke-dasharray="5 4" fill="none"/>'
+ $('plane').innerHTML=svg
+ $('status').textContent=state?'Stage '+chosen+' of '+stages.length+' · '+(state.orbit?'Orbit continues':'No active orbit')+' · '+(state.known?'Center recognized':'Recognition unmarked'):'Unmarked root'
+ $('where').textContent=state?.loc.length?'Position　'+state.loc.map(([x,y])=>'('+x/94+', '+(-y/94)+')').join(' ∥ '):'No fixed coordinate'
+}
+function seek(n){chosen=Math.max(0,Math.min(n,stages.length));show()}
+function openCase(n){
+ ix=(n+data.examples.length)%data.examples.length;$('example').value=ix
+ const e=data.examples[ix];$('root').value=e[1];stages=e[2].slice(1).split('~').map(t=>t.split('&').map((c,i)=>(i?'&':'~')+c))
+ custom=false;$('err').textContent='';$('parallel').checked=false;seek(stages.length)
+}
+function edit(newStages){
+ try{compute(newStages);stages=newStages;custom=true;$('err').textContent='';seek(stages.length)}
+ catch(e){$('err').textContent=e.message}
+}
+$('add').onclick=()=>{
+ let par=$('parallel').checked,c=(par?'&':'~')+$('op').value+$('dir').value
+ if(par&&(!stages.length||!data.stages[c])){$('err').textContent='Start a directional stage before adding a compatible arm.';return}
+ let t=stages.map(a=>a.slice());if(par)t.at(-1).push(c);else t.push([c]);edit(t)
+}
+$('clear').onclick=()=>{$('parallel').checked=false;edit([])}
+$('undo').onclick=()=>{let t=stages.map(a=>a.slice());if(t.length){t.at(-1).pop();if(!t.at(-1).length)t.pop()}edit(t)}
+$('before').onclick=()=>seek(chosen-1);$('after').onclick=()=>seek(chosen+1);$('end').onclick=()=>seek(stages.length)
+$('op').onchange=dirs;$('hand').onchange=show;$('root').onchange=()=>edit(stages)
+$('example').onchange=()=>openCase(+$('example').value);$('next').onclick=()=>openCase(ix+1);$('prev').onclick=()=>openCase(ix-1)
+$('save').onclick=()=>{let a=document.createElement('a'),s=$('strip').firstChild.cloneNode(true);s.querySelectorAll('rect').forEach(el=>el.remove());s.removeAttribute('style');a.href=URL.createObjectURL(new Blob([s.outerHTML],{type:'image/svg+xml'}));a.download=$('root').value+'.svg';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+$('zoom').onchange=show;for(const [loc,name,n] of [
+ ['II　−1, +1','Remembering the dead',9],['U　0, +1','Discovery',13],['I　+1, +1','Imagining a newborn’s future',10],
+ ['L　−1, 0','Resurrection',11],['C　0, 0','Invariant reality',19],['R　+1, 0','Undiscovered truth',14],
+ ['III　−1, −1','Death',7],['D　0, −1','Detached witness',12],['IV　+1, −1','Birth',8]]){
+ const b=document.createElement('button');b.innerHTML='<b>'+loc+'</b>'+name;b.onclick=()=>{openCase(n);$('example').scrollIntoView({block:'start'})};$('map').append(b)
+}
+dirs();openCase(0)
+</script></html>

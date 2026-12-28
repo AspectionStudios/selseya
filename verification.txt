@@ -1,0 +1,136 @@
+Sounding edition | automated verification
+Unchanged from Tide, offline assessment previously checked at 375 px. Automated mixed answers produced the expected 12/24. Six simulated written responses exported correctly. These scores are a software test only.
+Chromium offline mode, reader supplied as HTML content. All 143 scenes, 543 turns, marked question recall, reply preview with insertion and undo, family exercise, chapter navigation, idiom and regional rewrites, full placement panel, guest keys, root-specific purpose repair, three hands, five speech settings with both Who sings examples, native keyboard, dictionary example and undo, label-free SVG import, live repair, history slider, cross-speaker continuation and new English drafts passed.
+Prior Tide checks. All nine map controls passed. Both PDFs rendered without repair. 21 atlas examples matched Python at every stage in Chromium. Mobile layout, all three SVG exports and orbital clearance passed.
+Prior 1,900 lexical rows, archived evidence and 144 approved SVG sign files preserved.
+Prior Tide checks. In Chromium at 375 px, nine practice scenes, three writing hands, 18 quiz items, all eight openings, the 15-turn story, display toggles and dictionary filtering passed.
+check_sounding.py passed
+408 paired reply contexts. Everyday mergers [('R08', 'L'), ('R08', 'C')] Distinct mergers []
+{'raw_dialogue': 544, 'everyday': {'top1': 1496, 'unique_labels': 1486, 'unique_lexical': 1483, 'covered': 1500}, 'distinct': {'top1': 1500, 'unique_labels': 1500, 'unique_lexical': 1500, 'covered': 1500}}
+{'nouns': 947, 'verbs': 354, 'fresh5000': {'covered': 5000, 'labels': 5000, 'lexical': 5000}, 'fixed_host': {'distinct': 151300, 'total': 151300, 'hosts_with_collisions': 0}, 'new_dialogue': [1632, 1632]}
+{'seed': '04996ead77f18e7dbde4ff9559d339327c6fb120135e0b2c3a386f5a0b830b1b', 'total': 10000, 'unique': 10000, 'included': 10000}
+test_harbor.py passed
+204 interrupted conversations recovered from unlabeled drawings with speaker swap, acceptance, rejection, nested ownership and rollback
+Four repaired answers match direct responses
+build_voices.py passed
+
+build_tide.py passed
+
+test_tide.py passed
+2160 role, reversal, response and speaker changes from 240 seeded contexts
+100 conventional combinations in all three hands with target-to-source carry
+17 endpoint and route choices contrasted with older root-specific choices
+Corrections, nested possessors, orbital echo, purpose restrictions and rollback passed
+No antecedent from a question or an empty exchange
+test_partners.py passed
+36 partner turns from unlabelled drawings passed including changes of speaker, verb and polarity
+12 interrupted exchanges across all four corners and three hands
+test_voices.py passed
+16 familiar responses from English and both speaker positions
+Nouns and aspect grades
+360 grade, polarity and geometry combinations
+32 expressions with negation, 3 subjects and literal contrast
+2172 regional replay turns with matching force, event, polarity, perspectives and restrictions
+trial.py passed
+24 held-out clause analyses matched manually written expectations after native decoding, 6 open tasks for human evaluation
+experiments.py passed
+2970 checks passed.
+history.py passed
+settlements.py passed
+
+fieldwork.py passed
+40 turns and 2124 transitive permutations passed
+12 comparisons with 11 model matches and 4 peak matches
+12 revised descriptive matches
+audit.py passed
+45 lines, three registers, reference, scope, movement and error checks passed.
+36 new compounds passed pronunciation, role and rendering checks.
+verify.py passed
+96 turns in both varieties, 54 historical stems, 12 regional pairs and discourse contrasts passed.
+Count, time, manner and reason answers retain the original references.
+verify_hands.py passed
+144 distinct outlines and 4248 fusion cases passed across three hands.
+test_continuity.py passed
+354 transitive verbs, 2124 ordered contexts, each with a rejected replacement, a valid question and uptake
+Both speaker orientations passed for attribution, dispute, correction, episodes, unanswered uptake, purpose, recognition and routes.
+24 recorded readings distinguish zero from missing.
+72 new authored turns parsed, pronounced and inscribed.
+1416 controlled input cases with explicit dictionary choices.
+16 plain English prompts matched hand-specified predicates.
+4 conflict histories, scoped withdrawal, unrelated unknowns and 12 repetition continuations passed.
+10,000 tally round trips, 13 answer equivalences and 3 bad counts passed.
+Counted English noun checks passed.
+test_return.py passed
+Calibrated forms and stored alternants {'original': 10, 'increment': 5, 'terminal': 4, 'phrase': 5, 'fusion': 24, 'quadrant': 4, 'path': 2}
+Contact fit on reported positions including inferred counts 111 119 all known entries in row matched 19 24
+7592 reverse-route comparisons on nonsacred dictionary entries distinguished
+2832 ordered predicate forms kept the same roles and contrasted with the reverse path
+Deletion, pairing, role restriction, rollback, motion, novel views and three-hand rendering passed.
+test_quadrants.py passed
+236 distinct stage drawings per hand. All three hands decoded without sign names or Latin labels.
+Listener return from nine positions, repair, orbit interruption, questions, negative and hearsay, group carry and simultaneous arms passed.
+4248 same-event route readings and 500 seeded ten-stage chain vs separate-turn comparisons passed.
+test_living.py passed
+204 speaker, destination and word-order combinations preserved listener position through the original opening. Rejected and repaired across verbs.
+Ordered paths, perspective retention, cross-speaker continuation and correction passed.
+test_integral.py passed
+Sound record coverage, with capitalization normalized and KZK expanded {'derived citation': 10, 'measured grades and pairs': 27, 'calibrated spatial': 30, 'cue': 1}
+Both speakers × 17 placements × ten inherited operators, independently and in one opening. Measurements removed during tests.
+Indexed recall, deliberate interruption, confirmation and rejection, recursion across turns, intersection vs overlay, and background-first clauses passed.
+Documented contact traversals and inferred bounce agree with their counts.
+250 seeded cross-verb, noun and position combinations with four turns each passed. These are syntax trials, not judgments of naturalness.
+test_pairs.py passed
+10368 minimal pair forms with 18 distinct citation readings per ordered pair
+ancestral 10368 distinct label-free vector groups recovered
+manuscript 10368 distinct label-free vector groups recovered
+everyday 10368 distinct label-free vector groups recovered
+Root-specific purpose, refusal and repair, overlay, intersection, all nine simultaneous seats and invalid forms passed
+pair_clauses.py passed
+R01 p por 1 432
+R02 b bas 1 864
+R03 t tes 1 1296
+R04 d dam 1 1728
+R05 k ken 1 2160
+R06 g gil 1 2592
+R07 s ser 1 3024
+R08 z zek 1 3456
+R09 sh reshu 3 3888
+R10 th tharim 1 4320
+R11 h he 1 4752
+R12 y neyu 3 5184
+R13 a nar 2 5616
+R14 e ler 2 6048
+R15 i zali 4 6480
+R16 ee weel 2 6912
+R17 m dam 3 7344
+R18 n nar 1 7776
+R19 l ler 1 8208
+R20 r nar 3 8640
+R21 w wun 1 9072
+R22 uh liruhe 4 9504
+R23 o los 2 9936
+R24 u wun 2 10368
+10368 sentences checked for viewpoint, event identity, connected and expanded speech
+ink_test.py passed
+ancestral 576 ink crossings and 1152 distinct rendered center forms
+manuscript 576 ink crossings and 1152 distinct rendered center forms
+everyday 576 ink crossings and 1152 distinct rendered center forms
+usage.py passed
+1900 entries exercised in conversation, pronounced and inscribed.
+native_test.py passed
+1900 lexemes in three hands, 1629 whole turns, all docks, paths, compound and clause joins recovered from grouped outlines after label removal.
+atlas.py passed
+
+register.py passed
+
+smoke.py passed
+2108 accepted and 892 rejected in seeded mixed-context smoke test
+talk.py example.txt passed
+practice.py passed
+
+bell_book.py passed
+
+make_reader.py passed
+
+Practice book, reader, Bell HTML, native passage and analysis checks agree with the supplied files.
+Smoke trials measure robustness, not comprehension. No independent fluency results are available.

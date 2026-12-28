@@ -1,0 +1,15 @@
+{
+  "raw_dialogue": 544,
+  "everyday": {
+    "top1": 1496,
+    "unique_labels": 1486,
+    "unique_lexical": 1483,
+    "covered": 1500
+  },
+  "distinct": {
+    "top1": 1500,
+    "unique_labels": 1500,
+    "unique_lexical": 1500,
+    "covered": 1500
+  }
+}

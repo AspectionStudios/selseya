@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+evidence/transcript.txt
+evidence/user-turns.tsv

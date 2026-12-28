@@ -1,0 +1,72 @@
+The unlit screen	A	Waggamashami.	Let yourself enter it.	A opens an experience for B without naming what B sees.
+The unlit screen	A	Mi{H02:L} ler nol{H02:R}.	I hear a voice.	The voice belongs to the experience still in progress.
+The unlit screen	B	Nelash{H02:L} zun.	The screen is dark.	B supplies a second detail within the same experience.
+The unlit screen	A	Ettu.	Stop there.	The experience ends. Both observations remain accessible.
+The unlit screen	B	Thiel.	Now turn to this.	The change of field leaves the episode intact.
+The unlit screen	A	Asnakazé se sai sel?	Didn’t we leave off with the screen dark?	The episode selector returns the most recent assertion inside that episode.
+The unlit screen	B	Nei.	Yes.	B accepts the question’s proposition in the present field.
+The unlit screen	A	Asnakazé mi sai sel.	What I said was that I heard a voice.	A chooses the speaker’s own assertion. Asking about the screen did not replace it.
+At the clinic	A	Rak{H02:L} por winu{H02:R}?	Who has the medicine?	The source is missing.
+At the clinic	B	Mi{H02:L}.	I do.	The medicine remains the target.
+At the clinic	A	Ti{H02:L} ettu din winu{H02:R}?	Did you take it?	The verb means drink. The medicine is liquid.
+At the clinic	B	Senuy.	Could you repeat that?	The open question survives the request.
+At the clinic	B	Ne.	No.	B denies taking it.
+At the clinic	B	Naye mi{H02:L} din tew{H02:R}.	Let me correct that. What I drank was water.	The earlier denial is withdrawn as a commitment. This does not prove that B took the medicine.
+At the clinic	A	Asnakazé ti sai sel?	You drank water?	A checks the replacement.
+At the clinic	B	Nei.	Yes.	The original speaker remains the person who drank.
+The last train	A	Hirdal{H02:L} norki tash.	They say the train’s late.	Reported evidence leaves the source of the delay open.
+The last train	B	Hirdal{H02:L} ne norki oren.	I can see it’s on time.	B disputes the same proposition. The report is still on record.
+The last train	A	Naye hirdal{H02:L} ne norki.	I was wrong. It isn’t late.	The current commitments now agree.
+The last train	B	Ti{H02:L} ettu por hirsel{H02:R}?	Have you got a ticket?	B turns to a new question.
+The last train	A	Mi{H02:L} reshu hirsel{H02:R}.	I lost it.	A replies with a new event rather than affirming or denying the wording.
+The last train	B	Min{H02:L} bai dun ga hirken.	We can go to the station.	The inclusive source includes A.
+The last train	A	Min{H02:L} dun, tale hirken{H02:L} dur.	We’ll go if the station is open.	Neither half of the condition commits A to the station being open.
+The last train	B	Hirken{H02:L} dur oren.	I can see it’s open.	B supplies the missing fact.
+Three corrections	A	Mi{H02:L} nar shen{H02:R}.	I see a friend.	The close pair is seeing and friend. Only the source can change.
+Three corrections	B	Asnakazé mey{H02:L}.	The child sees the friend.	B supplies a new source and keeps the target.
+Three corrections	A	Shen{H02:R} nar mi{H02:L}.	A friend is who I see.	The marked roles stay the same. The target is now outside the pair.
+Three corrections	B	Asnakazé mey{H02:R}.	It’s the child you see.	B supplies a new target and retains A as source.
+Three corrections	A	Nar mi{H02:L} shen{H02:R}.	See. That’s what I do with the friend.	Both people are now inside the pair.
+Three corrections	B	Asnakazé melu.	You remember the friend.	B replaces the relation. The earlier person called mi remains A.
+Three corrections	A	Asnakazé melu{V03:U}.	I remember the friend inwardly.	The relation now frames recollection.
+Three corrections	B	Asnakazé melu{V03:D}.	Your remembering has left a visible trace.	Same participants and predicate, different perspective.
+Permission	A	Mi{H02:L} ettu bai nolsem ti{H02:R}?	Can I record your voice?	Ability can be used to request permission. An answer about ability alone is ambiguous.
+Permission	B	Ti{H02:L} ne nolsem mi{H02:R}!	Don’t record me.	A directive creates no assertion of what happened.
+Permission	A	Mi{H02:L} ne nolsem ti{H02:R}.	I’m not recording you.	A commits to the denial.
+Permission	B	Ti{H02:L} ettu por nolsel{H02:R} hei hor?	Do you have an old recording?	Hei gives the target a quality.
+Permission	A	Mi{H02:L} por kan nolsel{H02:R}.	I have one recording.	The number belongs to the target.
+Permission	B	Ti{H02:L} ruha lu{H02:R}!	Delete it.	B requests a change.
+Permission	A	Mi{H02:L} tamu ruha lu{H02:R}.	I’ve deleted it.	The completed aspect belongs to the assertion.
+Permission	B	Mi{H02:L} walu nethram{H02:R}.	I want proof.	An assertion can be accepted as speech while its truth is challenged.
+A life after loss	A	Waggamashami ettu hoyoyin.	Hello again.	An induction and its return occur within a greeting.
+A life after loss	B	Asnakazé.	Keep what that left with you.	B selects the retained episode.
+A life after loss	A	Thiel.	Let’s turn to something else.	The next purpose can still inherit the episode.
+A life after loss	B	Mãt.	Something more particular.	The restriction waits for an opening.
+A life after loss	A	Nekū.	Something to live for.	The restriction now has a domain.
+A life after loss	B	Lous.	Something we can do.	Action applies to the already narrowed set.
+A life after loss	A	Teluye min{H02:L} wim yawi.	To help each other.	The purpose names a reciprocal action. It makes no claim that help has already occurred.
+A life after loss	B	Lambu mazkad.	I know myself, and I see you.	The self-recognition is explicit.
+The borrowed name	A	Shen{H02:L} wal, sayi mi{H02:L} por yelmir{H02:R}.	A friend says I use a pseudonym.	The report is on record. Its content is attributed.
+The borrowed name	B	Ti{H02:L} ettu por yelmir{H02:R}?	Do you?	B asks A separately.
+The borrowed name	A	Nei.	I do.	A now endorses the proposition.
+The borrowed name	B	Ti{H02:L} ettu zalika?	Are you gay?	The question concerns identity.
+The borrowed name	A	Mi{H02:L} zalira.	I’m a lesbian.	A chooses a more specific description.
+The borrowed name	B	Mazkad.	I recognize you.	B’s self-knowledge is implicit.
+The borrowed name	A	Ti{H02:L} ne sur mi sai yel{H02:R}!	Don’t send anyone my name.	The owner of the name is A.
+The borrowed name	B	Mi{H02:L} ne yoi sur ti sai yel{H02:R}.	I don’t intend to send your name.	The negative scopes over intent in this context.
+After the signal	A	Waggamashami asnakazé mazkad hoyoyin lambu.	Let it return. I recognize you in it and greet you as myself.	This literary reading is proposed. The final self-seal has zero direct visits in the recorded pattern.
+After the signal	A	Mazkad.	I recognize you.	The earlier self-seal can support a new recognition despite the zero.
+After the signal	B	Mi{H02:L} ler{U02:UR} nol{H02:R}.	I hear a voice in a single shift of perspective.	Upper right is reached directly.
+After the signal	B	Mi{H02:L} ler{U02:R>U} nol{H02:R}.	The voice reaches me as a possibility before I hear it inwardly.	Right precedes up.
+After the signal	B	Mi{H02:L} ler{U02:U>R} nol{H02:R}.	I hear it inwardly first. Then its possibility opens.	The endpoint remains the same.
+After the signal	A	Nolir{H02:L} lumari.	The phone has died.	The device has lost its power.
+After the signal	B	Mi{H02:L} goya ler nol{H02:R}.	I can still hear the voice.	The line permits memory or continued sound.
+After the signal	A	Hoyoyin waggamashami.	You and I both know.	The missing interruption changes what would otherwise be a question of identity.
+Two witnesses	A	Shel{H02:L} dur oren.	I saw the door open.	A describes its state. Dur is an adjective.
+Two witnesses	B	Shel{H02:L} ne dur oren.	I saw that it wasn’t open.	B independently denies the same state.
+Two witnesses	A	Asnakazé asnakazé asnakazé asnakazé.	Keep both accounts before us.	Both readings remain available. Neither decides whether anyone entered.
+Two witnesses	B	Thiel.	Let’s change the question.	The dispute can be carried across the change of field.
+Two witnesses	A	Nekū mãt lous.	What can we do about it?	The two accounts together ground a narrower practical purpose.
+Two witnesses	B	Teluye min{H02:L} nethrami sel{H02:R}.	We can check the record.	Naming the check does not establish its result.
+Two witnesses	B	Naye shel{H02:L} dur.	I take that back. The door was open.	B withdraws the negative testimony and replaces it.
+Two witnesses	A	Rak{H02:L} tes shel{H02:R}?	Who opened it?	Agreement about a state supplies no actor for an event.

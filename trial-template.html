@@ -1,0 +1,60 @@
+<!doctype html><html lang=en><meta charset=utf-8><title>Voices · A first reading</title>
+<meta name=viewport content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#f7f1e5;color:#1c332c;font:17px/1.5 system-ui;margin:0}main{max-width:730px;margin:3vh auto;padding:20px}
+header{border-top:3px solid #216154;margin:10px 0 35px;padding-top:14px;font-size:.75rem;letter-spacing:.18em;color:#216154}
+h1,h2{font:normal 2.05rem/1.15 Georgia,serif}h2{font-size:1.5rem}small{color:#81532e}progress{width:100%;accent-color:#226151;height:9px}
+button,textarea{font:inherit;border-radius:6px;padding:13px;cursor:pointer;border:1px solid #bcb69f;background:#fffcf4;color:inherit;margin:5px 0;display:block;width:100%;text-align:left}
+button.on,button.go{background:#1b554a;color:white}button.go{width:auto;margin:23px 0 0 auto;padding:10px 30px}button:disabled{opacity:.4}
+textarea{min-height:170px;cursor:text}article{border-bottom:1px solid #bcb69f;padding:14px 0;overflow-wrap:anywhere}svg{width:100%;max-height:150px;background:#f5edda}b{display:block;margin-bottom:18px;overflow-wrap:anywhere}
+</style><main><header>HORRIFYING SORRYS　 /　 VOICES</header>
+<div id=sheet><h1>A first reading</h1>
+<p>24 choices and six writing prompts. Allow 25–40 minutes. Choose the closest reading in context. The final four choices show only the native script.</p>
+<p>Work without reference materials for a first attempt. You can leave writing prompts blank. Answers lock as you advance. Your results stay in this tab until you download them. Reloading starts over.</p>
+<button class=go id=start>Begin</button></div></main>
+<script>
+const tasks=/*DATA*/, sheet=document.getElementById('sheet'),results=[]
+let i=0,choice=null
+function el(tag,body,where=sheet,cls=''){let x=document.createElement(tag);x.textContent=body;x.className=cls;where.append(x);return x}
+function shuffle(a){for(let k=a.length-1;k>0;k--){let j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
+function next(){
+ if(i===tasks.length)return finish()
+ const [area,q,ink,line,opts]=tasks[i]
+ sheet.replaceChildren()
+ el('small',area+'   /   '+(i+1)+' of '+tasks.length)
+ let progress=el('progress','');progress.max=tasks.length;progress.value=i+1
+ el('h2',q)
+ if(ink)el('div','').innerHTML=ink
+ el('b',line)
+ let response=null,btns=[]
+ if(opts.length===1){response=el('textarea','');response.setAttribute('aria-label','Your answer')}
+ else for(const label of shuffle(opts.slice())){
+  let b=el('button',label,sheet,'option')
+  btns.push(b)
+  b.onclick=()=>{choice=label;for(let c of btns){c.classList.toggle('on',c===b);c.setAttribute('aria-pressed',c===b)}more.disabled=false}
+ }
+ const more=el('button',i===tasks.length-1?'Show results':'Next',sheet,'go')
+ more.disabled=!response
+ more.onclick=()=>{results.push({area,question:q,line,answer:response?response.value:choice,correct:response?null:choice===opts[0]});i++;choice=null;next()}
+ window.scrollTo(0,0)
+}
+function finish(){
+ sheet.replaceChildren()
+ let score=results.filter(x=>x.correct).length
+ el('h1',score+' of 24 readings')
+ for(let a of new Set(results.slice(0,24).map(x=>x.area)))el('div',a+' · '+results.filter(x=>x.area===a&&x.correct).length+' / 4')
+ el('p','Writing needs a second reader. Give one point each for the intended meaning, a well formed construction and an appropriate response in context. Accept equivalent wording. Keep this score separate from the reading result.')
+ el('p','This exercise cannot measure spontaneous conversation or listening ability.')
+ const save=el('button','Download responses',sheet,'go')
+ save.onclick=()=>{const a=el('a','');a.download='Voices-responses.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({score,results},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+ results.forEach((r,j)=>{
+  const card=el('article','')
+  el('small',(j+1)+'　'+(r.correct===null?'Example response':r.correct?'Correct':'Review'),card)
+  el('h2',r.question,card);if(tasks[j][2])el('div','',card).innerHTML=tasks[j][2]
+  el('div','Your response · '+(r.answer||'Blank'),card)
+  el('div','Reference · '+tasks[j][4][0],card)
+ })
+ window.scrollTo(0,0)
+}
+document.getElementById('start').onclick=next
+</script></html>

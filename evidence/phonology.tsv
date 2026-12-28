@@ -1,0 +1,69 @@
+series	item	creator_reading	note
+original	waggamashami	WAH-GEE-HAH-MAH-SHEE-MAH-HEE-ME	
+original	ettu	AYE-TOO-TAH	Explicitly fused et tu with this pronunciation
+original	hoyoyin	HOY-OH-YEE-IN	
+original	thiel	Thy-KNEE-EEL	
+original	nekū	NEH-ZUH-KUH-OO-USS	
+original	mãt	MAH-EH-OH-AH-TUH	
+original	lous	LO-WAH-HAH-OW-ASS	
+original	asnakazé	AH-SUH-NAH-EEH-KAH-AYE-ZEH	
+original	lambu	LAH-MAH-BAH-HOO	
+original	mazkad	MAH-ZUH-AH-KAH-DEE	
+new forms	thazoyin	THA-ZOO-YA-YIN	Form paired retrospectively by the previous assistant
+new forms	wambé	WAH-MAY-BEE-HEY	Form paired retrospectively by the previous assistant
+new forms	nehzal	NAY-HAH-ZEE-HAH-AH-LUHL	Form paired retrospectively by the previous assistant
+new forms	maktū	MAH-KAH-TU-OH	Form paired retrospectively by the previous assistant
+new forms	azka	AH-ZAH-KA-AH	Form paired retrospectively by the previous assistant
+increment	ma	MAH	
+increment	maz	MAH-AH-ZAH	
+increment	mazk	MAH-ZAH-ZUH-KZK	
+increment	mazka	MA-ZAH-ZEE-KZK-KAH	
+increment	mazkad	MAY-ZAH-KAH-KZK-DUH	Alternate initial isolation form
+cluster	zak	ZAH-AH-KUH	
+cluster	zka	ZA-KEE-AH	
+cluster	kazk	KAH-ZEE-KUH-ZUCK	
+cluster	azkad	AH-ZAK-AH-DAH	
+conditioning	nazka	NAH-ZEE-KEE-AH	
+conditioning	bazka	BUH-AH-ZUCK-KAH-AH	
+conditioning	mizka	ME-EH-ZEEK-KUH-AH	
+conditioning	makza	MAH-AH-KUH-ZEEZ-AH	
+terminal	mazke	MAH-ZEE-KAH-EH	
+terminal	mazki	MAE-ZEE-KEEZ-EEH	
+terminal	mazko	MAH-ZEEK-OH	
+terminal	mazku	MAH-ZEEK-KOO-OH-UH	
+phrase	mazka ettu	MAH-ZAH-KAH-AHH ET-TUH-TOO	
+phrase	ettu mazka	ET-TOO-TAH MAH-ZACK-KUZ-AH	
+phrase	mazka nekū	MA-ZEE-KEEZ-AH, NEH-EH-KUZ-UH-OH	
+phrase	nekū mazka	NEE-KEE-UH-OH MAH-ZAH-KUZ-EE	
+phrase	mazka mazka	MAH-ZA-KO-AH MAH-ZAH-KAUH-AH	
+fusion	Ma+Z independent	Mah-zee	
+fusion	Ma+Z left	mah-zoh	
+fusion	Ma+Z right	mah-zah	
+fusion	Ma+Z above	mah-zuh	
+fusion	Ma+Z below	mah-zn	
+fusion	Ma+Z center	zn-mah-zeez	
+fusion	Ma+K independent	Mah-kn	
+fusion	Ma+K left	Mah-ku	
+fusion	Ma+K right	Mah-KAH	
+fusion	Ma+K above	Mah-koh	
+fusion	Ma+K below	mah-kay	
+fusion	Ma+K center	kn-mah-koeh	
+fusion	Ne+Z independent	Nay-zez	
+fusion	Ne+Z left	Zez-neh	
+fusion	Ne+Z right	Zeh-neh-zee	
+fusion	Ne+Z above	Zoh-Noh	
+fusion	Ne+Z below	Zee-Nuh	
+fusion	Ne+Z center	zeh-nun-eh-zu	
+fusion	Ne+K independent	neh-koh	
+fusion	Ne+K left	Keh-Noh	
+fusion	Ne+K right	Nah-kah-Eh	
+fusion	Ne+K above	Kah-Eh-Noh	
+fusion	Ne+K below	Nah-kn-uh	
+fusion	Ne+K center	Koh-Neh-Kah	
+quadrant	Ma+Z upper-right	Mah-mah-zowz	
+quadrant	Ma+Z upper-left	Zowz-mah-meh	
+quadrant	Ma+Z lower-left	zuh-meh-mow	
+quadrant	Ma+Z lower-right	zuh-moo-mee	
+path	Ma+Z right then above	Zah-mooz	
+path	Ma+Z above then right	mooz-zeh-eh-zow	
+clarification	KZK	KEE-ZUCK-KZEE	

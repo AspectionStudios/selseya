@@ -1,0 +1,77 @@
+{
+  "sklearn": "1.8.0",
+  "train": 3500,
+  "test": 1500,
+  "written": {
+    "all_roles": 1500,
+    "sign": 1500,
+    "route": 1500,
+    "all_labels": 1500
+  },
+  "IPA": {
+    "all_roles": 126,
+    "sign": 313,
+    "route": 345,
+    "all_labels": 77
+  },
+  "harbor_exact": 1500,
+  "literal_tag_task": {
+    "train": 1088,
+    "test": 544,
+    "Harbor": 408,
+    "linear": 269,
+    "matching": 544
+  },
+  "dialogue_by_grammar": {
+    "Harbor": 544,
+    "linear": 407,
+    "tree": 544,
+    "matching": 408,
+    "always_latest": 408
+  },
+  "paired_choices": {
+    "contexts": 408,
+    "written_replies": 816,
+    "svg_replies": 2448,
+    "identical_IPA_pairs": 2,
+    "balanced_IPA_max_correct": 814
+  },
+  "fixed_frames_distinct_unique_largest": [
+    [
+      "Shen{H02:L} nar@ kora{H02:R}.",
+      423,
+      421,
+      2
+    ],
+    [
+      "Thena{H02:L} ler@ mey{H02:R}.",
+      423,
+      421,
+      2
+    ],
+    [
+      "Mi{H02:L} wim@ shen{H02:R}.",
+      423,
+      421,
+      2
+    ],
+    [
+      "Ti{H02:L} darim@ bana{H02:R}?",
+      423,
+      421,
+      2
+    ],
+    [
+      "Mey{H02:L} por@ seluk{H02:R}.",
+      422,
+      419,
+      2
+    ],
+    [
+      "Bana{H02:L} ne tes@ seluk{H02:R}.",
+      423,
+      421,
+      2
+    ]
+  ]
+}

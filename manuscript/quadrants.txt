@@ -1,0 +1,42 @@
+A Mi{H02:L} rimu~goU~turn~bendDL~orbit~leapL~resume.
+/reset
+A Mi{H02:L} rimu~goU~turn~bendDL~orbit~cut~leapL.
+/reset
+A Min{H02:L} mirem~fromC~outU&outD.
+/reset
+A Min{H02:L} mirem~fromC~outU&outD~in.
+/reset
+A Mi{H02:L} rimu~near~orbit.
+/reset
+A Mi{H02:L} rimu~in~orbit.
+/reset
+A Mi{H02:L} rimu~fromUL~near~orbit~back.
+/reset
+A Na{H02:L} mas~atDL.
+/reset
+A Na{H02:L} ken~atDR.
+/reset
+A Mi{H02:L} melu~atUL shen{H02:R}.
+/reset
+A Na{H02:L} ken~atUR.
+/reset
+A Na{H02:L} resu~atL.
+/reset
+A Mi{H02:L} nar~atD han{H02:R}.
+/reset
+A Mi{H02:L} nemu~atU neth{H02:R}.
+/reset
+A Lu{H02:L} hal~atR.
+/reset
+A Mi{H02:L} rimu~goUR.
+/reset
+A Mi{H02:L} rimu~goR>U.
+/reset
+A Mi{H02:L} rimu~goU>R.
+/reset
+A Mi{H02:L} rimu~near~halt.
+/reset
+A Mi{H02:L} rimu~in~stay.
+/reset
+A Mi{H02:L} nar~fromD~crossUL~swingDR han{H02:R}.
+/reset

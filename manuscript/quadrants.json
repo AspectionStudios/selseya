@@ -1,0 +1,3289 @@
+[
+  [
+    "Mi{H02:L} rimu~goU~turn~bendDL~orbit~leapL~resume.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "relation": "rimu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "rimu",
+        "construal": [
+          "goU",
+          "turn",
+          "bendDL",
+          "orbit",
+          "leapL",
+          "resume"
+        ],
+        "position": [
+          -1,
+          0
+        ],
+        "arms": [
+          [
+            -1,
+            0
+          ]
+        ],
+        "interpretation": [
+          "move toward above · rise",
+          "twist",
+          "curve toward lower left · loss of the former self",
+          "bounded orbit",
+          "jump to left · resurgence of self",
+          "continue the current orbit"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "go",
+              "U"
+            ]
+          ],
+          [
+            [
+              "turn",
+              ""
+            ]
+          ],
+          [
+            [
+              "bend",
+              "DL"
+            ]
+          ],
+          [
+            [
+              "orbit",
+              ""
+            ]
+          ],
+          [
+            [
+              "leap",
+              "L"
+            ]
+          ],
+          [
+            [
+              "resume",
+              ""
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "rimu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "goU",
+          "turn",
+          "bendDL",
+          "orbit",
+          "leapL",
+          "resume"
+        ],
+        "endpoint": [
+          -1,
+          0
+        ],
+        "arms": [
+          [
+            -1,
+            0
+          ]
+        ],
+        "interpretation": [
+          "move toward above · rise",
+          "twist",
+          "curve toward lower left · loss of the former self",
+          "bounded orbit",
+          "jump to left · resurgence of self",
+          "continue the current orbit"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "continue the current orbit",
+          "orbit": true,
+          "path": [
+            "goU",
+            "turn",
+            "bendDL",
+            "orbit",
+            "leapL",
+            "resume"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              -1,
+              0
+            ]
+          ],
+          "frames": [
+            [
+              "goU",
+              [
+                [
+                  0,
+                  1
+                ]
+              ],
+              false,
+              false
+            ],
+            [
+              "turn",
+              [
+                [
+                  1,
+                  0
+                ]
+              ],
+              false,
+              false
+            ],
+            [
+              "bendDL",
+              [
+                [
+                  -1,
+                  -1
+                ]
+              ],
+              false,
+              false
+            ],
+            [
+              "orbit",
+              [],
+              true,
+              false
+            ],
+            [
+              "leapL",
+              [
+                [
+                  -1,
+                  0
+                ]
+              ],
+              true,
+              false
+            ],
+            [
+              "resume",
+              [
+                [
+                  -1,
+                  0
+                ]
+              ],
+              true,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} rimu~goU~turn~bendDL~orbit~cut~leapL.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "relation": "rimu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "rimu",
+        "construal": [
+          "goU",
+          "turn",
+          "bendDL",
+          "orbit",
+          "cut",
+          "leapL"
+        ],
+        "position": [
+          -1,
+          0
+        ],
+        "arms": [
+          [
+            -1,
+            0
+          ]
+        ],
+        "interpretation": [
+          "move toward above · rise",
+          "twist",
+          "curve toward lower left · loss of the former self",
+          "bounded orbit",
+          "break continuity",
+          "jump to left · resurgence of self"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "go",
+              "U"
+            ]
+          ],
+          [
+            [
+              "turn",
+              ""
+            ]
+          ],
+          [
+            [
+              "bend",
+              "DL"
+            ]
+          ],
+          [
+            [
+              "orbit",
+              ""
+            ]
+          ],
+          [
+            [
+              "cut",
+              ""
+            ]
+          ],
+          [
+            [
+              "leap",
+              "L"
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "rimu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "goU",
+          "turn",
+          "bendDL",
+          "orbit",
+          "cut",
+          "leapL"
+        ],
+        "endpoint": [
+          -1,
+          0
+        ],
+        "arms": [
+          [
+            -1,
+            0
+          ]
+        ],
+        "interpretation": [
+          "move toward above · rise",
+          "twist",
+          "curve toward lower left · loss of the former self",
+          "bounded orbit",
+          "break continuity",
+          "jump to left · resurgence of self"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "jump to left · resurgence of self",
+          "orbit": false,
+          "path": [
+            "goU",
+            "turn",
+            "bendDL",
+            "orbit",
+            "cut",
+            "leapL"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              -1,
+              0
+            ]
+          ],
+          "frames": [
+            [
+              "goU",
+              [
+                [
+                  0,
+                  1
+                ]
+              ],
+              false,
+              false
+            ],
+            [
+              "turn",
+              [
+                [
+                  1,
+                  0
+                ]
+              ],
+              false,
+              false
+            ],
+            [
+              "bendDL",
+              [
+                [
+                  -1,
+                  -1
+                ]
+              ],
+              false,
+              false
+            ],
+            [
+              "orbit",
+              [],
+              true,
+              false
+            ],
+            [
+              "cut",
+              [],
+              false,
+              false
+            ],
+            [
+              "leapL",
+              [
+                [
+                  -1,
+                  0
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Min{H02:L} mirem~fromC~outU&outD.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "min",
+        "relation": "mirem",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "mirem",
+        "construal": [
+          "fromC",
+          "outU & outD"
+        ],
+        "position": null,
+        "arms": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "interpretation": [
+          "begin after center · recognition",
+          "diverge toward above · coming into awareness ∥ diverge toward below · witnessed at a distance"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "from",
+              "C"
+            ]
+          ],
+          [
+            [
+              "out",
+              "U"
+            ],
+            [
+              "out",
+              "D"
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "mirem"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "fromC",
+          "outU & outD"
+        ],
+        "endpoint": null,
+        "arms": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "interpretation": [
+          "begin after center · recognition",
+          "diverge toward above · coming into awareness ∥ diverge toward below · witnessed at a distance"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "min",
+          "before": "unlocated",
+          "phase": "simultaneous divergence",
+          "orbit": false,
+          "path": [
+            "fromC",
+            "outU&outD"
+          ],
+          "recognized": true,
+          "places": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          "frames": [
+            [
+              "fromC",
+              [
+                [
+                  0,
+                  0
+                ]
+              ],
+              false,
+              true
+            ],
+            [
+              "outU&outD",
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  -1
+                ]
+              ],
+              false,
+              true
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Min{H02:L} mirem~fromC~outU&outD~in.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "min",
+        "relation": "mirem",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "mirem",
+        "construal": [
+          "fromC",
+          "outU & outD",
+          "in"
+        ],
+        "position": [
+          0,
+          0
+        ],
+        "arms": [
+          [
+            0,
+            0
+          ]
+        ],
+        "interpretation": [
+          "begin after center · recognition",
+          "diverge toward above · coming into awareness ∥ diverge toward below · witnessed at a distance",
+          "converge at center"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "from",
+              "C"
+            ]
+          ],
+          [
+            [
+              "out",
+              "U"
+            ],
+            [
+              "out",
+              "D"
+            ]
+          ],
+          [
+            [
+              "in",
+              ""
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "mirem"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "fromC",
+          "outU & outD",
+          "in"
+        ],
+        "endpoint": [
+          0,
+          0
+        ],
+        "arms": [
+          [
+            0,
+            0
+          ]
+        ],
+        "interpretation": [
+          "begin after center · recognition",
+          "diverge toward above · coming into awareness ∥ diverge toward below · witnessed at a distance",
+          "converge at center"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "min",
+          "before": "unlocated",
+          "phase": "convergence",
+          "orbit": false,
+          "path": [
+            "fromC",
+            "outU&outD",
+            "in"
+          ],
+          "recognized": true,
+          "places": [
+            [
+              0,
+              0
+            ]
+          ],
+          "frames": [
+            [
+              "fromC",
+              [
+                [
+                  0,
+                  0
+                ]
+              ],
+              false,
+              true
+            ],
+            [
+              "outU&outD",
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  -1
+                ]
+              ],
+              false,
+              true
+            ],
+            [
+              "in",
+              [
+                [
+                  0,
+                  0
+                ]
+              ],
+              false,
+              true
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} rimu~near~orbit.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "relation": "rimu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "rimu",
+        "construal": [
+          "near",
+          "orbit"
+        ],
+        "position": null,
+        "arms": [],
+        "interpretation": [
+          "approach without arrival",
+          "bounded orbit"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "near",
+              ""
+            ]
+          ],
+          [
+            [
+              "orbit",
+              ""
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "rimu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "near",
+          "orbit"
+        ],
+        "endpoint": null,
+        "arms": [],
+        "interpretation": [
+          "approach without arrival",
+          "bounded orbit"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "bounded orbit",
+          "orbit": true,
+          "path": [
+            "near",
+            "orbit"
+          ],
+          "recognized": false,
+          "places": [],
+          "frames": [
+            [
+              "near",
+              [],
+              false,
+              false
+            ],
+            [
+              "orbit",
+              [],
+              true,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} rimu~in~orbit.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "relation": "rimu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "rimu",
+        "construal": [
+          "in",
+          "orbit"
+        ],
+        "position": null,
+        "arms": [],
+        "interpretation": [
+          "converge at center",
+          "bounded orbit"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "in",
+              ""
+            ]
+          ],
+          [
+            [
+              "orbit",
+              ""
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "rimu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "in",
+          "orbit"
+        ],
+        "endpoint": null,
+        "arms": [],
+        "interpretation": [
+          "converge at center",
+          "bounded orbit"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "orbit after recognition",
+          "orbit": true,
+          "path": [
+            "in",
+            "orbit"
+          ],
+          "recognized": true,
+          "places": [],
+          "frames": [
+            [
+              "in",
+              [
+                [
+                  0,
+                  0
+                ]
+              ],
+              false,
+              true
+            ],
+            [
+              "orbit",
+              [],
+              true,
+              true
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} rimu~fromUL~near~orbit~back.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "relation": "rimu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "rimu",
+        "construal": [
+          "fromUL",
+          "near",
+          "orbit",
+          "back"
+        ],
+        "position": [
+          -1,
+          1
+        ],
+        "arms": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "begin after upper left · remembrance",
+          "approach without arrival",
+          "bounded orbit",
+          "restore point of entry"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "from",
+              "UL"
+            ]
+          ],
+          [
+            [
+              "near",
+              ""
+            ]
+          ],
+          [
+            [
+              "orbit",
+              ""
+            ]
+          ],
+          [
+            [
+              "back",
+              ""
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "rimu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "fromUL",
+          "near",
+          "orbit",
+          "back"
+        ],
+        "endpoint": [
+          -1,
+          1
+        ],
+        "arms": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "begin after upper left · remembrance",
+          "approach without arrival",
+          "bounded orbit",
+          "restore point of entry"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "restore point of entry",
+          "orbit": false,
+          "path": [
+            "fromUL",
+            "near",
+            "orbit",
+            "back"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              -1,
+              1
+            ]
+          ],
+          "frames": [
+            [
+              "fromUL",
+              [
+                [
+                  -1,
+                  1
+                ]
+              ],
+              false,
+              false
+            ],
+            [
+              "near",
+              [],
+              false,
+              false
+            ],
+            [
+              "orbit",
+              [],
+              true,
+              false
+            ],
+            [
+              "back",
+              [
+                [
+                  -1,
+                  1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Na{H02:L} mas~atDL.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "na",
+        "relation": "mas",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "mas",
+        "construal": [
+          "atDL"
+        ],
+        "position": [
+          -1,
+          -1
+        ],
+        "arms": [
+          [
+            -1,
+            -1
+          ]
+        ],
+        "interpretation": [
+          "at lower left · death of a person"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "at",
+              "DL"
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "mas"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "atDL"
+        ],
+        "endpoint": [
+          -1,
+          -1
+        ],
+        "arms": [
+          [
+            -1,
+            -1
+          ]
+        ],
+        "interpretation": [
+          "at lower left · death of a person"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "na",
+          "before": "unlocated",
+          "phase": "at lower left · death of a person",
+          "orbit": false,
+          "path": [
+            "atDL"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              -1,
+              -1
+            ]
+          ],
+          "frames": [
+            [
+              "atDL",
+              [
+                [
+                  -1,
+                  -1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Na{H02:L} ken~atDR.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "na",
+        "relation": "ken",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "ken",
+        "construal": [
+          "atDR"
+        ],
+        "position": [
+          1,
+          -1
+        ],
+        "arms": [
+          [
+            1,
+            -1
+          ]
+        ],
+        "interpretation": [
+          "at lower right · birth of a person"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "at",
+              "DR"
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "ken"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "atDR"
+        ],
+        "endpoint": [
+          1,
+          -1
+        ],
+        "arms": [
+          [
+            1,
+            -1
+          ]
+        ],
+        "interpretation": [
+          "at lower right · birth of a person"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "na",
+          "before": "unlocated",
+          "phase": "at lower right · birth of a person",
+          "orbit": false,
+          "path": [
+            "atDR"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              1,
+              -1
+            ]
+          ],
+          "frames": [
+            [
+              "atDR",
+              [
+                [
+                  1,
+                  -1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} melu~atUL shen{H02:R}.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "target": "shen",
+        "relation": "melu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "melu",
+        "construal": [
+          "atUL"
+        ],
+        "position": [
+          -1,
+          1
+        ],
+        "arms": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "at upper left · hold someone or something lost in memory"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "at",
+              "UL"
+            ]
+          ]
+        ]
+      },
+      "group": [
+        "melu",
+        "shen"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "melu"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "open_slot": "source",
+      "retained": [
+        "relation",
+        "target"
+      ],
+      "context": {
+        "route": [
+          "atUL"
+        ],
+        "endpoint": [
+          -1,
+          1
+        ],
+        "arms": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "at upper left · hold someone or something lost in memory"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "at upper left · hold someone or something lost in memory",
+          "orbit": false,
+          "path": [
+            "atUL"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              -1,
+              1
+            ]
+          ],
+          "frames": [
+            [
+              "atUL",
+              [
+                [
+                  -1,
+                  1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Na{H02:L} ken~atUR.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "na",
+        "relation": "ken",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "ken",
+        "construal": [
+          "atUR"
+        ],
+        "position": [
+          1,
+          1
+        ],
+        "arms": [
+          [
+            1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "at upper right · a life imagined ahead of the newborn"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "at",
+              "UR"
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "ken"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "atUR"
+        ],
+        "endpoint": [
+          1,
+          1
+        ],
+        "arms": [
+          [
+            1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "at upper right · a life imagined ahead of the newborn"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "na",
+          "before": "unlocated",
+          "phase": "at upper right · a life imagined ahead of the newborn",
+          "orbit": false,
+          "path": [
+            "atUR"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              1,
+              1
+            ]
+          ],
+          "frames": [
+            [
+              "atUR",
+              [
+                [
+                  1,
+                  1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Na{H02:L} resu~atL.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "na",
+        "relation": "resu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "resu",
+        "construal": [
+          "atL"
+        ],
+        "position": [
+          -1,
+          0
+        ],
+        "arms": [
+          [
+            -1,
+            0
+          ]
+        ],
+        "interpretation": [
+          "at left · resurrection"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "at",
+              "L"
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "resu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "atL"
+        ],
+        "endpoint": [
+          -1,
+          0
+        ],
+        "arms": [
+          [
+            -1,
+            0
+          ]
+        ],
+        "interpretation": [
+          "at left · resurrection"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "na",
+          "before": "unlocated",
+          "phase": "at left · resurrection",
+          "orbit": false,
+          "path": [
+            "atL"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              -1,
+              0
+            ]
+          ],
+          "frames": [
+            [
+              "atL",
+              [
+                [
+                  -1,
+                  0
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} nar~atD han{H02:R}.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "target": "han",
+        "relation": "nar",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "nar",
+        "construal": [
+          "atD"
+        ],
+        "position": [
+          0,
+          -1
+        ],
+        "arms": [
+          [
+            0,
+            -1
+          ]
+        ],
+        "interpretation": [
+          "at below · witness without involvement"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "at",
+              "D"
+            ]
+          ]
+        ]
+      },
+      "group": [
+        "nar",
+        "han"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "nar"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "open_slot": "source",
+      "retained": [
+        "relation",
+        "target"
+      ],
+      "context": {
+        "route": [
+          "atD"
+        ],
+        "endpoint": [
+          0,
+          -1
+        ],
+        "arms": [
+          [
+            0,
+            -1
+          ]
+        ],
+        "interpretation": [
+          "at below · witness without involvement"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "at below · witness without involvement",
+          "orbit": false,
+          "path": [
+            "atD"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              0,
+              -1
+            ]
+          ],
+          "frames": [
+            [
+              "atD",
+              [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} nemu~atU neth{H02:R}.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "target": "neth",
+        "relation": "nemu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "nemu",
+        "construal": [
+          "atU"
+        ],
+        "position": [
+          0,
+          1
+        ],
+        "arms": [
+          [
+            0,
+            1
+          ]
+        ],
+        "interpretation": [
+          "at above · discover"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "at",
+              "U"
+            ]
+          ]
+        ]
+      },
+      "group": [
+        "nemu",
+        "neth"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "nemu"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "open_slot": "source",
+      "retained": [
+        "relation",
+        "target"
+      ],
+      "context": {
+        "route": [
+          "atU"
+        ],
+        "endpoint": [
+          0,
+          1
+        ],
+        "arms": [
+          [
+            0,
+            1
+          ]
+        ],
+        "interpretation": [
+          "at above · discover"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "at above · discover",
+          "orbit": false,
+          "path": [
+            "atU"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              0,
+              1
+            ]
+          ],
+          "frames": [
+            [
+              "atU",
+              [
+                [
+                  0,
+                  1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Lu{H02:L} hal~atR.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "lu",
+        "relation": "hal",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "hal",
+        "construal": [
+          "atR"
+        ],
+        "position": [
+          1,
+          0
+        ],
+        "arms": [
+          [
+            1,
+            0
+          ]
+        ],
+        "interpretation": [
+          "at right · exist undiscovered"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "at",
+              "R"
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "hal"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "atR"
+        ],
+        "endpoint": [
+          1,
+          0
+        ],
+        "arms": [
+          [
+            1,
+            0
+          ]
+        ],
+        "interpretation": [
+          "at right · exist undiscovered"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "lu",
+          "before": "unlocated",
+          "phase": "at right · exist undiscovered",
+          "orbit": false,
+          "path": [
+            "atR"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              1,
+              0
+            ]
+          ],
+          "frames": [
+            [
+              "atR",
+              [
+                [
+                  1,
+                  0
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} rimu~goUR.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "relation": "rimu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "rimu",
+        "construal": [
+          "goUR"
+        ],
+        "position": [
+          1,
+          1
+        ],
+        "arms": [
+          [
+            1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "move toward upper right · imagined future"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "go",
+              "UR"
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "rimu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "goUR"
+        ],
+        "endpoint": [
+          1,
+          1
+        ],
+        "arms": [
+          [
+            1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "move toward upper right · imagined future"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "move toward upper right · imagined future",
+          "orbit": false,
+          "path": [
+            "goUR"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              1,
+              1
+            ]
+          ],
+          "frames": [
+            [
+              "goUR",
+              [
+                [
+                  1,
+                  1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} rimu~goR>U.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "relation": "rimu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "rimu",
+        "construal": [
+          "goR>U"
+        ],
+        "position": [
+          1,
+          1
+        ],
+        "arms": [
+          [
+            1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "move toward upper right · coming into awareness applied to [present beyond awareness]"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "go",
+              "R>U"
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "rimu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "goR>U"
+        ],
+        "endpoint": [
+          1,
+          1
+        ],
+        "arms": [
+          [
+            1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "move toward upper right · coming into awareness applied to [present beyond awareness]"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "move toward upper right · coming into awareness applied to [present beyond awareness]",
+          "orbit": false,
+          "path": [
+            "goR>U"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              1,
+              1
+            ]
+          ],
+          "frames": [
+            [
+              "goR>U",
+              [
+                [
+                  1,
+                  1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} rimu~goU>R.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "relation": "rimu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "rimu",
+        "construal": [
+          "goU>R"
+        ],
+        "position": [
+          1,
+          1
+        ],
+        "arms": [
+          [
+            1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "move toward upper right · present beyond awareness applied to [coming into awareness]"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "go",
+              "U>R"
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "rimu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "goU>R"
+        ],
+        "endpoint": [
+          1,
+          1
+        ],
+        "arms": [
+          [
+            1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "move toward upper right · present beyond awareness applied to [coming into awareness]"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "move toward upper right · present beyond awareness applied to [coming into awareness]",
+          "orbit": false,
+          "path": [
+            "goU>R"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              1,
+              1
+            ]
+          ],
+          "frames": [
+            [
+              "goU>R",
+              [
+                [
+                  1,
+                  1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} rimu~near~halt.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "relation": "rimu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "rimu",
+        "construal": [
+          "near",
+          "halt"
+        ],
+        "position": null,
+        "arms": [],
+        "interpretation": [
+          "approach without arrival",
+          "arrest motion"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "near",
+              ""
+            ]
+          ],
+          [
+            [
+              "halt",
+              ""
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "rimu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "near",
+          "halt"
+        ],
+        "endpoint": null,
+        "arms": [],
+        "interpretation": [
+          "approach without arrival",
+          "arrest motion"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "arrest motion",
+          "orbit": false,
+          "path": [
+            "near",
+            "halt"
+          ],
+          "recognized": false,
+          "places": [],
+          "frames": [
+            [
+              "near",
+              [],
+              false,
+              false
+            ],
+            [
+              "halt",
+              [],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} rimu~in~stay.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "relation": "rimu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "rimu",
+        "construal": [
+          "in",
+          "stay"
+        ],
+        "position": [
+          0,
+          0
+        ],
+        "arms": [
+          [
+            0,
+            0
+          ]
+        ],
+        "interpretation": [
+          "converge at center",
+          "stay at center"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "in",
+              ""
+            ]
+          ],
+          [
+            [
+              "stay",
+              ""
+            ]
+          ]
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "rimu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "in",
+          "stay"
+        ],
+        "endpoint": [
+          0,
+          0
+        ],
+        "arms": [
+          [
+            0,
+            0
+          ]
+        ],
+        "interpretation": [
+          "converge at center",
+          "stay at center"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "remain centered",
+          "orbit": false,
+          "path": [
+            "in",
+            "stay"
+          ],
+          "recognized": true,
+          "places": [
+            [
+              0,
+              0
+            ]
+          ],
+          "frames": [
+            [
+              "in",
+              [
+                [
+                  0,
+                  0
+                ]
+              ],
+              false,
+              true
+            ],
+            [
+              "stay",
+              [
+                [
+                  0,
+                  0
+                ]
+              ],
+              false,
+              true
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  [
+    "Mi{H02:L} nar~fromD~crossUL~swingDR han{H02:R}.",
+    {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "target": "han",
+        "relation": "nar",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "nar",
+        "construal": [
+          "fromD",
+          "crossUL",
+          "swingDR"
+        ],
+        "position": [
+          -1,
+          1
+        ],
+        "arms": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "begin after below · witnessing",
+          "pass through center toward upper left · remembered after loss",
+          "oscillate toward lower right · coming into embodied existence"
+        ],
+        "docks": [],
+        "chain": [
+          [
+            [
+              "from",
+              "D"
+            ]
+          ],
+          [
+            [
+              "cross",
+              "UL"
+            ]
+          ],
+          [
+            [
+              "swing",
+              "DR"
+            ]
+          ]
+        ]
+      },
+      "group": [
+        "nar",
+        "han"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "nar"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "open_slot": "source",
+      "retained": [
+        "relation",
+        "target"
+      ],
+      "context": {
+        "route": [
+          "fromD",
+          "crossUL",
+          "swingDR"
+        ],
+        "endpoint": [
+          -1,
+          1
+        ],
+        "arms": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "interpretation": [
+          "begin after below · witnessing",
+          "pass through center toward upper left · remembered after loss",
+          "oscillate toward lower right · coming into embodied existence"
+        ],
+        "docks": [],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "oscillate toward lower right · coming into embodied existence",
+          "orbit": false,
+          "path": [
+            "fromD",
+            "crossUL",
+            "swingDR"
+          ],
+          "recognized": true,
+          "places": [
+            [
+              -1,
+              1
+            ]
+          ],
+          "frames": [
+            [
+              "fromD",
+              [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              false,
+              false
+            ],
+            [
+              "crossUL",
+              [
+                [
+                  -1,
+                  1
+                ]
+              ],
+              false,
+              true
+            ],
+            [
+              "swingDR",
+              [
+                [
+                  -1,
+                  1
+                ]
+              ],
+              false,
+              true
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  ]
+]

@@ -1,0 +1,7865 @@
+[
+  {
+    "title": "The name on the oar",
+    "speaker": "A",
+    "text": "Ned mi{H02:L} nar shalu{H02:R} hei ti{H02:R} yal.",
+    "translation": "Yesterday I saw the boatkeeper who called you.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "target": {
+          "head": "shalu",
+          "relative": "yal",
+          "gap": "source",
+          "other": "B"
+        },
+        "relation": "nar",
+        "frame": [
+          "ned"
+        ]
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "nar",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          3,
+          7
+        ],
+        "words": [
+          "nar",
+          "yal"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          3,
+          7
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "unlocated",
+      "orbit": false,
+      "path": [],
+      "recognized": false,
+      "places": [],
+      "frames": []
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      "contacts": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈnɛd ˈlimɪ ˈnar ʃaˈlula ˈhɛɪ ˈtɪlɪ ˈjal .",
+    "landing": "ˈnɛd ˈlimɪ ˈnar ʃaˈlula ˈhɛɪ ˈtɪlɪ ˈjal .",
+    "upland": "ˈnɛd ˈlimɪ ˈnar saˈlula ˈhɛɪ ˈtɪlɪ ˈjal ."
+  },
+  {
+    "title": "The name on the oar",
+    "speaker": "B",
+    "text": "Mi{H02:L} ne ler na{H02:R}.",
+    "translation": "I didn't hear them.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "B",
+        "target": "na",
+        "relation": "ler",
+        "frame": []
+      },
+      "negative": true,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "ler",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "ler"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "negative",
+          "positive": [],
+          "negative": [
+            2
+          ]
+        },
+        "traces": [
+          2
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "unlocated",
+      "orbit": false,
+      "path": [],
+      "recognized": false,
+      "places": [],
+      "frames": []
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        3
+      ],
+      "contacts": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlimɪ ˈnɛ ˈlɛr ˈnala .",
+    "landing": "ˈlimɪ nɛ ˈlɛr ˈnala .",
+    "upland": "ˈlimɪ nɛ ˈlɛr ˈnala ."
+  },
+  {
+    "title": "The name on the oar",
+    "speaker": "A",
+    "text": "Na{H02:L} por ti sai pesh{H02:R}.",
+    "translation": "They had your oar.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "na",
+        "target": {
+          "head": "pesh",
+          "owner": "B"
+        },
+        "relation": "por",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "por",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "por"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            3
+          ],
+          "negative": []
+        },
+        "traces": [
+          3
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "unlocated",
+      "orbit": false,
+      "path": [],
+      "recognized": false,
+      "places": [],
+      "frames": []
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2
+      ],
+      "contacts": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlona ˈpor ˈtɪ ˈsaɪ pɛˈʃəla .",
+    "landing": "ˈlona ˈpor ˈtɪ ˈsaɪ pɛˈʃəla .",
+    "upland": "ˈlona ˈpor ˈtɪ ˈsaɪ pɛˈsəla ."
+  },
+  {
+    "title": "The name on the oar",
+    "speaker": "B",
+    "text": "Mi sai pesh{H02:L} relu en res.",
+    "translation": "My oar is at home.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": {
+          "head": "pesh",
+          "owner": "B"
+        },
+        "relation": "relu",
+        "frame": [],
+        "adjuncts": {
+          "en": "res"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "relu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          4
+        ],
+        "words": [
+          "relu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            4
+          ],
+          "negative": []
+        },
+        "traces": [
+          4
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          4
+        ],
+        "group": [],
+        "visits": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            6,
+            4
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "unlocated",
+      "orbit": false,
+      "path": [],
+      "recognized": false,
+      "places": [],
+      "frames": []
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        5,
+        4
+      ],
+      "contacts": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈmɪ ˈsaɪ ˈlɛpɛʃ ˈrɛlu ˈɛn ˈrɛs .",
+    "landing": "ˈmɪ ˈsaɪ ˈlɛpɛʃ ˈrɛluw ɛn ˈrɛs .",
+    "upland": "ˈmɪ ˈsaɪ ˈlɛpɛs ˈrɛluw ɛn ˈrɛs ."
+  },
+  {
+    "title": "The name on the oar",
+    "speaker": "A",
+    "text": "Mi{H02:L} bim ti sai yel{H02:R} oren.",
+    "translation": "I read your name myself.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "target": {
+          "head": "yel",
+          "owner": "B"
+        },
+        "relation": "bim",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": "oren",
+      "state": false,
+      "perspective": {
+        "proposition": "bim",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "bim"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            5
+          ],
+          "negative": []
+        },
+        "traces": [
+          5
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3,
+          2,
+          1,
+          0,
+          0
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "unlocated",
+      "orbit": false,
+      "path": [],
+      "recognized": false,
+      "places": [],
+      "frames": []
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        5,
+        4,
+        3,
+        2
+      ],
+      "contacts": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlimɪ ˈbɪm ˈtɪ ˈsaɪ jɛˈləla ˈorɛn .",
+    "landing": "ˈlimɪ ˈbɪm ˈtɪ ˈsaɪ jɛˈləla ˈorɛn .",
+    "upland": "ˈlimɪ ˈbɪm ˈtɪ ˈsaɪ jɛˈləla ˈorɛn ."
+  },
+  {
+    "title": "The name on the oar",
+    "speaker": "B",
+    "text": "Mi{H02:L} wal, sayi mi sai pesh{H02:L} relu en res.",
+    "translation": "I said my oar was at home.",
+    "meaning": {
+      "force": "content",
+      "first": {
+        "force": "assert",
+        "event": {
+          "source": "B",
+          "target": "following clause",
+          "relation": "wal",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "wal",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": [
+          "wal",
+          "lu"
+        ],
+        "forecast": {
+          "positions": [
+            2
+          ],
+          "words": [
+            "wal"
+          ],
+          "proposed_pair": [
+            2,
+            3
+          ],
+          "basis": "relation and any interrogative"
+        },
+        "open_slot": "source",
+        "retained": [
+          "relation",
+          "target"
+        ],
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              6
+            ],
+            "negative": []
+          },
+          "traces": [
+            6
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            2
+          ],
+          "group": [
+            2,
+            3
+          ],
+          "visits": [
+            2,
+            3,
+            2
+          ],
+          "dependencies": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        }
+      },
+      "following": {
+        "force": "assert",
+        "event": {
+          "source": {
+            "head": "pesh",
+            "owner": "B"
+          },
+          "relation": "relu",
+          "frame": [],
+          "adjuncts": {
+            "en": "res"
+          }
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "relu",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            4
+          ],
+          "words": [
+            "relu"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "positive",
+            "positive": [
+              4
+            ],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              4,
+              7
+            ],
+            "negative": []
+          },
+          "traces": [
+            7
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            4
+          ],
+          "group": [],
+          "visits": [
+            0,
+            1,
+            2,
+            3,
+            2,
+            1
+          ],
+          "dependencies": [
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ]
+          ]
+        }
+      },
+      "continues": false,
+      "context": {
+        "support": {
+          "status": "positive",
+          "positive": [
+            6
+          ],
+          "negative": []
+        },
+        "traces": [
+          6
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2,
+          7
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            9,
+            7
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "unlocated",
+      "orbit": false,
+      "path": [],
+      "recognized": false,
+      "places": [],
+      "frames": []
+    },
+    "path": [
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2
+        ],
+        "contacts": [
+          1,
+          1
+        ],
+        "final_influence": false
+      },
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          5,
+          4
+        ],
+        "contacts": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "final_influence": false
+      }
+    ],
+    "court": "ˈlimɪ ˈwal , ˈsajɪ ˈmɪ ˈsaɪ ˈlɛpɛʃ ˈrɛlu ˈɛn ˈrɛs .",
+    "landing": "ˈlimɪ ˈwal , ˈsajɪ ˈmɪ ˈsaɪ ˈlɛpɛʃ ˈrɛluw ɛn ˈrɛs .",
+    "upland": "ˈlimɪ ˈwal , ˈsajɪ ˈmɪ ˈsaɪ ˈlɛpɛs ˈrɛluw ɛn ˈrɛs ."
+  },
+  {
+    "title": "The name on the oar",
+    "speaker": "B",
+    "text": "Mi{H02:L} ne wal, sayi mi sai yel{H02:L} relu en res.",
+    "translation": "I didn't say my name was there.",
+    "meaning": {
+      "force": "content",
+      "first": {
+        "force": "assert",
+        "event": {
+          "source": "B",
+          "target": "following clause",
+          "relation": "wal",
+          "frame": []
+        },
+        "negative": true,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "wal",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            3
+          ],
+          "words": [
+            "wal"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "negative",
+            "positive": [],
+            "negative": [
+              7
+            ]
+          },
+          "traces": [
+            7
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            3
+          ],
+          "group": [],
+          "visits": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "dependencies": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        }
+      },
+      "following": {
+        "force": "assert",
+        "event": {
+          "source": {
+            "head": "yel",
+            "owner": "B"
+          },
+          "relation": "relu",
+          "frame": [],
+          "adjuncts": {
+            "en": "res"
+          }
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "relu",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            4
+          ],
+          "words": [
+            "relu"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              8
+            ],
+            "negative": []
+          },
+          "traces": [
+            8
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            4
+          ],
+          "group": [],
+          "visits": [
+            0,
+            1,
+            2,
+            3,
+            2,
+            1
+          ],
+          "dependencies": [
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              6,
+              4
+            ]
+          ]
+        }
+      },
+      "continues": false,
+      "context": {
+        "support": {
+          "status": "negative",
+          "positive": [],
+          "negative": [
+            7
+          ]
+        },
+        "traces": [
+          7
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          3,
+          8
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            10,
+            8
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "unlocated",
+      "orbit": false,
+      "path": [],
+      "recognized": false,
+      "places": [],
+      "frames": []
+    },
+    "path": [
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3
+        ],
+        "contacts": [
+          1,
+          1,
+          1
+        ],
+        "final_influence": false
+      },
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          5,
+          4
+        ],
+        "contacts": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "final_influence": false
+      }
+    ],
+    "court": "ˈlimɪ ˈnɛ ˈwal , ˈsajɪ ˈmɪ ˈsaɪ ˈlɛjɛl ˈrɛlu ˈɛn ˈrɛs .",
+    "landing": "ˈlimɪ nɛ ˈwal , ˈsajɪ ˈmɪ ˈsaɪ ˈlɛjɛl ˈrɛluw ɛn ˈrɛs .",
+    "upland": "ˈlimɪ nɛ ˈwal , ˈsajɪ ˈmɪ ˈsaɪ ˈlejɛl ˈrɛluw ɛn ˈrɛs ."
+  },
+  {
+    "title": "The name on the oar",
+    "speaker": "A",
+    "text": "Ti{H02:L} ettu bai yal na{H02:R}?",
+    "translation": "Can you call them?",
+    "meaning": {
+      "force": "ask",
+      "event": {
+        "source": "B",
+        "target": "na",
+        "relation": "yal",
+        "frame": [],
+        "mode": "bai"
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "yal",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          4
+        ],
+        "words": [
+          "yal"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          4
+        ],
+        "group": [],
+        "visits": [
+          0,
+          1,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            4
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        4
+      ],
+      "contacts": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlitɪ AYE-TOO-TAH ˈbaɪ ˈjal ˈnala ?",
+    "landing": "ˈlitɪ AYE-TOO-TAH ˈbaɪ ˈjal ˈnala ?",
+    "upland": "ˈlitɪ AYE-TOO-TAH ˈbaɪ ˈjal ˈnala ?"
+  },
+  {
+    "title": "The name on the oar",
+    "speaker": "B",
+    "text": "Mi{H02:L} bai yal na{H02:R}, go na{H02:L} ne bai sor mi{H02:R}.",
+    "translation": "I can call them, but they can't answer me.",
+    "meaning": {
+      "force": "contrast",
+      "first": {
+        "force": "assert",
+        "event": {
+          "source": "B",
+          "target": "na",
+          "relation": "yal",
+          "frame": [],
+          "mode": "bai"
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "yal",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            3
+          ],
+          "words": [
+            "yal"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              8
+            ],
+            "negative": []
+          },
+          "traces": [
+            8
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            3
+          ],
+          "group": [],
+          "visits": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "dependencies": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        }
+      },
+      "following": {
+        "force": "assert",
+        "event": {
+          "source": "na",
+          "target": "B",
+          "relation": "sor",
+          "frame": [],
+          "mode": "bai"
+        },
+        "negative": true,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "sor",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            4
+          ],
+          "words": [
+            "sor"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "negative",
+            "positive": [],
+            "negative": [
+              9
+            ]
+          },
+          "traces": [
+            9
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            4
+          ],
+          "group": [],
+          "visits": [
+            0,
+            1,
+            2,
+            3,
+            2
+          ],
+          "dependencies": [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              4
+            ]
+          ]
+        }
+      },
+      "continues": false,
+      "estimate": {
+        "peaks": [
+          3,
+          9
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          1,
+          0,
+          1,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            10,
+            9
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": [
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3,
+          4,
+          3
+        ],
+        "contacts": [
+          1,
+          1,
+          2,
+          1
+        ],
+        "final_influence": false
+      },
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          4
+        ],
+        "contacts": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "final_influence": false
+      }
+    ],
+    "court": "ˈlimɪ ˈbaɪ ˈjal ˈnala , ˈgo ˈlona ˈnɛ ˈbaɪ ˈsor ˈmɪlɪ .",
+    "landing": "ˈlimɪ ˈbaɪ ˈjal ˈnala , ˈgo ˈlona nɛ ˈbaɪ ˈsor ˈmɪlɪ .",
+    "upland": "ˈlimɪ ˈbaɪ ˈjal ˈnala , ˈgo ˈlona nɛ ˈbaɪ ˈsor ˈmɪlɪ ."
+  },
+  {
+    "title": "The name on the oar",
+    "speaker": "A",
+    "text": "Na{H02:L} ettu masu?",
+    "translation": "Are they dead?",
+    "meaning": {
+      "force": "ask",
+      "event": {
+        "source": "na",
+        "relation": "masu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": true,
+      "perspective": {
+        "proposition": "masu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "ettu",
+        "masu"
+      ],
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "masu"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "stop",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3
+      ],
+      "contacts": [
+        1,
+        1,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlona AYE-TOO-TAH ˈmasu ?",
+    "landing": "ˈlona AYE-TOO-TAH ˈmasu ?",
+    "upland": "ˈlona AYE-TOO-TAH ˈmasu ?"
+  },
+  {
+    "title": "The name on the oar",
+    "speaker": "B",
+    "text": "Na{H02:L} mas en doya tash.",
+    "translation": "They died in the dry season, they say.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "na",
+        "relation": "mas",
+        "frame": [],
+        "adjuncts": {
+          "en": "doya"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": "tash",
+      "state": false,
+      "perspective": {
+        "proposition": "mas",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "mas"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "na",
+          "before": "unlocated",
+          "phase": "death",
+          "orbit": false,
+          "path": [
+            "death"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              -1,
+              -1
+            ]
+          ],
+          "frames": [
+            [
+              "death",
+              [
+                [
+                  -1,
+                  -1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": false
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            10
+          ],
+          "negative": []
+        },
+        "traces": [
+          10
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "death",
+      "orbit": false,
+      "path": [
+        "stop",
+        "stop",
+        "death"
+      ],
+      "recognized": false,
+      "places": [
+        [
+          -1,
+          -1
+        ]
+      ],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "death",
+          [
+            [
+              -1,
+              -1
+            ]
+          ],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2
+      ],
+      "contacts": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlona ˈmas ˈɛn ˈdoja ˈtaʃ .",
+    "landing": "ˈlona ˈmas ɛn ˈdoja ˈtaʃ .",
+    "upland": "ˈlona ˈmas ɛn ˈdoja ˈtas ."
+  },
+  {
+    "title": "The name on the oar",
+    "speaker": "A",
+    "text": "Rak{H02:L} por pesh{H02:R}?",
+    "translation": "Who carried the oar?",
+    "meaning": {
+      "force": "ask",
+      "event": {
+        "source": "rak",
+        "target": "pesh",
+        "relation": "por",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": "source",
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "por",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "por",
+        "pesh"
+      ],
+      "forecast": {
+        "positions": [
+          1,
+          2
+        ],
+        "words": [
+          "rak",
+          "por"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "death",
+      "orbit": false,
+      "path": [
+        "stop",
+        "stop",
+        "death"
+      ],
+      "recognized": false,
+      "places": [
+        [
+          -1,
+          -1
+        ]
+      ],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "death",
+          [
+            [
+              -1,
+              -1
+            ]
+          ],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      "contacts": [
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlorak ˈpor pɛˈʃəla ?",
+    "landing": "ˈlorak ˈpor pɛˈʃəla ?",
+    "upland": "ˈlorak ˈpor pɛˈsəla ?"
+  },
+  {
+    "title": "The name on the oar",
+    "speaker": "B",
+    "text": "Yel{H02:L}.",
+    "translation": "The name did.",
+    "meaning": {
+      "force": "answer",
+      "event": {
+        "source": "yel",
+        "target": "pesh",
+        "relation": "por",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "por",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [],
+        "words": [],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            11
+          ],
+          "negative": []
+        },
+        "traces": [
+          11
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          1
+        ],
+        "group": [],
+        "visits": [
+          3
+        ],
+        "dependencies": []
+      }
+    },
+    "movement": {
+      "phase": "death",
+      "orbit": false,
+      "path": [
+        "stop",
+        "stop",
+        "death"
+      ],
+      "recognized": false,
+      "places": [
+        [
+          -1,
+          -1
+        ]
+      ],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "death",
+          [
+            [
+              -1,
+              -1
+            ]
+          ],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1
+      ],
+      "contacts": [
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlɛjɛl .",
+    "landing": "ˈlɛjɛl .",
+    "upland": "ˈlejɛl ."
+  },
+  {
+    "title": "The last crossing",
+    "speaker": "A",
+    "text": "Min{H02:L} wora dun no, rey tew{H02:L} nari.",
+    "translation": "We have to go now because the water is high.",
+    "meaning": {
+      "force": "reason",
+      "first": {
+        "force": "assert",
+        "event": {
+          "source": "min",
+          "relation": "dun",
+          "frame": [
+            "no"
+          ],
+          "mode": "wora"
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "dun",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            3
+          ],
+          "words": [
+            "dun"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              1
+            ],
+            "negative": []
+          },
+          "traces": [
+            1
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            3
+          ],
+          "group": [],
+          "visits": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "dependencies": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      "following": {
+        "force": "assert",
+        "event": {
+          "source": "tew",
+          "relation": "nari",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": true,
+        "perspective": {
+          "proposition": "nari",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            2
+          ],
+          "words": [
+            "nari"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              2
+            ],
+            "negative": []
+          },
+          "traces": [
+            2
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            2
+          ],
+          "group": [],
+          "visits": [
+            2,
+            3
+          ],
+          "dependencies": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      "continues": false,
+      "estimate": {
+        "peaks": [
+          3,
+          7
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "withdraw",
+      "orbit": false,
+      "path": [
+        "withdraw"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": [
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3,
+          4,
+          3
+        ],
+        "contacts": [
+          1,
+          1,
+          2,
+          1
+        ],
+        "final_influence": false
+      },
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2
+        ],
+        "contacts": [
+          1,
+          1
+        ],
+        "final_influence": false
+      }
+    ],
+    "court": "ˈlimɪn ˈwora ˈdun ˈno , ˈrɛjə lɛˈtɛwə ˈnarɪ .",
+    "landing": "ˈlimɪn ˈwora ˈdun ˈno , ˈrɛjə lɛˈtɛwə ˈnarɪ .",
+    "upland": "ˈlimɪn ˈwora ˈdun ˈno , ˈrejə lɛˈtɛwə ˈnarɪ ."
+  },
+  {
+    "title": "The last crossing",
+    "speaker": "B",
+    "text": "Tew{H02:L} nari dai rum.",
+    "translation": "The water is higher than the bridge.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "tew",
+        "relation": "nari",
+        "frame": [],
+        "adjuncts": {
+          "dai": "rum"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": true,
+      "perspective": {
+        "proposition": "nari",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "nari"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            3
+          ],
+          "negative": []
+        },
+        "traces": [
+          3
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "withdraw",
+      "orbit": false,
+      "path": [
+        "withdraw"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        3,
+        2
+      ],
+      "contacts": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "lɛˈtɛwə ˈnarɪ ˈdaɪ ˈrum .",
+    "landing": "lɛˈtɛwə ˈnarɪ ˈdaɪ ˈrum .",
+    "upland": "lɛˈtɛwə ˈnarɪ ˈdaɪ ˈrum ."
+  },
+  {
+    "title": "The last crossing",
+    "speaker": "A",
+    "text": "Min{H02:L} yoi koral, tale shalu{H02:L} sul.",
+    "translation": "We'll go by boat if the boatkeeper comes.",
+    "meaning": {
+      "force": "condition",
+      "first": {
+        "force": "assert",
+        "event": {
+          "source": "min",
+          "relation": "koral",
+          "frame": [],
+          "mode": "yoi"
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "koral",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": [
+          "yoi",
+          "koral"
+        ],
+        "forecast": {
+          "positions": [
+            3
+          ],
+          "words": [
+            "koral"
+          ],
+          "proposed_pair": [
+            2,
+            3
+          ],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              4
+            ],
+            "negative": []
+          },
+          "traces": [
+            4
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            2
+          ],
+          "group": [
+            2,
+            3
+          ],
+          "visits": [
+            2,
+            3,
+            2
+          ],
+          "dependencies": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      "following": {
+        "force": "assert",
+        "event": {
+          "source": "shalu",
+          "relation": "sul",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "sul",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            2
+          ],
+          "words": [
+            "sul"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              5
+            ],
+            "negative": []
+          },
+          "traces": [
+            5
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            2
+          ],
+          "group": [],
+          "visits": [
+            2,
+            3
+          ],
+          "dependencies": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      "continues": false,
+      "estimate": {
+        "peaks": [
+          3,
+          6
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "approach",
+      "orbit": false,
+      "path": [
+        "withdraw",
+        "approach"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ],
+        [
+          "approach",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": [
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3
+        ],
+        "contacts": [
+          1,
+          1,
+          1
+        ],
+        "final_influence": false
+      },
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2
+        ],
+        "contacts": [
+          1,
+          1
+        ],
+        "final_influence": false
+      }
+    ],
+    "court": "ˈlimɪn ˈjoɪ ˈkoral , ˈtalɛ loˈʃalu ˈsul .",
+    "landing": "ˈlimɪn ˈjoɪ ˈkoral , ˈtalɛ loˈʃalu ˈsul .",
+    "upland": "ˈlimɪn ˈjoɪ ˈkoral , ˈtalɛ loˈsalu ˈsul ."
+  },
+  {
+    "title": "The last crossing",
+    "speaker": "B",
+    "text": "Shalu{H02:L} ori sum.",
+    "translation": "The boatkeeper is asleep.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "shalu",
+        "relation": "sum",
+        "frame": [],
+        "aspect": "ori"
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "sum",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "ori",
+        "sum"
+      ],
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "sum"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            4
+          ],
+          "negative": []
+        },
+        "traces": [
+          4
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "approach",
+      "orbit": false,
+      "path": [
+        "withdraw",
+        "approach"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ],
+        [
+          "approach",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3
+      ],
+      "contacts": [
+        1,
+        1,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "loˈʃalu ˈorɪ ˈsum .",
+    "landing": "loˈʃaluw ˈorɪ ˈsum .",
+    "upland": "loˈsaluw ˈorɪ ˈsum ."
+  },
+  {
+    "title": "The last crossing",
+    "speaker": "A",
+    "text": "Ti{H02:L} yal na{H02:R}!",
+    "translation": "Call them!",
+    "meaning": {
+      "force": "directive",
+      "event": {
+        "source": "B",
+        "target": "na",
+        "relation": "yal",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "yal",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "yal",
+        "na"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "yal"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "approach",
+      "orbit": false,
+      "path": [
+        "withdraw",
+        "approach"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ],
+        [
+          "approach",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "contacts": [
+        1,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlitɪ ˈjal ˈnala !",
+    "landing": "ˈlitɪ ˈjal ˈnala !",
+    "upland": "ˈlitɪ ˈjal ˈnala !"
+  },
+  {
+    "title": "The last crossing",
+    "speaker": "B",
+    "text": "Mi{H02:L} tamu yal na{H02:R}.",
+    "translation": "I already called them.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "B",
+        "target": "na",
+        "relation": "yal",
+        "frame": [],
+        "aspect": "tamu"
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "yal",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "yal"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            5
+          ],
+          "negative": []
+        },
+        "traces": [
+          5
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "approach",
+      "orbit": false,
+      "path": [
+        "withdraw",
+        "approach"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ],
+        [
+          "approach",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        3
+      ],
+      "contacts": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlimɪ ˈtamu ˈjal ˈnala .",
+    "landing": "ˈlimɪ ˈtamu ˈjal ˈnala .",
+    "upland": "ˈlimɪ ˈtamu ˈjal ˈnala ."
+  },
+  {
+    "title": "The last crossing",
+    "speaker": "A",
+    "text": "Ti{H02:L} ettu ler soru{H02:R}?",
+    "translation": "Did you hear an answer?",
+    "meaning": {
+      "force": "ask",
+      "event": {
+        "source": "B",
+        "target": "soru",
+        "relation": "ler",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "ler",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "ler"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "withdraw",
+        "approach",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ],
+        [
+          "approach",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        3
+      ],
+      "contacts": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlitɪ AYE-TOO-TAH ˈlɛr soˈrula ?",
+    "landing": "ˈlitɪ AYE-TOO-TAH ˈlɛr soˈrula ?",
+    "upland": "ˈlitɪ AYE-TOO-TAH ˈlɛr soˈrula ?"
+  },
+  {
+    "title": "The last crossing",
+    "speaker": "B",
+    "text": "Ne.",
+    "translation": "No.",
+    "meaning": {
+      "force": "answer",
+      "event": {
+        "source": "B",
+        "target": "soru",
+        "relation": "ler",
+        "frame": []
+      },
+      "negative": true,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "ler",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          1
+        ],
+        "words": [
+          "ne"
+        ],
+        "proposed_pair": [],
+        "basis": "medial fallback"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "negative",
+          "positive": [],
+          "negative": [
+            6
+          ]
+        },
+        "traces": [
+          6
+        ]
+      },
+      "recalled": {
+        "source": "B",
+        "target": "soru",
+        "relation": "ler",
+        "frame": []
+      },
+      "estimate": {
+        "peaks": [
+          1
+        ],
+        "group": [],
+        "visits": [
+          3
+        ],
+        "dependencies": []
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "withdraw",
+        "approach",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ],
+        [
+          "approach",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1
+      ],
+      "contacts": [
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈnɛ .",
+    "landing": "ˈnɛ .",
+    "upland": "ˈnɛ ."
+  },
+  {
+    "title": "The last crossing",
+    "speaker": "B",
+    "text": "Mi{H02:L} ler wesha{H02:R}.",
+    "translation": "I heard the trace of a voice.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "B",
+        "target": "wesha",
+        "relation": "ler",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "ler",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "ler",
+        "wesha"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "ler"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "open_slot": "source",
+      "retained": [
+        "relation",
+        "target"
+      ],
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            7
+          ],
+          "negative": []
+        },
+        "traces": [
+          7
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "withdraw",
+        "approach",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ],
+        [
+          "approach",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "contacts": [
+        1,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlimɪ ˈlɛr wɛˈʃala .",
+    "landing": "ˈlimɪ ˈlɛr wɛˈʃala .",
+    "upland": "ˈlimɪ ˈlɛr wɛˈsala ."
+  },
+  {
+    "title": "The last crossing",
+    "speaker": "A",
+    "text": "Mir{H02:L} dun ga rum.",
+    "translation": "We'll go to the bridge without you.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "mir",
+        "relation": "dun",
+        "frame": [],
+        "adjuncts": {
+          "ga": "rum"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "dun",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "dun"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            8
+          ],
+          "negative": []
+        },
+        "traces": [
+          8
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "withdraw",
+      "orbit": false,
+      "path": [
+        "withdraw",
+        "approach",
+        "stop",
+        "withdraw"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ],
+        [
+          "approach",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        3,
+        2
+      ],
+      "contacts": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlimɪr ˈdun ˈga ˈrum .",
+    "landing": "ˈlimɪr ˈduŋ ga ˈrum .",
+    "upland": "ˈlimɪr ˈduŋ ga ˈrum ."
+  },
+  {
+    "title": "The last crossing",
+    "speaker": "B",
+    "text": "Min{H02:L} dun ga rum.",
+    "translation": "We will all go to the bridge.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "min",
+        "relation": "dun",
+        "frame": [],
+        "adjuncts": {
+          "ga": "rum"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "dun",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "dun"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            9
+          ],
+          "negative": []
+        },
+        "traces": [
+          9
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "withdraw",
+      "orbit": false,
+      "path": [
+        "withdraw",
+        "approach",
+        "stop",
+        "withdraw",
+        "withdraw"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ],
+        [
+          "approach",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ],
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        3,
+        2
+      ],
+      "contacts": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlimɪn ˈdun ˈga ˈrum .",
+    "landing": "ˈlimɪn ˈduŋ ga ˈrum .",
+    "upland": "ˈlimɪn ˈduŋ ga ˈrum ."
+  },
+  {
+    "title": "The last crossing",
+    "speaker": "B",
+    "text": "Lambu lambu mazkad mazkad.",
+    "translation": "It's all right. You're safe with me.",
+    "meaning": {
+      "force": "reassurance",
+      "context": {
+        "self": {
+          "speaker": "B",
+          "position": 2,
+          "visited": true
+        },
+        "other": {
+          "listener": "A",
+          "basis": 12,
+          "position": 4,
+          "inherits": [
+            1,
+            2,
+            3
+          ]
+        },
+        "arrangement": "grouped",
+        "tree": [
+          [
+            "lambu",
+            "lambu"
+          ],
+          [
+            "mazkad",
+            "mazkad"
+          ]
+        ],
+        "reading": "reassurance"
+      },
+      "steps": [
+        {
+          "at": 1,
+          "word": "lambu",
+          "count": 1,
+          "force": "self-recognition",
+          "effects": {
+            "self": {
+              "speaker": "B",
+              "position": 1,
+              "visited": true
+            }
+          }
+        },
+        {
+          "at": 2,
+          "word": "lambu",
+          "count": 1,
+          "force": "self-recognition",
+          "effects": {
+            "self": {
+              "speaker": "B",
+              "position": 2,
+              "visited": true
+            }
+          }
+        },
+        {
+          "at": 3,
+          "word": "mazkad",
+          "count": 1,
+          "force": "recognition with implied self-knowledge",
+          "effects": {
+            "other": {
+              "listener": "A",
+              "basis": 12,
+              "position": 3
+            }
+          }
+        },
+        {
+          "at": 4,
+          "word": "mazkad",
+          "count": 1,
+          "force": "recognition with implied self-knowledge",
+          "effects": {
+            "other": {
+              "listener": "A",
+              "basis": 12,
+              "position": 4,
+              "inherits": [
+                1,
+                2,
+                3
+              ]
+            }
+          }
+        }
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "lambu"
+        ],
+        "proposed_pair": [],
+        "basis": "medial fallback"
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "withdraw",
+      "orbit": false,
+      "path": [
+        "withdraw",
+        "approach",
+        "stop",
+        "withdraw",
+        "withdraw"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ],
+        [
+          "approach",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ],
+        [
+          "withdraw",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        3,
+        2
+      ],
+      "contacts": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "LAH-MAH-BAH-HOO LAH-MAH-BAH-HOO MAH-ZUH-AH-KAH-DEE MAH-ZUH-AH-KAH-DEE .",
+    "landing": "LAH-MAH-BAH-HOO LAH-MAH-BAH-HOO MAH-ZUH-AH-KAH-DEE MAH-ZUH-AH-KAH-DEE .",
+    "upland": "LAH-MAH-BAH-HOO LAH-MAH-BAH-HOO MAH-ZUH-AH-KAH-DEE MAH-ZUH-AH-KAH-DEE ."
+  },
+  {
+    "title": "The copyist",
+    "speaker": "A",
+    "text": "Mi{H02:L} rue gashim sel{H02:R} en shera.",
+    "translation": "I copy the record every morning.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "target": "sel",
+        "relation": "gashim",
+        "frame": [],
+        "adjuncts": {
+          "en": "shera"
+        },
+        "aspect": "rue"
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "gashim",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "gashim"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            6,
+            3
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "unlocated",
+      "orbit": false,
+      "path": [],
+      "recognized": false,
+      "places": [],
+      "frames": []
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        5,
+        4,
+        3
+      ],
+      "contacts": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlimɪ ˈruɛ ˈgaʃɪm sɛˈləla ˈɛn ˈʃɛra .",
+    "landing": "ˈlimɪ ˈruɛ ˈgaʃɪm sɛˈləla ɛn ˈʃɛra .",
+    "upland": "ˈlimɪ ˈruɛ ˈgasɪm sɛˈləla ɛn ˈsɛra ."
+  },
+  {
+    "title": "The copyist",
+    "speaker": "A",
+    "text": "Mi{H02:L} ore nemu, sayi sel{H02:L} gelu.",
+    "translation": "I already know the record is false.",
+    "meaning": {
+      "force": "content",
+      "first": {
+        "force": "assert",
+        "event": {
+          "source": "A",
+          "target": "following clause",
+          "relation": "nemu",
+          "frame": [
+            "ore"
+          ]
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "nemu",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            3
+          ],
+          "words": [
+            "nemu"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              2
+            ],
+            "negative": []
+          },
+          "traces": [
+            2
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            3
+          ],
+          "group": [],
+          "visits": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "dependencies": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        }
+      },
+      "following": {
+        "force": "assert",
+        "event": {
+          "source": "sel",
+          "relation": "gelu",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": true,
+        "perspective": {
+          "proposition": "gelu",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            2
+          ],
+          "words": [
+            "gelu"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              3
+            ],
+            "negative": []
+          },
+          "traces": [
+            3
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            2
+          ],
+          "group": [],
+          "visits": [
+            2,
+            3
+          ],
+          "dependencies": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      "continues": false,
+      "context": {
+        "support": {
+          "status": "positive",
+          "positive": [
+            2
+          ],
+          "negative": []
+        },
+        "traces": [
+          2
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          3,
+          6
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "unlocated",
+      "orbit": false,
+      "path": [],
+      "recognized": false,
+      "places": [],
+      "frames": []
+    },
+    "path": [
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3
+        ],
+        "contacts": [
+          1,
+          1,
+          1
+        ],
+        "final_influence": false
+      },
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2
+        ],
+        "contacts": [
+          1,
+          1
+        ],
+        "final_influence": false
+      }
+    ],
+    "court": "ˈlimɪ ˈorɛ ˈnɛmu , ˈsajɪ ˈlɛsɛl ˈgɛlu .",
+    "landing": "ˈlimɪj ˈorɛ ˈnɛmu , ˈsajɪ ˈlɛsɛl ˈgɛlu .",
+    "upland": "ˈlimɪj ˈorɛ ˈnɛmu , ˈsajɪ ˈlɛsɛl ˈgɛlu ."
+  },
+  {
+    "title": "The copyist",
+    "speaker": "B",
+    "text": "Ti{H02:L} ettu wora gashim lu{H02:R}?",
+    "translation": "Must you copy it?",
+    "meaning": {
+      "force": "ask",
+      "event": {
+        "source": "A",
+        "target": "lu",
+        "relation": "gashim",
+        "frame": [],
+        "mode": "wora"
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "gashim",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          4
+        ],
+        "words": [
+          "gashim"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          4
+        ],
+        "group": [],
+        "visits": [
+          0,
+          1,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            4
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        4
+      ],
+      "contacts": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlitɪ AYE-TOO-TAH ˈwora ˈgaʃɪm ˈlulo ?",
+    "landing": "ˈlitɪ AYE-TOO-TAH ˈwora ˈgaʃɪm ˈlulo ?",
+    "upland": "ˈlitɪ AYE-TOO-TAH ˈwora ˈgasɪm ˈlulo ?"
+  },
+  {
+    "title": "The copyist",
+    "speaker": "A",
+    "text": "Mi{H02:L} wora gashim lu{H02:R}, tale mi{H02:L} walu toma{H02:R}.",
+    "translation": "I must copy it if I want bread.",
+    "meaning": {
+      "force": "condition",
+      "first": {
+        "force": "assert",
+        "event": {
+          "source": "A",
+          "target": "lu",
+          "relation": "gashim",
+          "frame": [],
+          "mode": "wora"
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "gashim",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            3
+          ],
+          "words": [
+            "gashim"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              3
+            ],
+            "negative": []
+          },
+          "traces": [
+            3
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            3
+          ],
+          "group": [],
+          "visits": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "dependencies": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        }
+      },
+      "following": {
+        "force": "assert",
+        "event": {
+          "source": "A",
+          "target": "toma",
+          "relation": "walu",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "walu",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": [
+          "walu",
+          "toma"
+        ],
+        "forecast": {
+          "positions": [
+            2
+          ],
+          "words": [
+            "walu"
+          ],
+          "proposed_pair": [
+            2,
+            3
+          ],
+          "basis": "relation and any interrogative"
+        },
+        "open_slot": "source",
+        "retained": [
+          "relation",
+          "target"
+        ],
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              4
+            ],
+            "negative": []
+          },
+          "traces": [
+            4
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            2
+          ],
+          "group": [
+            2,
+            3
+          ],
+          "visits": [
+            2,
+            3,
+            2
+          ],
+          "dependencies": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        }
+      },
+      "continues": false,
+      "estimate": {
+        "peaks": [
+          3,
+          7
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          1,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            7
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": [
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3,
+          4,
+          3
+        ],
+        "contacts": [
+          1,
+          1,
+          2,
+          1
+        ],
+        "final_influence": false
+      },
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "contacts": [
+          1,
+          2,
+          1
+        ],
+        "final_influence": false
+      }
+    ],
+    "court": "ˈlimɪ ˈwora ˈgaʃɪm ˈlulo , ˈtalɛ ˈlimɪ ˈwalu toˈmala .",
+    "landing": "ˈlimɪ ˈwora ˈgaʃɪm ˈlulo , ˈtalɛ ˈlimɪ ˈwalu toˈmala .",
+    "upland": "ˈlimɪ ˈwora ˈgasɪm ˈlulo , ˈtalɛ ˈlimɪ ˈwalu toˈmala ."
+  },
+  {
+    "title": "The copyist",
+    "speaker": "B",
+    "text": "Ti{H02:L} bai gashim neth{H02:R}.",
+    "translation": "You could copy the truth.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "target": "neth",
+        "relation": "gashim",
+        "frame": [],
+        "mode": "bai"
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "gashim",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "gashim"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            3
+          ],
+          "negative": []
+        },
+        "traces": [
+          3
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        3
+      ],
+      "contacts": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlitɪ ˈbaɪ ˈgaʃɪm nɛˈθəla .",
+    "landing": "ˈlitɪ ˈbaɪ ˈgaʃɪm nɛˈθəla .",
+    "upland": "ˈlitɪ ˈbaɪ ˈgasɪm nɛˈtəla ."
+  },
+  {
+    "title": "The copyist",
+    "speaker": "A",
+    "text": "Neth{H02:L} ne pu toma{H02:R} ga mey.",
+    "translation": "The truth gives the child no bread.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "neth",
+        "target": "toma",
+        "relation": "pu",
+        "frame": [],
+        "adjuncts": {
+          "ga": "mey"
+        }
+      },
+      "negative": true,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "pu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "pu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "negative",
+          "positive": [],
+          "negative": [
+            4
+          ]
+        },
+        "traces": [
+          4
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            6,
+            3
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        5,
+        4,
+        3
+      ],
+      "contacts": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "lɛˈnɛθə ˈnɛ ˈpu toˈmala ˈga ˈmɛjə .",
+    "landing": "lɛˈnɛθə nɛ ˈpu toˈmala ga ˈmɛjə .",
+    "upland": "lɛˈnɛtə nɛ ˈpu toˈmala ga ˈmejə ."
+  },
+  {
+    "title": "The copyist",
+    "speaker": "B",
+    "text": "Mey{H02:L} yoi bim sel{H02:R}.",
+    "translation": "The child is going to read the record.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "mey",
+        "target": "sel",
+        "relation": "bim",
+        "frame": [],
+        "mode": "yoi"
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "bim",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "bim"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            5
+          ],
+          "negative": []
+        },
+        "traces": [
+          5
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        3
+      ],
+      "contacts": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "lɛˈmɛjə ˈjoɪ ˈbɪm sɛˈləla .",
+    "landing": "lɛˈmɛjə ˈjoɪ ˈbɪm sɛˈləla .",
+    "upland": "lɛˈmejə ˈjoɪ ˈbɪm sɛˈləla ."
+  },
+  {
+    "title": "The copyist",
+    "speaker": "A",
+    "text": "Na{H02:L} bai bim lu{H02:R} no.",
+    "translation": "They can read it now.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "na",
+        "target": "lu",
+        "relation": "bim",
+        "frame": [
+          "no"
+        ],
+        "mode": "bai"
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "bim",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "bim"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            6
+          ],
+          "negative": []
+        },
+        "traces": [
+          6
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3
+      ],
+      "contacts": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlona ˈbaɪ ˈbɪm ˈlulo ˈno .",
+    "landing": "ˈlona ˈbaɪ ˈbɪm ˈlulo ˈno .",
+    "upland": "ˈlona ˈbaɪ ˈbɪm ˈlulo ˈno ."
+  },
+  {
+    "title": "The copyist",
+    "speaker": "B",
+    "text": "Na{H02:L} ettu nemu, sayi ti{H02:L} ser lu{H02:R}?",
+    "translation": "Do they know you wrote it?",
+    "meaning": {
+      "force": "ask content",
+      "first": {
+        "force": "ask",
+        "event": {
+          "source": "na",
+          "target": "following clause",
+          "relation": "nemu",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "nemu",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            3
+          ],
+          "words": [
+            "nemu"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "proposed_motion": null,
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          }
+        },
+        "estimate": {
+          "peaks": [
+            3
+          ],
+          "group": [],
+          "visits": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "dependencies": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        }
+      },
+      "following": {
+        "force": "ask confirmation",
+        "event": {
+          "source": "A",
+          "target": "lu",
+          "relation": "ser",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "ser",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": [
+          "ser",
+          "lu"
+        ],
+        "forecast": {
+          "positions": [
+            2
+          ],
+          "words": [
+            "ser"
+          ],
+          "proposed_pair": [
+            2,
+            3
+          ],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "proposed_motion": null,
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          }
+        },
+        "estimate": {
+          "peaks": [
+            2
+          ],
+          "group": [
+            2,
+            3
+          ],
+          "visits": [
+            2,
+            3,
+            2
+          ],
+          "dependencies": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        }
+      },
+      "continues": false,
+      "estimate": {
+        "peaks": [
+          3,
+          6
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            6
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "stop",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": [
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3
+        ],
+        "contacts": [
+          1,
+          1,
+          1
+        ],
+        "final_influence": false
+      },
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "contacts": [
+          1,
+          2,
+          1
+        ],
+        "final_influence": false
+      }
+    ],
+    "court": "ˈlona AYE-TOO-TAH ˈnɛmu , ˈsajɪ ˈlitɪ ˈsɛr ˈlulo ?",
+    "landing": "ˈlona AYE-TOO-TAH ˈnɛmu , ˈsajɪ ˈlitɪ ˈsɛr ˈlulo ?",
+    "upland": "ˈlona AYE-TOO-TAH ˈnɛmu , ˈsajɪ ˈlitɪ ˈsɛr ˈlulo ?"
+  },
+  {
+    "title": "The copyist",
+    "speaker": "A",
+    "text": "Na{H02:L} ser lu{H02:R}.",
+    "translation": "They wrote it.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "na",
+        "target": "lu",
+        "relation": "ser",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "ser",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "ser",
+        "lu"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "ser"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "open_slot": "source",
+      "retained": [
+        "relation",
+        "target"
+      ],
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            7
+          ],
+          "negative": []
+        },
+        "traces": [
+          7
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "stop",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "contacts": [
+        1,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlona ˈsɛr ˈlulo .",
+    "landing": "ˈlona ˈsɛr ˈlulo .",
+    "upland": "ˈlona ˈsɛr ˈlulo ."
+  },
+  {
+    "title": "The copyist",
+    "speaker": "A",
+    "text": "Mi{H02:L} gashim lu{H02:R}.",
+    "translation": "I copy it.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "target": "lu",
+        "relation": "gashim",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "gashim",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "gashim",
+        "lu"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "gashim"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "open_slot": "source",
+      "retained": [
+        "relation",
+        "target"
+      ],
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            8
+          ],
+          "negative": []
+        },
+        "traces": [
+          8
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "stop",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [],
+      "frames": [
+        [
+          "stop",
+          [],
+          false,
+          false
+        ],
+        [
+          "stop",
+          [],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "contacts": [
+        1,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlimɪ ˈgaʃɪm ˈlulo .",
+    "landing": "ˈlimɪ ˈgaʃɪm ˈlulo .",
+    "upland": "ˈlimɪ ˈgasɪm ˈlulo ."
+  },
+  {
+    "title": "One who came back",
+    "speaker": "A",
+    "text": "Mi{H02:L} rimu{U01:U}.",
+    "translation": "I rose.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "relation": "rimu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "rimu",
+        "construal": [
+          "U01:U"
+        ],
+        "position": [
+          0,
+          1
+        ],
+        "arms": [
+          [
+            0,
+            1
+          ]
+        ],
+        "interpretation": [
+          "shift (experienced)"
+        ],
+        "docks": [
+          {
+            "sign": "U01",
+            "path": "U",
+            "cell": 1
+          }
+        ]
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "rimu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [
+          "U01:U"
+        ],
+        "endpoint": [
+          0,
+          1
+        ],
+        "arms": [
+          [
+            0,
+            1
+          ]
+        ],
+        "interpretation": [
+          "shift (experienced)"
+        ],
+        "docks": [
+          {
+            "sign": "U01",
+            "path": "U",
+            "cell": 1
+          }
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "move toward above · rise",
+          "orbit": false,
+          "path": [
+            "goU"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              0,
+              1
+            ]
+          ],
+          "frames": [
+            [
+              "goU",
+              [
+                [
+                  0,
+                  1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "ascent",
+      "orbit": false,
+      "path": [
+        "ascent"
+      ],
+      "recognized": false,
+      "places": [
+        [
+          0,
+          1
+        ]
+      ],
+      "frames": [
+        [
+          "ascent",
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2
+      ],
+      "contacts": [
+        1,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlimɪ siˈrimu .",
+    "landing": "ˈlimɪj siˈrimu .",
+    "upland": "ˈlimɪj siˈrimu ."
+  },
+  {
+    "title": "One who came back",
+    "speaker": "A",
+    "text": "Mi{H02:L} tori, da mi{H02:L} mas.",
+    "translation": "I turned and died.",
+    "meaning": {
+      "force": "sequence",
+      "first": {
+        "force": "assert",
+        "event": {
+          "source": "A",
+          "relation": "tori",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "tori",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            2
+          ],
+          "words": [
+            "tori"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "movement": {
+            "subject": "A",
+            "before": "move toward above · rise",
+            "phase": "turn",
+            "orbit": false,
+            "path": [
+              "goU",
+              "turn"
+            ],
+            "recognized": false,
+            "places": [],
+            "frames": [
+              [
+                "goU",
+                [
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                false,
+                false
+              ],
+              [
+                "turn",
+                [],
+                false,
+                false
+              ]
+            ],
+            "adopted": true
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              2
+            ],
+            "negative": []
+          },
+          "traces": [
+            2
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            2
+          ],
+          "group": [],
+          "visits": [
+            2,
+            3
+          ],
+          "dependencies": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      "following": {
+        "force": "assert",
+        "event": {
+          "source": "A",
+          "relation": "mas",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "mas",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            2
+          ],
+          "words": [
+            "mas"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "movement": {
+            "subject": "A",
+            "before": "turn",
+            "phase": "death",
+            "orbit": false,
+            "path": [
+              "goU",
+              "turn",
+              "death"
+            ],
+            "recognized": false,
+            "places": [
+              [
+                -1,
+                -1
+              ]
+            ],
+            "frames": [
+              [
+                "goU",
+                [
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                false,
+                false
+              ],
+              [
+                "turn",
+                [],
+                false,
+                false
+              ],
+              [
+                "death",
+                [
+                  [
+                    -1,
+                    -1
+                  ]
+                ],
+                false,
+                false
+              ]
+            ],
+            "adopted": true
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              3
+            ],
+            "negative": []
+          },
+          "traces": [
+            3
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            2
+          ],
+          "group": [],
+          "visits": [
+            2,
+            3
+          ],
+          "dependencies": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      "continues": false,
+      "estimate": {
+        "peaks": [
+          2,
+          5
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "death",
+      "orbit": false,
+      "path": [
+        "ascent",
+        "turn",
+        "death"
+      ],
+      "recognized": false,
+      "places": [
+        [
+          -1,
+          -1
+        ]
+      ],
+      "frames": [
+        [
+          "ascent",
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "turn",
+          [],
+          false,
+          false
+        ],
+        [
+          "death",
+          [
+            [
+              -1,
+              -1
+            ]
+          ],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": [
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2
+        ],
+        "contacts": [
+          1,
+          1
+        ],
+        "final_influence": false
+      },
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2
+        ],
+        "contacts": [
+          1,
+          1
+        ],
+        "final_influence": false
+      }
+    ],
+    "court": "ˈlimɪ ˈtorɪ , ˈda ˈlimɪ ˈmas .",
+    "landing": "ˈlimɪ ˈtorɪ , ˈda ˈlimɪ ˈmas .",
+    "upland": "ˈlimɪ ˈtorɪ , ˈda ˈlimɪ ˈmas ."
+  },
+  {
+    "title": "One who came back",
+    "speaker": "A",
+    "text": "Mi{H02:L} resu, wan mi{H02:L} tori{Q02:UL}.",
+    "translation": "I rose again while I was still turning about the truth.",
+    "meaning": {
+      "force": "during",
+      "first": {
+        "force": "assert",
+        "event": {
+          "source": "A",
+          "relation": "resu",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "resu",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            2
+          ],
+          "words": [
+            "resu"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "movement": {
+            "subject": "A",
+            "before": "orbit",
+            "phase": "resurrection",
+            "orbit": true,
+            "path": [
+              "goU",
+              "turn",
+              "death",
+              "bendUL",
+              "orbit",
+              "resurrection"
+            ],
+            "recognized": false,
+            "places": [
+              [
+                -1,
+                0
+              ]
+            ],
+            "frames": [
+              [
+                "goU",
+                [
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                false,
+                false
+              ],
+              [
+                "turn",
+                [],
+                false,
+                false
+              ],
+              [
+                "death",
+                [
+                  [
+                    -1,
+                    -1
+                  ]
+                ],
+                false,
+                false
+              ],
+              [
+                "bendUL",
+                [
+                  [
+                    -1,
+                    1
+                  ]
+                ],
+                false,
+                false
+              ],
+              [
+                "orbit",
+                [],
+                true,
+                false
+              ],
+              [
+                "resurrection",
+                [
+                  [
+                    -1,
+                    0
+                  ]
+                ],
+                true,
+                false
+              ]
+            ],
+            "adopted": true
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              5
+            ],
+            "negative": []
+          },
+          "traces": [
+            5
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            2
+          ],
+          "group": [],
+          "visits": [
+            2,
+            3
+          ],
+          "dependencies": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      "following": {
+        "force": "assert",
+        "event": {
+          "source": "A",
+          "relation": "tori",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "tori",
+          "construal": [
+            "Q02:UL"
+          ],
+          "position": null,
+          "arms": [],
+          "interpretation": [
+            "turn (experienced + inherited)"
+          ],
+          "docks": [
+            {
+              "sign": "Q02",
+              "path": "UL",
+              "cell": 1
+            }
+          ],
+          "readings": [
+            "at upper left · remembered after loss"
+          ]
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            2
+          ],
+          "words": [
+            "tori"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [
+            "Q02:UL"
+          ],
+          "endpoint": null,
+          "arms": [],
+          "interpretation": [
+            "turn (experienced + inherited)"
+          ],
+          "docks": [
+            {
+              "sign": "Q02",
+              "path": "UL",
+              "cell": 1
+            }
+          ],
+          "prior_support": {
+            "status": "positive",
+            "positive": [
+              2
+            ],
+            "negative": []
+          },
+          "movement": {
+            "subject": "A",
+            "before": "death",
+            "phase": "orbit",
+            "orbit": true,
+            "path": [
+              "goU",
+              "turn",
+              "death",
+              "bendUL",
+              "orbit"
+            ],
+            "recognized": false,
+            "places": [],
+            "frames": [
+              [
+                "goU",
+                [
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                false,
+                false
+              ],
+              [
+                "turn",
+                [],
+                false,
+                false
+              ],
+              [
+                "death",
+                [
+                  [
+                    -1,
+                    -1
+                  ]
+                ],
+                false,
+                false
+              ],
+              [
+                "bendUL",
+                [
+                  [
+                    -1,
+                    1
+                  ]
+                ],
+                false,
+                false
+              ],
+              [
+                "orbit",
+                [],
+                true,
+                false
+              ]
+            ],
+            "adopted": true
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              2,
+              4
+            ],
+            "negative": []
+          },
+          "traces": [
+            4
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            2
+          ],
+          "group": [],
+          "visits": [
+            2,
+            3
+          ],
+          "dependencies": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      "continues": true,
+      "estimate": {
+        "peaks": [
+          2,
+          5
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "resurrection",
+      "orbit": true,
+      "path": [
+        "ascent",
+        "turn",
+        "death",
+        "orbit",
+        "resurrection"
+      ],
+      "recognized": false,
+      "places": [
+        [
+          -1,
+          0
+        ]
+      ],
+      "frames": [
+        [
+          "ascent",
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "turn",
+          [],
+          false,
+          false
+        ],
+        [
+          "death",
+          [
+            [
+              -1,
+              -1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "orbit",
+          [],
+          true,
+          false
+        ],
+        [
+          "resurrection",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          true,
+          false
+        ]
+      ]
+    },
+    "path": [
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2
+        ],
+        "contacts": [
+          1,
+          1
+        ],
+        "final_influence": false
+      },
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2
+        ],
+        "contacts": [
+          1,
+          1
+        ],
+        "final_influence": false
+      }
+    ],
+    "court": "ˈlimɪ ˈrɛsu , ˈwan ˈlimɪ tutuˈriwi .",
+    "landing": "ˈlimɪ ˈrɛsu , ˈwan ˈlimɪj tutuˈriwi .",
+    "upland": "ˈlimɪ ˈrɛsu , ˈwan ˈlimɪj tutuˈriwi ."
+  },
+  {
+    "title": "One who came back",
+    "speaker": "B",
+    "text": "Hoyoyin ettu waggamashami?",
+    "translation": "Who are you?",
+    "meaning": {
+      "force": "ask identity",
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "ettu"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "medial fallback"
+      },
+      "context": {},
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "ascent",
+        "turn",
+        "death",
+        "orbit",
+        "resurrection",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [
+        [
+          -1,
+          0
+        ]
+      ],
+      "frames": [
+        [
+          "ascent",
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "turn",
+          [],
+          false,
+          false
+        ],
+        [
+          "death",
+          [
+            [
+              -1,
+              -1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "orbit",
+          [],
+          true,
+          false
+        ],
+        [
+          "resurrection",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          true,
+          false
+        ],
+        [
+          "stop",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "contacts": [
+        1,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "HOY-OH-YEE-IN AYE-TOO-TAH WAH-GEE-HAH-MAH-SHEE-MAH-HEE-ME ?",
+    "landing": "HOY-OH-YEE-IN AYE-TOO-TAH WAH-GEE-HAH-MAH-SHEE-MAH-HEE-ME ?",
+    "upland": "HOY-OH-YEE-IN AYE-TOO-TAH WAH-GEE-HAH-MAH-SHEE-MAH-HEE-ME ?"
+  },
+  {
+    "title": "One who came back",
+    "speaker": "A",
+    "text": "Lambu mazkad.",
+    "translation": "I know what I am. So I know what you are, too.",
+    "meaning": {
+      "force": "recognize the other through self-recognition",
+      "context": {
+        "self": {
+          "speaker": "A",
+          "position": 1,
+          "visited": true
+        },
+        "other": {
+          "listener": "B",
+          "basis": 5,
+          "position": 2,
+          "inherits": [
+            1
+          ]
+        }
+      },
+      "steps": [
+        {
+          "at": 1,
+          "word": "lambu",
+          "count": 1,
+          "force": "self-recognition",
+          "effects": {
+            "self": {
+              "speaker": "A",
+              "position": 1,
+              "visited": true
+            }
+          }
+        },
+        {
+          "at": 2,
+          "word": "mazkad",
+          "count": 1,
+          "force": "recognition with implied self-knowledge",
+          "effects": {
+            "other": {
+              "listener": "B",
+              "basis": 5,
+              "position": 2,
+              "inherits": [
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "forecast": {
+        "positions": [
+          1
+        ],
+        "words": [
+          "lambu"
+        ],
+        "proposed_pair": [],
+        "basis": "medial fallback"
+      },
+      "estimate": {
+        "peaks": [
+          1
+        ],
+        "group": [],
+        "visits": [
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "ascent",
+        "turn",
+        "death",
+        "orbit",
+        "resurrection",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [
+        [
+          -1,
+          0
+        ]
+      ],
+      "frames": [
+        [
+          "ascent",
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "turn",
+          [],
+          false,
+          false
+        ],
+        [
+          "death",
+          [
+            [
+              -1,
+              -1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "orbit",
+          [],
+          true,
+          false
+        ],
+        [
+          "resurrection",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          true,
+          false
+        ],
+        [
+          "stop",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2
+      ],
+      "contacts": [
+        1,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "LAH-MAH-BAH-HOO MAH-ZUH-AH-KAH-DEE .",
+    "landing": "LAH-MAH-BAH-HOO MAH-ZUH-AH-KAH-DEE .",
+    "upland": "LAH-MAH-BAH-HOO MAH-ZUH-AH-KAH-DEE ."
+  },
+  {
+    "title": "One who came back",
+    "speaker": "B",
+    "text": "Mi{H02:L} nar ti{H02:R}, go mi{H02:L} ne nar ti sai bez{H02:R}.",
+    "translation": "I see you, but I cannot see your shadow.",
+    "meaning": {
+      "force": "contrast",
+      "first": {
+        "force": "assert",
+        "event": {
+          "source": "B",
+          "target": "A",
+          "relation": "nar",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "nar",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": [
+          "nar",
+          "ti"
+        ],
+        "forecast": {
+          "positions": [
+            2
+          ],
+          "words": [
+            "nar"
+          ],
+          "proposed_pair": [
+            2,
+            3
+          ],
+          "basis": "relation and any interrogative"
+        },
+        "open_slot": "source",
+        "retained": [
+          "relation",
+          "target"
+        ],
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "positive",
+            "positive": [
+              6
+            ],
+            "negative": []
+          },
+          "traces": [
+            6
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            2
+          ],
+          "group": [
+            2,
+            3
+          ],
+          "visits": [
+            2,
+            3,
+            2
+          ],
+          "dependencies": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        }
+      },
+      "following": {
+        "force": "assert",
+        "event": {
+          "source": "B",
+          "target": {
+            "head": "bez",
+            "owner": "A"
+          },
+          "relation": "nar",
+          "frame": []
+        },
+        "negative": true,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "nar",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": null,
+        "forecast": {
+          "positions": [
+            3
+          ],
+          "words": [
+            "nar"
+          ],
+          "proposed_pair": [],
+          "basis": "relation and any interrogative"
+        },
+        "context": {
+          "route": [],
+          "endpoint": [
+            0,
+            0
+          ],
+          "prior_support": {
+            "status": "neither",
+            "positive": [],
+            "negative": []
+          },
+          "support": {
+            "status": "negative",
+            "positive": [],
+            "negative": [
+              7
+            ]
+          },
+          "traces": [
+            7
+          ]
+        },
+        "estimate": {
+          "peaks": [
+            3
+          ],
+          "group": [],
+          "visits": [
+            1,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "dependencies": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ]
+        }
+      },
+      "continues": false,
+      "estimate": {
+        "peaks": [
+          2,
+          7
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            10,
+            7
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "ascent",
+        "turn",
+        "death",
+        "orbit",
+        "resurrection",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [
+        [
+          -1,
+          0
+        ]
+      ],
+      "frames": [
+        [
+          "ascent",
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "turn",
+          [],
+          false,
+          false
+        ],
+        [
+          "death",
+          [
+            [
+              -1,
+              -1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "orbit",
+          [],
+          true,
+          false
+        ],
+        [
+          "resurrection",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          true,
+          false
+        ],
+        [
+          "stop",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": [
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "contacts": [
+          1,
+          2,
+          1
+        ],
+        "final_influence": false
+      },
+      {
+        "status": "proposed performance",
+        "visits": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          5,
+          4,
+          3
+        ],
+        "contacts": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        "final_influence": false
+      }
+    ],
+    "court": "ˈlimɪ ˈnar ˈtɪlɪ , ˈgo ˈlimɪ ˈnɛ ˈnar ˈtɪ ˈsaɪ bɛˈzəla .",
+    "landing": "ˈlimɪ ˈnar ˈtɪlɪ , ˈgo ˈlimɪ nɛ ˈnar ˈtɪ ˈsaɪ bɛˈzəla .",
+    "upland": "ˈlimɪ ˈnar ˈtɪlɪ , ˈgo ˈlimɪ nɛ ˈnar ˈtɪ ˈsaɪ bɛˈzəla ."
+  },
+  {
+    "title": "One who came back",
+    "speaker": "A",
+    "text": "Mi sai bez{H02:L} relu en malo.",
+    "translation": "My shadow stayed at the grave.",
+    "meaning": {
+      "force": "assert",
+      "event": {
+        "source": {
+          "head": "bez",
+          "owner": "A"
+        },
+        "relation": "relu",
+        "frame": [],
+        "adjuncts": {
+          "en": "malo"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "relu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          4
+        ],
+        "words": [
+          "relu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            8
+          ],
+          "negative": []
+        },
+        "traces": [
+          8
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          4
+        ],
+        "group": [],
+        "visits": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            6,
+            4
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "ascent",
+        "turn",
+        "death",
+        "orbit",
+        "resurrection",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [
+        [
+          -1,
+          0
+        ]
+      ],
+      "frames": [
+        [
+          "ascent",
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "turn",
+          [],
+          false,
+          false
+        ],
+        [
+          "death",
+          [
+            [
+              -1,
+              -1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "orbit",
+          [],
+          true,
+          false
+        ],
+        [
+          "resurrection",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          true,
+          false
+        ],
+        [
+          "stop",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        5,
+        4
+      ],
+      "contacts": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈmɪ ˈsaɪ ˈlɛbɛz ˈrɛlu ˈɛn ˈmalo .",
+    "landing": "ˈmɪ ˈsaɪ ˈlɛbɛz ˈrɛluw ɛm ˈmalo .",
+    "upland": "ˈmɪ ˈsaɪ ˈlɛbɛz ˈrɛluw ɛm ˈmalo ."
+  },
+  {
+    "title": "One who came back",
+    "speaker": "B",
+    "text": "Rak{H02:L} seni en malo?",
+    "translation": "Who keeps watch at the grave?",
+    "meaning": {
+      "force": "ask",
+      "event": {
+        "source": "rak",
+        "relation": "seni",
+        "frame": [],
+        "adjuncts": {
+          "en": "malo"
+        }
+      },
+      "negative": false,
+      "unknown": "source",
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "seni",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          1,
+          2
+        ],
+        "words": [
+          "rak",
+          "seni"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          1,
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          3,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "ascent",
+        "turn",
+        "death",
+        "orbit",
+        "resurrection",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [
+        [
+          -1,
+          0
+        ]
+      ],
+      "frames": [
+        [
+          "ascent",
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "turn",
+          [],
+          false,
+          false
+        ],
+        [
+          "death",
+          [
+            [
+              -1,
+              -1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "orbit",
+          [],
+          true,
+          false
+        ],
+        [
+          "resurrection",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          true,
+          false
+        ],
+        [
+          "stop",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1,
+        2,
+        3,
+        4,
+        3,
+        2,
+        1
+      ],
+      "contacts": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlorak ˈsɛnɪ ˈɛn ˈmalo ?",
+    "landing": "ˈlorak ˈsɛnɪj ɛm ˈmalo ?",
+    "upland": "ˈlorak ˈsɛnɪj ɛm ˈmalo ?"
+  },
+  {
+    "title": "One who came back",
+    "speaker": "A",
+    "text": "Mi{H02:L}.",
+    "translation": "I do.",
+    "meaning": {
+      "force": "answer",
+      "event": {
+        "source": "A",
+        "relation": "seni",
+        "frame": [],
+        "adjuncts": {
+          "en": "malo"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "seni",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [],
+        "words": [],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            9
+          ],
+          "negative": []
+        },
+        "traces": [
+          9
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          1
+        ],
+        "group": [],
+        "visits": [
+          3
+        ],
+        "dependencies": []
+      }
+    },
+    "movement": {
+      "phase": "rest",
+      "orbit": false,
+      "path": [
+        "ascent",
+        "turn",
+        "death",
+        "orbit",
+        "resurrection",
+        "stop"
+      ],
+      "recognized": false,
+      "places": [
+        [
+          -1,
+          0
+        ]
+      ],
+      "frames": [
+        [
+          "ascent",
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "turn",
+          [],
+          false,
+          false
+        ],
+        [
+          "death",
+          [
+            [
+              -1,
+              -1
+            ]
+          ],
+          false,
+          false
+        ],
+        [
+          "orbit",
+          [],
+          true,
+          false
+        ],
+        [
+          "resurrection",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          true,
+          false
+        ],
+        [
+          "stop",
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          false,
+          false
+        ]
+      ]
+    },
+    "path": {
+      "status": "proposed performance",
+      "visits": [
+        1
+      ],
+      "contacts": [
+        1
+      ],
+      "final_influence": false
+    },
+    "court": "ˈlimɪ .",
+    "landing": "ˈlimɪ .",
+    "upland": "ˈlimɪ ."
+  }
+]

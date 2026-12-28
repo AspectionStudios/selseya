@@ -1,0 +1,15 @@
+<details id="carry"><summary>Build a reply from an earlier turn</summary>
+<p class="hint">Continue after the selected turn. A place recalls the most recent assertion that reached it. A root recalls the most recent predicate bearing that exact join. Earlier turns stay intact.</p>
+<div class="bar"><select id="respond" aria-label="Reply speaker"><option>A</option><option>B</option></select><select id="backref" aria-label="Earlier record"></select></div>
+<div class="bar"><select id="kind" aria-label="Type of reply"></select></div>
+<label id="finishlabel">Finish the clause<input id="finish" value="rek." aria-label="Finish the reply"></label>
+<div class="bar"><button id="inspectreply">Preview reply</button><button id="commitreply" disabled>Insert after turn</button></div>
+<div id="askagain" hidden><p class="hint">Return to a question from the other speaker. Choose its exact mark. A short answer ending in ? offers a guess. Ne leaves room for another answer.</p>
+<div class="bar"><select id="whichask" aria-label="Earlier question"></select><button id="tryask">Preview question recall</button></div></div>
+<div id="proposal" aria-live="polite"></div>
+</details>
+<details id="forge"><summary>Build a word family</summary>
+<p class="hint">Select a base and an occupation, place, tool, result or group. Try a sentence opens a two-turn exercise. Undo edit restores this conversation.</p>
+<div class="bar"><select id="baseverb" aria-label="Base"></select><select id="rolehead" aria-label="Word family"></select><button id="workexample">Try a sentence</button></div>
+<p id="familygloss"></p>
+</details>

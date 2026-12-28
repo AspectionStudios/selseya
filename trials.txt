@@ -1,0 +1,24 @@
+Meals|A child points to the bowl. What happened?|Mey{H02:L} pom mala{H02:R}.|mey pam mala tamu +|The child ate the broth.|The child is making tea.|The child usually eats bread.
+Meals|The cook holds up a piece of bread. What is wrong?|Toma{H02:L} tomesh.|toma tomesh - - +|It is dry and stale.|It has risen.|It is too expensive.
+Meals|What is the speaker doing?|Mi{H02:L} peem kiral{H02:R}.|A pam kiral ori +|Eating a leftover portion.|Serving a guest.|Returning a pot.
+Meals|What keeps happening at midday?|Tin{H02:L} barimai doma{H02:R} kunor.|tin barim toma rue +|You all usually bring bread.|We bring water once.|They are leaving with bread.
+Health|What does the caregiver observe?|Mey{H02:L} shumer.|mey shumer - - +|The child coughs.|The child is hungry.|The child laughs.
+Health|What does the speaker report?|Mi{H02:L} sumish.|A sumish - - +|I am drowsy.|I cannot hear.|I am thirsty.
+Health|What does the parent deny?|Na{H02:L} nuber nai nubel{H02:R}.|na nuber nubel - -|That the person swallows the cough medicine.|That the medicine is expensive.|That the person is coughing.
+Health|What changed during the night?|Na{H02:L} tamu senul morihe.|na senul - tamu +|The person got better.|The person began to shiver.|The person usually sleeps at night.
+Regions|What has the speaker already seen?|Mi{H02:L} noor kalun{H02:R}.|A nar kadu tamu +|The last safe crossing.|A lamp.|An empty cup.
+Regions|What is the speaker denying?|Mi{H02:L} den nai diu{H02:R}.|A din tew ori -|I am drinking water.|I have brought tea.|I will find the boat.
+Regions|Who typically brings tea?|Ama{H02:L} barimai neleu{H02:R}.|bana barim neru rue +|Mother.|Father.|A child.
+Regions|Where did the addressee go back to?|Ti{H02:L} rok ga norai.|B rek - tamu +|The landing.|The garden.|The courtroom.
+Idioms|After two neighbors reconcile, what does this suggest?|Nan{H02:L} thul zeha{H02:R}.|nan thul zeha - +|They settle an old grievance.|They refuse an invitation.|They lose their way.
+Idioms|At the hearing, what is the likely intention?|Mi{H02:L} yul yel{H02:R} payo.|A yul yel - +|Protect an informant.|Announce a verdict.|Read out the whole roll.
+Idioms|The trader has nothing to deliver. What is the accusation?|Ti{H02:L} dor wo{H02:R}.|B dor wo - +|You sell empty assurances.|You are too generous.|You have forgiven a debt.
+Idioms|A retiring worker speaks. What is being offered?|Mi{H02:L} yir der{H02:R} no.|A yir der - +|A handover of responsibility.|An end to all contact.|A delay until tomorrow.
+Routes|Which comes first in the direction of attention?|Mi{H02:L} melu{R17:U>R} taro{H02:R}.|A melu taro - + R17:U>R|Notice, then anticipate.|Anticipate, then notice.|Both at once.
+Routes|What is the center doing?|Ti{H02:L} ler{R21:O} nol{H02:R}.|B ler nol - + R21:O|Keeping accounts separate.|Piercing the host at a shared event.|Leaving the center.
+Routes|How is the father remembered?|Mi{H02:L} melu{R21:UL} taro{H02:R}.|A melu taro - + R21:UL|Through his voice.|By a written signature.|By an unpaid debt.
+Routes|What shape does this route take?|Mi{H02:L} nar{R18:DR} kora{H02:R}.|A nar kora - + R18:DR|A direct lower right corner.|Right first and then down.|Down first and then right.
+Script|Read the native inscription. Which action is complete?|Mi{H02:L} don neru{H02:R}.|A din neru tamu +|I drank tea.|I carried bread.|I turned back.
+Script|Which person is named as the one seeing?|Shen{H02:R} nar bana{H02:L}.|bana nar shen - +|Mother.|A friend.|The speaker.
+Script|Which word carries the overlay?|Mi{H02:L} melu{R17:O} mey{H02:R}.|A melu mey - + R17:O|Remember.|Child.|I.
+Script|Read the everyday hand. Which form is this?|Mi{H02:L} nar{R21:R>U} der{H02:R}.|A nar der - + R21:R>U|Right and then up.|Up and then right.|A direct corner.

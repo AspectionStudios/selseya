@@ -1,0 +1,1901 @@
+word	class	context	literal reading	connected speech
+waggamashami	DISC	A Waggamashami.	Enter the experience.	WAH-GEE-HAH-MAH-SHEE-MAH-HEE-ME .
+ettu	DISC	A Ettu.	Stop.	AYE-TOO-TAH .
+hoyoyin	DISC	A Hoyoyin.	Hello.	HOY-OH-YEE-IN .
+thiel	DISC	A Thiel.	Turn to a new field.	Thy-KNEE-EEL .
+nekū	V	A Nekū.	Live for …	NEH-ZUH-KUH-OO-USS .
+mãt	DISC	A Mãt.	Pending restriction / narrow further …	MAH-EH-OH-AH-TUH .
+lous	DISC	A Lous.	Pending restriction / an action …	LO-WAH-HAH-OW-ASS .
+asnakazé	DISC	A Asnakazé.	Bring that experience back to mind.	AH-SUH-NAH-EEH-KAH-AYE-ZEH .
+lambu	DISC	A Lambu.	I know what I am.	LAH-MAH-BAH-HOO .
+mazkad	DISC	A Mazkad.	I recognize you.	MAH-ZUH-AH-KAH-DEE .
+mi	PRO	A mi{H02:L} hal.	I exist.	ˈlimɪ ˈhal .
+ti	PRO	A ti{H02:L} hal.	You exist.	ˈlitɪ ˈhal .
+na	PRO	A na{H02:L} hal.	That person exists.	ˈlona ˈhal .
+lu	PRO	A lu{H02:L} hal.	It exists.	ˈlulu ˈhal .
+min	PRO	A min{H02:L} hal.	We exist.	ˈlimɪn ˈhal .
+mir	PRO	A mir{H02:L} hal.	We (excluding you) exist.	ˈlimɪr ˈhal .
+tin	PRO	A tin{H02:L} hal.	You all exist.	ˈlitɪn ˈhal .
+nan	PRO	A nan{H02:L} hal.	They exist.	ˈlonan ˈhal .
+ya	DET	A Mi{H02:L} nar ya hama{H02:R}.	I see this cup.	ˈlimɪ ˈnar ˈja haˈmala .
+yo	DET	A Mi{H02:L} nar yo hama{H02:R}.	I see that cup.	ˈlimɪ ˈnar ˈjo haˈmala .
+se	DET	A Mi{H02:L} nar se hama{H02:R}.	I see the cup.	ˈlimɪ ˈnar sɛ haˈmala .
+pa	DET	A Mi{H02:L} nar pa hama{H02:R}.	I see a cup.	ˈlimɪ ˈnar pa haˈmala .
+rin	DET	A Mi{H02:L} nar rin hama{H02:R}.	I see each cup.	ˈlimɪ ˈnar ˈrɪn haˈmala .
+mu	DET	A Mi{H02:L} nar mu hama{H02:R}.	I see no cup.	ˈlimɪ ˈnar ˈmu haˈmala .
+kan	NUM	A Mi{H02:L} nar kan hama{H02:R}.	I see one cup.	ˈlimɪ ˈnar ˈkan haˈmala .
+ten	NUM	A Mi{H02:L} nar ten hama{H02:R}.	I see two cups.	ˈlimɪ ˈnar ˈtɛn haˈmala .
+shal	NUM	A Mi{H02:L} nar shal hama{H02:R}.	I see three cups.	ˈlimɪ ˈnar ˈʃal haˈmala .
+pad	NUM	A Mi{H02:L} nar pad hama{H02:R}.	I see four cups.	ˈlimɪ ˈnar ˈpad haˈmala .
+nem	NUM	A Mi{H02:L} nar nem hama{H02:R}.	I see five cups.	ˈlimɪ ˈnar ˈnɛm haˈmala .
+tos	NUM	A Mi{H02:L} nar tos hama{H02:R}.	I see six cups.	ˈlimɪ ˈnar ˈtos haˈmala .
+ker	NUM	A Mi{H02:L} nar ker hama{H02:R}.	I see seven cups.	ˈlimɪ ˈnar ˈkɛr haˈmala .
+dal	NUM	A Mi{H02:L} nar dal hama{H02:R}.	I see eight cups.	ˈlimɪ ˈnar ˈdal haˈmala .
+yon	NUM	A Mi{H02:L} nar yon hama{H02:R}.	I see nine cups.	ˈlimɪ ˈnar ˈjon haˈmala .
+dez	NUM	A Mi{H02:L} nar dez hama{H02:R}.	I see ten cups.	ˈlimɪ ˈnar ˈdɛz haˈmala .
+han	N	A han{H02:L} hal.	Person exists.	ˈlohan ˈhal .
+mey	N	A mey{H02:L} hal.	Child exists.	lɛˈmɛjə ˈhal .
+del	N	A del{H02:L} hal.	Parent exists.	ˈlɛdɛl ˈhal .
+shen	N	A shen{H02:L} hal.	Friend exists.	ˈlɛʃɛn ˈhal .
+ruk	N	A ruk{H02:L} hal.	Stranger exists.	ˈluruk ˈhal .
+yel	N	A yel{H02:L} hal.	Name exists.	ˈlɛjɛl ˈhal .
+dar	N	A dar{H02:L} hal.	Body exists.	ˈlodar ˈhal .
+wesh	N	A wesh{H02:L} hal.	Breath exists.	ˈlɛwɛʃ ˈhal .
+ram	N	A ram{H02:L} hal.	Hand exists.	ˈloram ˈhal .
+lith	N	A lith{H02:L} hal.	Face exists.	liˈlɪθə ˈhal .
+nol	N	A nol{H02:L} hal.	Voice exists.	ˈlonol ˈhal .
+ash	N	A ash{H02:L} hal.	Eye exists.	ˈloaʃ ˈhal .
+um	N	A um{H02:L} hal.	Blood exists.	ˈluum ˈhal .
+kad	N	A kad{H02:L} hal.	Boundary exists.	ˈlokad ˈhal .
+nam	N	A nam{H02:L} hal.	Tree exists.	ˈlonam ˈhal .
+kul	N	A kul{H02:L} hal.	Stone exists.	ˈlukul ˈhal .
+shel	N	A shel{H02:L} hal.	Door exists.	ˈlɛʃɛl ˈhal .
+res	N	A res{H02:L} hal.	House exists.	ˈlɛrɛs ˈhal .
+posh	N	A posh{H02:L} hal.	Room exists.	ˈlopoʃ ˈhal .
+tew	N	A tew{H02:L} hal.	Water exists.	lɛˈtɛwə ˈhal .
+zom	N	A zom{H02:L} hal.	Fire exists.	ˈlozom ˈhal .
+lum	N	A lum{H02:L} hal.	Light exists.	ˈlulum ˈhal .
+goh	N	A goh{H02:L} hal.	Darkness exists.	loˈgohə ˈhal .
+san	N	A san{H02:L} hal.	Earth exists.	ˈlosan ˈhal .
+ney	N	A ney{H02:L} hal.	Sky exists.	lɛˈnɛjə ˈhal .
+dol	N	A dol{H02:L} hal.	Rain exists.	ˈlodol ˈhal .
+wo	N	A wo{H02:L} hal.	Wind exists.	ˈlowo ˈhal .
+hir	N	A hir{H02:L} hal.	Road exists.	ˈlihɪr ˈhal .
+zem	N	A zem{H02:L} hal.	River exists.	ˈlɛzɛm ˈhal .
+mor	N	A mor{H02:L} hal.	Night exists.	ˈlomor ˈhal .
+shor	N	A shor{H02:L} hal.	Dawn exists.	ˈloʃor ˈhal .
+kun	N	A kun{H02:L} hal.	Day exists.	ˈlukun ˈhal .
+mel	N	A mel{H02:L} hal.	Memory exists.	ˈlɛmɛl ˈhal .
+sel	N	A sel{H02:L} hal.	Record exists.	ˈlɛsɛl ˈhal .
+neth	N	A neth{H02:L} hal.	Known fact exists.	lɛˈnɛθə ˈhal .
+mar	N	A mar{H02:L} hal.	Sorrow exists.	ˈlomar ˈhal .
+ren	N	A ren{H02:L} hal.	Wound exists.	ˈlɛrɛn ˈhal .
+bez	N	A bez{H02:L} hal.	Shadow exists.	ˈlɛbɛz ˈhal .
+led	N	A led{H02:L} hal.	Absence exists.	ˈlɛlɛd ˈhal .
+hesh	N	A hesh{H02:L} hal.	Hush exists.	ˈlɛhɛʃ ˈhal .
+resh	N	A resh{H02:L} hal.	Loss exists.	ˈlɛrɛʃ ˈhal .
+sham	N	A sham{H02:L} hal.	Manifested world exists.	ˈloʃam ˈhal .
+nor	N	A nor{H02:L} hal.	Interval exists.	ˈlonor ˈhal .
+par	N	A par{H02:L} hal.	Purpose exists.	ˈlopar ˈhal .
+gar	N	A gar{H02:L} hal.	Work exists.	ˈlogar ˈhal .
+zan	N	A zan{H02:L} hal.	Stone inscription exists.	ˈlozan ˈhal .
+thew	N	A thew{H02:L} hal.	Doorpost exists.	lɛˈθɛwə ˈhal .
+nar	V	A Mi{H02:L} nar shay{H02:R}?	I see what?	ˈlimɪ ˈnar ʃaˈjəla ?
+ler	V	A Mi{H02:L} ler shay{H02:R}?	I hear what?	ˈlimɪ ˈlɛr ʃaˈjəla ?
+melu	V	A Mi{H02:L} melu shay{H02:R}?	I remember what?	ˈlimɪ ˈmɛlu ʃaˈjəla ?
+ser	V	A Mi{H02:L} ser shay{H02:R}?	I write what?	ˈlimɪ ˈsɛr ʃaˈjəla ?
+wal	V	A Mi{H02:L} wal shay{H02:R}?	I say what?	ˈlimɪ ˈwal ʃaˈjəla ?
+nemu	V	A Mi{H02:L} nemu shay{H02:R}?	I know what?	ˈlimɪ ˈnɛmu ʃaˈjəla ?
+sul	V	A Rak{H02:L} sul?	Who comes?	ˈlorak ˈsul ?
+dun	V	A Rak{H02:L} dun?	Who goes?	ˈlorak ˈdun ?
+rek	V	A Rak{H02:L} rek?	Who returns?	ˈlorak ˈrɛk ?
+wun	V	A Rak{H02:L} wun?	Who waits?	ˈlorak ˈwun ?
+los	V	A Mi{H02:L} los shay{H02:R}?	I do what?	ˈlimɪ ˈlos ʃaˈjəla ?
+por	V	A Mi{H02:L} por shay{H02:R}?	I carry what?	ˈlimɪ ˈpor ʃaˈjəla ?
+tes	V	A Mi{H02:L} tes shay{H02:R}?	I open what?	ˈlimɪ ˈtɛs ʃaˈjəla ?
+dam	V	A Mi{H02:L} dam shay{H02:R}?	I close what?	ˈlimɪ ˈdam ʃaˈjəla ?
+ken	V	A Rak{H02:L} ken?	Who is born?	ˈlorak ˈkɛn ?
+mas	V	A Rak{H02:L} mas?	Who dies?	ˈlorak ˈmas ?
+resu	V	A Rak{H02:L} resu?	Who rises again?	ˈlorak ˈrɛsu ?
+nen	V	A Rak{H02:L} nen?	Who lives?	ˈlorak ˈnɛn ?
+hal	V	A Rak{H02:L} hal?	Who exists?	ˈlorak ˈhal ?
+bas	V	A Rak{H02:L} bas?	Who falls?	ˈlorak ˈbas ?
+neyu	V	A Mi{H02:L} neyu shay{H02:R}?	I find what?	ˈlimɪ ˈnɛju ʃaˈjəla ?
+mos	V	A Mi{H02:L} mos shay{H02:R}?	I forget what?	ˈlimɪ ˈmos ʃaˈjəla ?
+relu	V	A Rak{H02:L} relu?	Who remains?	ˈlorak ˈrɛlu ?
+zek	V	A Mi{H02:L} zek shay{H02:R}?	I wound what?	ˈlimɪ ˈzɛk ʃaˈjəla ?
+walu	V	A Mi{H02:L} walu shay{H02:R}?	I want what?	ˈlimɪ ˈwalu ʃaˈjəla ?
+reshu	V	A Mi{H02:L} reshu shay{H02:R}?	I lose what?	ˈlimɪ ˈrɛʃu ʃaˈjəla ?
+senu	V	A Rak{H02:L} senu?	Who is silent?	ˈlorak ˈsɛnu ?
+reshen	V	A Mi{H02:L} reshen shay{H02:R}?	I seek what?	ˈlimɪ ˈrɛʃɛn ʃaˈjəla ?
+zer	V	A Rak{H02:L} zer?	Who burns?	ˈlorak ˈzɛr ?
+pu	V	A Mi{H02:L} pu sel{H02:R} ga ti.	I give record to you.	ˈlimɪ ˈpu sɛˈləla ga ˈtɪ .
+we	V	A Mi{H02:L} we shen{H02:R}.	I am a friend.	ˈlimɪ ˈwɛ ʃɛˈnəla .
+he	V	A Rak{H02:L} he?	Who stays?	ˈlorak ˈhɛ ?
+la	ADJ	A Shay{H02:L} la?	What is warm?	loˈʃajə ˈla ?
+duk	ADJ	A Shay{H02:L} duk?	What is cold?	loˈʃajə ˈduk ?
+esh	ADJ	A Shay{H02:L} esh?	What is quiet?	loˈʃajə ˈɛʃ ?
+zun	ADJ	A Shay{H02:L} zun?	What is dark?	loˈʃajə ˈzun ?
+hel	ADJ	A Shay{H02:L} hel?	What is bright?	loˈʃajə ˈhɛl ?
+zesh	ADJ	A Shay{H02:L} zesh?	What is heavy?	loˈʃajə ˈzɛʃ ?
+li	ADJ	A Shay{H02:L} li?	What is light in weight?	loˈʃajə ˈlɪ ?
+tel	ADJ	A Shay{H02:L} tel?	What is near?	loˈʃajə ˈtɛl ?
+woy	ADJ	A Shay{H02:L} woy?	What is distant?	loˈʃajə ˈwojə ?
+hor	ADJ	A Shay{H02:L} hor?	What is old?	loˈʃajə ˈhor ?
+aye	ADJ	A Shay{H02:L} aye?	What is new?	loˈʃajə ˈajɛ ?
+kes	ADJ	A Shay{H02:L} kes?	What is split?	loˈʃajə ˈkɛs ?
+zar	ADJ	A Shay{H02:L} zar?	What is wide?	loˈʃajə ˈzar ?
+mek	ADJ	A Shay{H02:L} mek?	What is narrow?	loˈʃajə ˈmɛk ?
+thar	ADJ	A Shay{H02:L} thar?	What is known?	loˈʃajə ˈθar ?
+el	ADJ	A Shay{H02:L} el?	What is empty?	loˈʃajə ˈɛl ?
+dur	ADJ	A Shay{H02:L} dur?	What is open?	loˈʃajə ˈdur ?
+koh	ADJ	A Shay{H02:L} koh?	What is closed?	loˈʃajə ˈkohə ?
+sah	ADJ	A Shay{H02:L} sah?	What is whole?	loˈʃajə ˈsahə ?
+ye	ADV	A Mi{H02:L} rimu ye.	I move again.	ˈlimɪ ˈrɪmu ˈjɛ .
+no	ADV	A Mi{H02:L} rimu no.	I move now.	ˈlimɪ ˈrɪmu ˈno .
+ore	ADV	A Mi{H02:L} rimu ore.	I move already.	ˈlimɪ ˈrɪmuw ˈorɛ .
+rau	ADV	A Mi{H02:L} rimu rau.	I move tomorrow.	ˈlimɪ ˈrɪmu ˈrau .
+ned	ADV	A Mi{H02:L} rimu ned.	I move yesterday.	ˈlimɪ ˈrɪmu ˈnɛd .
+yur	ADV	A Mi{H02:L} rimu yur.	I move together.	ˈlimɪ ˈrɪmu ˈjur .
+horu	ADV	A Mi{H02:L} rimu horu.	I move long ago.	ˈlimɪ ˈrɪmu ˈhoru .
+en	ADP	A Mi{H02:L} rimu en res.	I move at house.	ˈlimɪ ˈrɪmuw ɛn ˈrɛs .
+ga	ADP	A Mi{H02:L} rimu ga res.	I move to house.	ˈlimɪ ˈrɪmu ga ˈrɛs .
+do	ADP	A Mi{H02:L} rimu do res.	I move from house.	ˈlimɪ ˈrɪmu do ˈrɛs .
+wep	ADP	A Mi{H02:L} rimu wep res.	I move with house.	ˈlimɪ ˈrɪmu wɛpə ˈrɛs .
+she	ADP	A Mi{H02:L} rimu she res.	I move because of house.	ˈlimɪ ˈrɪmu ʃɛ ˈrɛs .
+da	CONJ	A Mi{H02:L} sul, da ti{H02:L} dun.	I come, and you go.	ˈlimɪ ˈsul , ˈda ˈlitɪ ˈdun .
+go	CONJ	A Mi{H02:L} sul, go ti{H02:L} dun.	I come, but you go.	ˈlimɪ ˈsul , ˈgo ˈlitɪ ˈdun .
+wan	CONJ	A Mi{H02:L} sul, wan ti{H02:L} dun.	I come, when you go.	ˈlimɪ ˈsul , ˈwan ˈlitɪ ˈdun .
+ne	PART	A Mi{H02:L} ne sul.	I do not come.	ˈlimɪ nɛ ˈsul .
+rak	WH	A Rak{H02:L} sul?	Who comes?	ˈlorak ˈsul ?
+shay	WH	A Ti{H02:L} nar shay{H02:R}?	You see what?	ˈlitɪ ˈnar ʃaˈjəla ?
+mon	WH	A Ti{H02:L} relu en mon?	You remain where?	ˈlitɪ ˈrɛluw ɛm ˈmon ?
+tash	PART	A Mi{H02:L} nar shen{H02:R} tash.	I see friend [reported].	ˈlimɪ ˈnar ʃɛˈnəla ˈtaʃ .
+hiru	PART	A Mi{H02:L} nar shen{H02:R} hiru.	I see friend [inferred].	ˈlimɪ ˈnar ʃɛˈnəla ˈhɪru .
+oren	PART	A Mi{H02:L} nar shen{H02:R} oren.	I see friend [witnessed].	ˈlimɪ ˈnar ʃɛˈnəla ˈorɛn .
+S01	N	A Mi{H02:L} relu en S01†	I remain at invariant reality.	ˈlimɪ ˈrɛluw ɛn nɛˈθara †
+S02	N	A Mi{H02:L} relu en S02†	I remain at sorrow lodged in reality.	ˈlimɪ ˈrɛluw ɛm maˈrɛna †
+zali	V	A Rak{H02:L} zali?	Who experiences sexual attraction?	ˈlorak ˈzalɪ ?
+bana	N	A bana{H02:L} hal.	Mother exists.	loˈbana ˈhal .
+taro	N	A taro{H02:L} hal.	Father exists.	loˈtaro ˈhal .
+siri	N	A siri{H02:L} hal.	Sibling exists.	liˈsɪrɪ ˈhal .
+naya	N	A naya{H02:L} hal.	Daughter exists.	loˈnaja ˈhal .
+belo	N	A belo{H02:L} hal.	Son exists.	lɛˈbɛlo ˈhal .
+moro	N	A moro{H02:L} hal.	Grandparent exists.	loˈmoro ˈhal .
+rima	N	A rima{H02:L} hal.	Cousin exists.	liˈrɪma ˈhal .
+lena	N	A lena{H02:L} hal.	Spouse exists.	lɛˈlɛna ˈhal .
+saya	N	A saya{H02:L} hal.	Beloved exists.	loˈsaja ˈhal .
+tuma	N	A tuma{H02:L} hal.	Neighbor exists.	luˈtuma ˈhal .
+nali	N	A nali{H02:L} hal.	Guest exists.	loˈnalɪ ˈhal .
+weru	N	A weru{H02:L} hal.	Host exists.	lɛˈwɛru ˈhal .
+dara	N	A dara{H02:L} hal.	Elder exists.	loˈdara ˈhal .
+peli	N	A peli{H02:L} hal.	Infant exists.	lɛˈpɛlɪ ˈhal .
+runa	N	A runa{H02:L} hal.	Healer exists.	luˈruna ˈhal .
+shalu	N	A shalu{H02:L} hal.	Boatkeeper exists.	loˈʃalu ˈhal .
+zara	N	A zara{H02:L} hal.	Trader exists.	loˈzara ˈhal .
+thena	N	A thena{H02:L} hal.	Teacher exists.	lɛˈθɛna ˈhal .
+biri	N	A biri{H02:L} hal.	Apprentice exists.	liˈbɪrɪ ˈhal .
+nora	N	A nora{H02:L} hal.	A person's habitual manner exists.	loˈnora ˈhal .
+shena	N	A shena{H02:L} hal.	Trust between friends exists.	lɛˈʃɛna ˈhal .
+mashi	N	A mashi{H02:L} hal.	Affection exists.	loˈmaʃɪ ˈhal .
+sora	N	A sora{H02:L} hal.	Joy exists.	loˈsora ˈhal .
+gira	N	A gira{H02:L} hal.	Anger exists.	liˈgɪra ˈhal .
+nuru	N	A nuru{H02:L} hal.	Fear exists.	luˈnuru ˈhal .
+shira	N	A shira{H02:L} hal.	Shame exists.	liˈʃɪra ˈhal .
+loma	N	A loma{H02:L} hal.	Loneliness exists.	loˈloma ˈhal .
+wena	N	A wena{H02:L} hal.	Hope exists.	lɛˈwɛna ˈhal .
+sumi	N	A sumi{H02:L} hal.	Sleep exists.	luˈsumɪ ˈhal .
+yama	N	A yama{H02:L} hal.	Dream exists.	loˈjama ˈhal .
+teya	N	A teya{H02:L} hal.	Thirst exists.	lɛˈtɛja ˈhal .
+ban	N	A ban{H02:L} hal.	Hunger exists.	ˈloban ˈhal .
+gala	N	A gala{H02:L} hal.	Pain exists.	loˈgala ˈhal .
+palu	N	A palu{H02:L} hal.	Fever exists.	loˈpalu ˈhal .
+gemi	N	A gemi{H02:L} hal.	Illness exists.	lɛˈgɛmɪ ˈhal .
+sila	N	A sila{H02:L} hal.	Skin exists.	liˈsɪla ˈhal .
+tul	N	A tul{H02:L} hal.	Bone exists.	ˈlutul ˈhal .
+nima	N	A nima{H02:L} hal.	Heart exists.	liˈnɪma ˈhal .
+raya	N	A raya{H02:L} hal.	Mouth exists.	loˈraja ˈhal .
+ber	N	A ber{H02:L} hal.	Tooth exists.	ˈlɛbɛr ˈhal .
+shan	N	A shan{H02:L} hal.	Ear exists.	ˈloʃan ˈhal .
+gud	N	A gud{H02:L} hal.	Head exists.	ˈlugud ˈhal .
+tan	N	A tan{H02:L} hal.	Foot exists.	ˈlotan ˈhal .
+duro	N	A duro{H02:L} hal.	Back exists.	luˈduro ˈhal .
+seya	N	A seya{H02:L} hal.	Tongue exists.	lɛˈsɛja ˈhal .
+mino	N	A mino{H02:L} hal.	Flesh exists.	liˈmɪno ˈhal .
+bos	N	A bos{H02:L} hal.	Stomach exists.	ˈlobos ˈhal .
+zila	N	A zila{H02:L} hal.	Hair exists.	liˈzɪla ˈhal .
+lash	N	A lash{H02:L} hal.	Tear from the eye exists.	ˈlolaʃ ˈhal .
+shum	N	A shum{H02:L} hal.	Smell exists.	ˈluʃum ˈhal .
+wes	N	A wes{H02:L} hal.	Taste exists.	ˈlɛwɛs ˈhal .
+kora	N	A kora{H02:L} hal.	Boat exists.	loˈkora ˈhal .
+pesh	N	A pesh{H02:L} hal.	Oar exists.	ˈlɛpɛʃ ˈhal .
+der	N	A der{H02:L} hal.	Rope exists.	ˈlɛdɛr ˈhal .
+rum	N	A rum{H02:L} hal.	Bridge exists.	ˈlurum ˈhal .
+yara	N	A yara{H02:L} hal.	Bank of a river exists.	loˈjara ˈhal .
+rama	N	A rama{H02:L} hal.	Landing exists.	loˈrama ˈhal .
+thom	N	A thom{H02:L} hal.	Lake exists.	ˈloθom ˈhal .
+bara	N	A bara{H02:L} hal.	Sea exists.	loˈbara ˈhal .
+meya	N	A meya{H02:L} hal.	Stream exists.	lɛˈmɛja ˈhal .
+huru	N	A huru{H02:L} hal.	Current exists.	luˈhuru ˈhal .
+taya	N	A taya{H02:L} hal.	Tide exists.	loˈtaja ˈhal .
+duwa	N	A duwa{H02:L} hal.	Flood exists.	luˈduwa ˈhal .
+zaliha	N	A zaliha{H02:L} hal.	Salt exists.	lozaˈlɪha ˈhal .
+pala	N	A pala{H02:L} hal.	Field exists.	loˈpala ˈhal .
+ner	N	A ner{H02:L} hal.	Hill exists.	ˈlɛnɛr ˈhal .
+duma	N	A duma{H02:L} hal.	Mountain exists.	luˈduma ˈhal .
+mira	N	A mira{H02:L} hal.	Forest exists.	liˈmɪra ˈhal .
+gin	N	A gin{H02:L} hal.	Garden exists.	ˈligɪn ˈhal .
+bor	N	A bor{H02:L} hal.	Soil exists.	ˈlobor ˈhal .
+panu	N	A panu{H02:L} hal.	Sand exists.	loˈpanu ˈhal .
+gola	N	A gola{H02:L} hal.	Mud exists.	loˈgola ˈhal .
+dela	N	A dela{H02:L} hal.	Leaf exists.	lɛˈdɛla ˈhal .
+mak	N	A mak{H02:L} hal.	Root of a plant exists.	ˈlomak ˈhal .
+sira	N	A sira{H02:L} hal.	Flower exists.	liˈsɪra ˈhal .
+zema	N	A zema{H02:L} hal.	Seed exists.	lɛˈzɛma ˈhal .
+buru	N	A buru{H02:L} hal.	Fruit exists.	luˈburu ˈhal .
+thira	N	A thira{H02:L} hal.	Bird exists.	liˈθɪra ˈhal .
+gura	N	A gura{H02:L} hal.	Dog exists.	luˈgura ˈhal .
+noru	N	A noru{H02:L} hal.	Cat exists.	loˈnoru ˈhal .
+bala	N	A bala{H02:L} hal.	Fish exists.	loˈbala ˈhal .
+pira	N	A pira{H02:L} hal.	Insect exists.	liˈpɪra ˈhal .
+rili	N	A rili{H02:L} hal.	Wing exists.	liˈrɪlɪ ˈhal .
+daro	N	A daro{H02:L} hal.	Egg exists.	loˈdaro ˈhal .
+kela	N	A kela{H02:L} hal.	Sun exists.	lɛˈkɛla ˈhal .
+thalu	N	A thalu{H02:L} hal.	Moon exists.	loˈθalu ˈhal .
+kir	N	A kir{H02:L} hal.	Star exists.	ˈlikɪr ˈhal .
+muna	N	A muna{H02:L} hal.	Cloud exists.	luˈmuna ˈhal .
+suri	N	A suri{H02:L} hal.	Storm exists.	luˈsurɪ ˈhal .
+golu	N	A golu{H02:L} hal.	Thunder exists.	loˈgolu ˈhal .
+ziri	N	A ziri{H02:L} hal.	Lightning exists.	liˈzɪrɪ ˈhal .
+shila	N	A shila{H02:L} hal.	Snow exists.	liˈʃɪla ˈhal .
+teku	N	A teku{H02:L} hal.	Ice exists.	lɛˈtɛku ˈhal .
+heya	N	A heya{H02:L} hal.	Mist exists.	lɛˈhɛja ˈhal .
+gama	N	A gama{H02:L} hal.	Smoke exists.	loˈgama ˈhal .
+raku	N	A raku{H02:L} hal.	Ashes exists.	loˈraku ˈhal .
+rana	N	A rana{H02:L} hal.	Roof exists.	loˈrana ˈhal .
+bis	N	A bis{H02:L} hal.	Wall exists.	ˈlibɪs ˈhal .
+pola	N	A pola{H02:L} hal.	Floor exists.	loˈpola ˈhal .
+liru	N	A liru{H02:L} hal.	Bed exists.	liˈlɪru ˈhal .
+sana	N	A sana{H02:L} hal.	Blanket exists.	loˈsana ˈhal .
+besh	N	A besh{H02:L} hal.	Cloth exists.	ˈlɛbɛʃ ˈhal .
+shika	N	A shika{H02:L} hal.	Shirt exists.	liˈʃɪka ˈhal .
+teru	N	A teru{H02:L} hal.	Shoe exists.	lɛˈtɛru ˈhal .
+waro	N	A waro{H02:L} hal.	Bag exists.	loˈwaro ˈhal .
+kesh	N	A kesh{H02:L} hal.	Knife exists.	ˈlɛkɛʃ ˈhal .
+dolu	N	A dolu{H02:L} hal.	Bowl exists.	loˈdolu ˈhal .
+hama	N	A hama{H02:L} hal.	Cup exists.	loˈhama ˈhal .
+rish	N	A rish{H02:L} hal.	Spoon exists.	ˈlirɪʃ ˈhal .
+padu	N	A padu{H02:L} hal.	Pot exists.	loˈpadu ˈhal .
+kuma	N	A kuma{H02:L} hal.	Lamp exists.	luˈkuma ˈhal .
+zeku	N	A zeku{H02:L} hal.	Key exists.	lɛˈzɛku ˈhal .
+lora	N	A lora{H02:L} hal.	Lock exists.	loˈlora ˈhal .
+nara	N	A nara{H02:L} hal.	Table exists.	loˈnara ˈhal .
+maku	N	A maku{H02:L} hal.	Chair exists.	loˈmaku ˈhal .
+tiri	N	A tiri{H02:L} hal.	Thread exists.	liˈtɪrɪ ˈhal .
+bako	N	A bako{H02:L} hal.	Basket exists.	loˈbako ˈhal .
+karo	N	A karo{H02:L} hal.	Cart exists.	loˈkaro ˈhal .
+zura	N	A zura{H02:L} hal.	Market exists.	luˈzura ˈhal .
+saro	N	A saro{H02:L} hal.	Village exists.	loˈsaro ˈhal .
+yela	N	A yela{H02:L} hal.	Town exists.	lɛˈjɛla ˈhal .
+tana	N	A tana{H02:L} hal.	Meeting exists.	loˈtana ˈhal .
+dari	N	A dari{H02:L} hal.	Price exists.	loˈdarɪ ˈhal .
+kel	N	A kel{H02:L} hal.	Coin exists.	ˈlɛkɛl ˈhal .
+liruha	N	A liruha{H02:L} hal.	Debt exists.	lilɪˈrəa ˈhal .
+rasha	N	A rasha{H02:L} hal.	Gift exists.	loˈraʃa ˈhal .
+zena	N	A zena{H02:L} hal.	Meal exists.	lɛˈzɛna ˈhal .
+toma	N	A toma{H02:L} hal.	Bread exists.	loˈtoma ˈhal .
+puna	N	A puna{H02:L} hal.	Grain exists.	luˈpuna ˈhal .
+zimu	N	A zimu{H02:L} hal.	Milk exists.	liˈzɪmu ˈhal .
+baro	N	A baro{H02:L} hal.	Soup exists.	loˈbaro ˈhal .
+lina	N	A lina{H02:L} hal.	Oil exists.	liˈlɪna ˈhal .
+sela	N	A sela{H02:L} hal.	Honey exists.	lɛˈsɛla ˈhal .
+neru	N	A neru{H02:L} hal.	Tea exists.	lɛˈnɛru ˈhal .
+shera	N	A shera{H02:L} hal.	Morning exists.	lɛˈʃɛra ˈhal .
+kunu	N	A kunu{H02:L} hal.	Midday exists.	luˈkunu ˈhal .
+mora	N	A mora{H02:L} hal.	Evening exists.	loˈmora ˈhal .
+yoro	N	A yoro{H02:L} hal.	Season exists.	loˈjoro ˈhal .
+telu	N	A telu{H02:L} hal.	Year exists.	lɛˈtɛlu ˈhal .
+gora	N	A gora{H02:L} hal.	Moment exists.	loˈgora ˈhal .
+suma	N	A suma{H02:L} hal.	Rest exists.	luˈsuma ˈhal .
+thaya	N	A thaya{H02:L} hal.	Promise exists.	loˈθaja ˈhal .
+shiru	N	A shiru{H02:L} hal.	Story exists.	liˈʃɪru ˈhal .
+maru	N	A maru{H02:L} hal.	Song exists.	loˈmaru ˈhal .
+len	N	A len{H02:L} hal.	Word exists.	ˈlɛlɛn ˈhal .
+soru	N	A soru{H02:L} hal.	Answer exists.	loˈsoru ˈhal .
+ket	N	A ket{H02:L} hal.	Question exists.	ˈlɛkɛt ˈhal .
+wiri	N	A wiri{H02:L} hal.	Letter exists.	liˈwɪrɪ ˈhal .
+tora	N	A tora{H02:L} hal.	Paper exists.	loˈtora ˈhal .
+gash	N	A gash{H02:L} hal.	Ink exists.	ˈlogaʃ ˈhal .
+nadu	N	A nadu{H02:L} hal.	Mistake exists.	loˈnadu ˈhal .
+benu	N	A benu{H02:L} hal.	Reason exists.	lɛˈbɛnu ˈhal .
+turu	N	A turu{H02:L} hal.	Choice exists.	luˈturu ˈhal .
+shanu	N	A shanu{H02:L} hal.	Secret exists.	loˈʃanu ˈhal .
+gela	N	A gela{H02:L} hal.	Lie exists.	lɛˈgɛla ˈhal .
+wama	N	A wama{H02:L} hal.	Request exists.	loˈwama ˈhal .
+zenu	N	A zenu{H02:L} hal.	Permission exists.	lɛˈzɛnu ˈhal .
+suriha	N	A suriha{H02:L} hal.	Danger exists.	lusuˈrɪha ˈhal .
+dora	N	A dora{H02:L} hal.	Shelter exists.	loˈdora ˈhal .
+nema	N	A nema{H02:L} hal.	Life exists.	lɛˈnɛma ˈhal .
+masa	N	A masa{H02:L} hal.	Death exists.	loˈmasa ˈhal .
+ralu	N	A ralu{H02:L} hal.	Unfulfilled intention exists.	loˈralu ˈhal .
+sho	N	A sho{H02:L} hal.	Interval between a call and its answer exists.	ˈloʃo ˈhal .
+kadu	N	A kadu{H02:L} hal.	Last safe crossing before high water exists.	loˈkadu ˈhal .
+wesha	N	A wesha{H02:L} hal.	Audible trace of a person who has left exists.	lɛˈwɛʃa ˈhal .
+melara	N	A melara{H02:L} hal.	Memory kept on someone else's behalf exists.	lɛmɛˈlara ˈhal .
+pam	V	A Mi{H02:L} pam shay{H02:R}?	I eat what?	ˈlimɪ ˈpam ʃaˈjəla ?
+din	V	A Mi{H02:L} din shay{H02:R}?	I drink what?	ˈlimɪ ˈdɪn ʃaˈjəla ?
+lom	V	A Mi{H02:L} lom shay{H02:R}?	I cook what?	ˈlimɪ ˈlom ʃaˈjəla ?
+gil	V	A Mi{H02:L} gil shay{H02:R}?	I buy what?	ˈlimɪ ˈgɪl ʃaˈjəla ?
+dor	V	A Mi{H02:L} dor shay{H02:R}?	I sell what?	ˈlimɪ ˈdor ʃaˈjəla ?
+tanem	V	A Mi{H02:L} tanem shay{H02:R}?	I pay what?	ˈlimɪ ˈtanɛm ʃaˈjəla ?
+bal	V	A Mi{H02:L} bal shay{H02:R}?	I take what?	ˈlimɪ ˈbal ʃaˈjəla ?
+barim	V	A Mi{H02:L} barim shay{H02:R}?	I bring what?	ˈlimɪ ˈbarɪm ʃaˈjəla ?
+sur	V	A Mi{H02:L} sur shay{H02:R}?	I send what?	ˈlimɪ ˈsur ʃaˈjəla ?
+yal	V	A Mi{H02:L} yal shay{H02:R}?	I call by name what?	ˈlimɪ ˈjal ʃaˈjəla ?
+sor	V	A Mi{H02:L} sor shay{H02:R}?	I answer what?	ˈlimɪ ˈsor ʃaˈjəla ?
+ketu	V	A Mi{H02:L} ketu shay{H02:R}?	I ask what?	ˈlimɪ ˈkɛtu ʃaˈjəla ?
+tharim	V	A Mi{H02:L} tharim shay{H02:R}?	I teach what?	ˈlimɪ ˈθarɪm ʃaˈjəla ?
+shil	V	A Mi{H02:L} shil shay{H02:R}?	I learn what?	ˈlimɪ ˈʃɪl ʃaˈjəla ?
+bim	V	A Mi{H02:L} bim shay{H02:R}?	I read what?	ˈlimɪ ˈbɪm ʃaˈjəla ?
+halu	V	A Mi{H02:L} halu shay{H02:R}?	I speak a language what?	ˈlimɪ ˈhalu ʃaˈjəla ?
+lenum	V	A Mi{H02:L} lenum shay{H02:R}?	I translate what?	ˈlimɪ ˈlɛnum ʃaˈjəla ?
+gir	V	A Mi{H02:L} gir shay{H02:R}?	I build what?	ˈlimɪ ˈgɪr ʃaˈjəla ?
+pem	V	A Mi{H02:L} pem shay{H02:R}?	I mend what?	ˈlimɪ ˈpɛm ʃaˈjəla ?
+kor	V	A Mi{H02:L} kor shay{H02:R}?	I cut what?	ˈlimɪ ˈkor ʃaˈjəla ?
+gul	V	A Mi{H02:L} gul shay{H02:R}?	I wash what?	ˈlimɪ ˈgul ʃaˈjəla ?
+zen	V	A Mi{H02:L} zen shay{H02:R}?	I light a fire what?	ˈlimɪ ˈzɛn ʃaˈjəla ?
+thul	V	A Mi{H02:L} thul shay{H02:R}?	I extinguish what?	ˈlimɪ ˈθul ʃaˈjəla ?
+rim	V	A Mi{H02:L} rim shay{H02:R}?	I touch what?	ˈlimɪ ˈrɪm ʃaˈjəla ?
+lag	V	A Mi{H02:L} lag shay{H02:R}?	I hold close what?	ˈlimɪ ˈlagə ʃaˈjəla ?
+shir	V	A Mi{H02:L} shir shay{H02:R}?	I love what?	ˈlimɪ ˈʃɪr ʃaˈjəla ?
+mur	V	A Mi{H02:L} mur shay{H02:R}?	I miss a person what?	ˈlimɪ ˈmur ʃaˈjəla ?
+riy	V	A Mi{H02:L} riy shay{H02:R}?	I trust what?	ˈlimɪ ˈrɪjə ʃaˈjəla ?
+gum	V	A Mi{H02:L} gum shay{H02:R}?	I fear what?	ˈlimɪ ˈgum ʃaˈjəla ?
+beshim	V	A Mi{H02:L} beshim shay{H02:R}?	I wear what?	ˈlimɪ ˈbɛʃɪm ʃaˈjəla ?
+wim	V	A Mi{H02:L} wim shay{H02:R}?	I help what?	ˈlimɪ ˈwɪm ʃaˈjəla ?
+darim	V	A Mi{H02:L} darim shay{H02:R}?	I protect what?	ˈlimɪ ˈdarɪm ʃaˈjəla ?
+kez	V	A Mi{H02:L} kez shay{H02:R}?	I choose what?	ˈlimɪ ˈkɛz ʃaˈjəla ?
+pal	V	A Mi{H02:L} pal shay{H02:R}?	I plant what?	ˈlimɪ ˈpal ʃaˈjəla ?
+mer	V	A Mi{H02:L} mer shay{H02:R}?	I gather what?	ˈlimɪ ˈmɛr ʃaˈjəla ?
+yul	V	A Mi{H02:L} yul shay{H02:R}?	I hide something what?	ˈlimɪ ˈjul ʃaˈjəla ?
+thek	V	A Mi{H02:L} thek shay{H02:R}?	I leave something behind what?	ˈlimɪ ˈθɛk ʃaˈjəla ?
+weshim	V	A Mi{H02:L} weshim shay{H02:R}?	I trace by sound what?	ˈlimɪ ˈwɛʃɪm ʃaˈjəla ?
+darun	V	A Mi{H02:L} darun shay{H02:R}?	I borrow what?	ˈlimɪ ˈdarun ʃaˈjəla ?
+giru	V	A Mi{H02:L} giru shay{H02:R}?	I lend what?	ˈlimɪ ˈgɪru ʃaˈjəla ?
+seku	V	A Mi{H02:L} seku shay{H02:R}?	I count what?	ˈlimɪ ˈsɛku ʃaˈjəla ?
+beru	V	A Mi{H02:L} beru shay{H02:R}?	I forgive what?	ˈlimɪ ˈbɛru ʃaˈjəla ?
+shem	V	A Mi{H02:L} shem shay{H02:R}?	I promise what?	ˈlimɪ ˈʃɛm ʃaˈjəla ?
+sum	V	A Rak{H02:L} sum?	Who sleeps?	ˈlorak ˈsum ?
+sir	V	A Rak{H02:L} sir?	Who wakes?	ˈlorak ˈsɪr ?
+dil	V	A Rak{H02:L} dil?	Who walks?	ˈlorak ˈdɪl ?
+bun	V	A Rak{H02:L} bun?	Who runs?	ˈlorak ˈbun ?
+ramu	V	A Rak{H02:L} ramu?	Who sits?	ˈlorak ˈramu ?
+tur	V	A Rak{H02:L} tur?	Who stands?	ˈlorak ˈtur ?
+kil	V	A Rak{H02:L} kil?	Who swims?	ˈlorak ˈkɪl ?
+shelim	V	A Rak{H02:L} shelim?	Who enters?	ˈlorak ˈʃɛlɪm ?
+doru	V	A Rak{H02:L} doru?	Who leaves a place?	ˈlorak ˈdoru ?
+koral	V	A Rak{H02:L} koral?	Who travels by boat?	ˈlorak ˈkoral ?
+barun	V	A Rak{H02:L} barun?	Who arrives?	ˈlorak ˈbarun ?
+dumi	V	A Rak{H02:L} dumi?	Who works?	ˈlorak ˈdumɪ ?
+lam	V	A Rak{H02:L} lam?	Who laughs?	ˈlorak ˈlam ?
+murim	V	A Rak{H02:L} murim?	Who weeps?	ˈlorak ˈmurɪm ?
+zih	V	A Rak{H02:L} zih?	Who hurts?	ˈlorak ˈzɪhə ?
+yer	V	A Rak{H02:L} yer?	Who sings?	ˈlorak ˈjɛr ?
+liruhe	V	A Rak{H02:L} liruhe?	Who owes money?	ˈlorak lɪˈrəɛ ?
+dolim	V	A Rak{H02:L} dolim?	Who rains?	ˈlorak ˈdolɪm ?
+shun	V	A Rak{H02:L} shun?	Who listens?	ˈlorak ˈʃun ?
+keshim	V	A Rak{H02:L} keshim?	Who breaks apart?	ˈlorak ˈkɛʃɪm ?
+tharu	V	A Rak{H02:L} tharu?	Who understands?	ˈlorak ˈθaru ?
+ganu	V	A Rak{H02:L} ganu?	Who agrees?	ˈlorak ˈganu ?
+yum	V	A Rak{H02:L} yum?	Who hides oneself?	ˈlorak ˈjum ?
+som	V	A Rak{H02:L} som?	Who dreams?	ˈlorak ˈsom ?
+bora	V	A Rak{H02:L} bora?	Who grows?	ˈlorak ˈbora ?
+zim	V	A Rak{H02:L} zim?	Who shines?	ˈlorak ˈzɪm ?
+thomim	V	A Rak{H02:L} thomim?	Who sinks?	ˈlorak ˈθomɪm ?
+dunel	ADJ	A Shay{H02:L} dunel?	What is tired?	loˈʃajə ˈdunɛl ?
+banim	ADJ	A Shay{H02:L} banim?	What is hungry?	loˈʃajə ˈbanɪm ?
+tey	ADJ	A Shay{H02:L} tey?	What is thirsty?	loˈʃajə ˈtɛjə ?
+gali	ADJ	A Shay{H02:L} gali?	What is painful?	loˈʃajə ˈgalɪ ?
+silahe	ADJ	A Shay{H02:L} silahe?	What is sick?	loˈʃajə sɪˈlahɛ ?
+piri	ADJ	A Shay{H02:L} piri?	What is small?	loˈʃajə ˈpɪrɪ ?
+tala	ADJ	A Shay{H02:L} tala?	What is large?	loˈʃajə ˈtala ?
+rimel	ADJ	A Shay{H02:L} rimel?	What is short?	loˈʃajə ˈrɪmɛl ?
+gara	ADJ	A Shay{H02:L} gara?	What is long?	loˈʃajə ˈgara ?
+zenel	ADJ	A Shay{H02:L} zenel?	What is good?	loˈʃajə ˈzɛnɛl ?
+gusel	ADJ	A Shay{H02:L} gusel?	What is bad?	loˈʃajə ˈgusɛl ?
+banu	ADJ	A Shay{H02:L} banu?	What is safe?	loˈʃajə ˈbanu ?
+gami	ADJ	A Shay{H02:L} gami?	What is dangerous?	loˈʃajə ˈgamɪ ?
+wura	ADJ	A Shay{H02:L} wura?	What is wet?	loˈʃajə ˈwura ?
+pirahe	ADJ	A Shay{H02:L} pirahe?	What is dry?	loˈʃajə pɪˈrahɛ ?
+sili	ADJ	A Shay{H02:L} sili?	What is clean?	loˈʃajə ˈsɪlɪ ?
+guro	ADJ	A Shay{H02:L} guro?	What is dirty?	loˈʃajə ˈguro ?
+selahe	ADJ	A Shay{H02:L} selahe?	What is sweet?	loˈʃajə sɛˈlahɛ ?
+zalu	ADJ	A Shay{H02:L} zalu?	What is salty?	loˈʃajə ˈzalu ?
+bari	ADJ	A Shay{H02:L} bari?	What is red?	loˈʃajə ˈbarɪ ?
+shiri	ADJ	A Shay{H02:L} shiri?	What is white?	loˈʃajə ˈʃɪrɪ ?
+goli	ADJ	A Shay{H02:L} goli?	What is black?	loˈʃajə ˈgolɪ ?
+yani	ADJ	A Shay{H02:L} yani?	What is green?	loˈʃajə ˈjanɪ ?
+loru	ADJ	A Shay{H02:L} loru?	What is blue?	loˈʃajə ˈloru ?
+nori	ADJ	A Shay{H02:L} nori?	What is familiar?	loˈʃajə ˈnorɪ ?
+weshahe	ADJ	A Shay{H02:L} weshahe?	What is strange?	loˈʃajə wɛˈʃahɛ ?
+laru	ADJ	A Shay{H02:L} laru?	What is ready?	loˈʃajə ˈlaru ?
+limu	ADJ	A Shay{H02:L} limu?	What is slow?	loˈʃajə ˈlɪmu ?
+birihe	ADJ	A Shay{H02:L} birihe?	What is quick?	loˈʃajə bɪˈrɪhɛ ?
+thari	ADJ	A Shay{H02:L} thari?	What is true?	loˈʃajə ˈθarɪ ?
+gelu	ADJ	A Shay{H02:L} gelu?	What is false?	loˈʃajə ˈgɛlu ?
+yare	ADJ	A Shay{H02:L} yare?	What is different?	loˈʃajə ˈjarɛ ?
+kenu	ADJ	A Shay{H02:L} kenu?	What is young?	loˈʃajə ˈkɛnu ?
+nayahe	ADJ	A Shay{H02:L} nayahe?	What is beautiful?	loˈʃajə naˈjahɛ ?
+sheya	ADV	A Mi{H02:L} rimu sheya.	I move here.	ˈlimɪ ˈrɪmu ˈʃɛja .
+yora	ADV	A Mi{H02:L} rimu yora.	I move there.	ˈlimɪ ˈrɪmu ˈjora .
+tara	ADV	A Mi{H02:L} rimu tara.	I move soon.	ˈlimɪ ˈrɪmu ˈtara .
+neya	ADV	A Mi{H02:L} rimu neya.	I move later.	ˈlimɪ ˈrɪmu ˈnɛja .
+goya	ADV	A Mi{H02:L} rimu goya.	I move still.	ˈlimɪ ˈrɪmu ˈgoja .
+yumu	ADV	A Mi{H02:L} rimu yumu.	I move always.	ˈlimɪ ˈrɪmu ˈjumu .
+rini	ADV	A Mi{H02:L} rimu rini.	I move sometimes.	ˈlimɪ ˈrɪmu ˈrɪnɪ .
+bire	ADV	A Mi{H02:L} rimu bire.	I move early.	ˈlimɪ ˈrɪmu ˈbɪrɛ .
+lun	ADV	A Mi{H02:L} rimu lun.	I move late.	ˈlimɪ ˈrɪmu ˈlun .
+poma	ADV	A Mi{H02:L} rimu poma.	I move perhaps.	ˈlimɪ ˈrɪmu ˈpoma .
+dole	ADV	A Mi{H02:L} rimu dole.	I move slowly.	ˈlimɪ ˈrɪmu ˈdolɛ .
+zire	ADV	A Mi{H02:L} rimu zire.	I move quickly.	ˈlimɪ ˈrɪmu ˈzɪrɛ .
+wene	ADV	A Mi{H02:L} rimu wene.	I move almost.	ˈlimɪ ˈrɪmu ˈwɛnɛ .
+thela	N	A thela{H02:L} hal.	Law exists.	lɛˈθɛla ˈhal .
+bira	N	A bira{H02:L} hal.	Council exists.	liˈbɪra ˈhal .
+yalu	N	A yalu{H02:L} hal.	Agreement exists.	loˈjalu ˈhal .
+turi	N	A turi{H02:L} hal.	Dispute exists.	luˈturɪ ˈhal .
+zag	N	A zag{H02:L} hal.	Harm exists.	loˈzagə ˈhal .
+hela	N	A hela{H02:L} hal.	Right exists.	lɛˈhɛla ˈhal .
+woru	N	A woru{H02:L} hal.	Duty exists.	loˈworu ˈhal .
+zurahe	N	A zurahe{H02:L} hal.	Tax exists.	luzuˈrahɛ ˈhal .
+neba	N	A neba{H02:L} hal.	Share of an inheritance exists.	lɛˈnɛba ˈhal .
+gori	N	A gori{H02:L} hal.	Fine exists.	loˈgorɪ ˈhal .
+mezu	N	A mezu{H02:L} hal.	Gift owed in return exists.	lɛˈmɛzu ˈhal .
+tare	N	A tare{H02:L} hal.	Witness at a hearing exists.	loˈtarɛ ˈhal .
+rulo	N	A rulo{H02:L} hal.	Household exists.	luˈrulo ˈhal .
+besa	N	A besa{H02:L} hal.	Community exists.	lɛˈbɛsa ˈhal .
+lod	N	A lod{H02:L} hal.	Border exists.	ˈlolod ˈhal .
+liruya	N	A liruya{H02:L} hal.	Creditor exists.	lilɪˈruja ˈhal .
+daruhe	N	A daruhe{H02:L} hal.	Loan exists.	lodaˈrəɛ ˈhal .
+salu	N	A salu{H02:L} hal.	Document bearing a seal exists.	loˈsalu ˈhal .
+yura	N	A yura{H02:L} hal.	Assembly of households exists.	luˈjura ˈhal .
+sode	N	A sode{H02:L} hal.	Road toll exists.	loˈsodɛ ˈhal .
+malo	N	A malo{H02:L} hal.	Grave exists.	loˈmalo ˈhal .
+shona	N	A shona{H02:L} hal.	Funeral exists.	loˈʃona ˈhal .
+gorahe	N	A gorahe{H02:L} hal.	Anniversary exists.	logoˈrahɛ ˈhal .
+zaya	N	A zaya{H02:L} hal.	Rite of naming exists.	loˈzaja ˈhal .
+barima	N	A barima{H02:L} hal.	Offering exists.	lobaˈrɪma ˈhal .
+hora	N	A hora{H02:L} hal.	Ancestor exists.	loˈhora ˈhal .
+sema	N	A sema{H02:L} hal.	Descendant exists.	lɛˈsɛma ˈhal .
+melo	N	A melo{H02:L} hal.	Heir exists.	lɛˈmɛlo ˈhal .
+shadi	N	A shadi{H02:L} hal.	Chosen family exists.	loˈʃadɪ ˈhal .
+zami	N	A zami{H02:L} hal.	Companion exists.	loˈzamɪ ˈhal .
+dira	N	A dira{H02:L} hal.	Woman exists.	liˈdɪra ˈhal .
+gana	N	A gana{H02:L} hal.	Man exists.	loˈgana ˈhal .
+yemi	N	A yemi{H02:L} hal.	Adult exists.	lɛˈjɛmɪ ˈhal .
+shalo	N	A shalo{H02:L} hal.	Grandchild exists.	loˈʃalo ˈhal .
+pema	N	A pema{H02:L} hal.	Aunt exists.	lɛˈpɛma ˈhal .
+keri	N	A keri{H02:L} hal.	Niece exists.	lɛˈkɛrɪ ˈhal .
+hara	N	A hara{H02:L} hal.	Relative exists.	loˈhara ˈhal .
+neri	N	A neri{H02:L} hal.	Visitor expected home exists.	lɛˈnɛrɪ ˈhal .
+lumi	N	A lumi{H02:L} hal.	Neighbor across the water exists.	luˈlumɪ ˈhal .
+shayi	N	A shayi{H02:L} hal.	Teacher of recitation exists.	loˈʃajɪ ˈhal .
+goriha	N	A goriha{H02:L} hal.	Debt that survives death exists.	logoˈrɪha ˈhal .
+nalu	N	A nalu{H02:L} hal.	Message sent with a traveler exists.	loˈnalu ˈhal .
+silaheya	N	A silaheya{H02:L} hal.	Scar exists.	lisɪlaˈhɛja ˈhal .
+karu	N	A karu{H02:L} hal.	Knee exists.	loˈkaru ˈhal .
+dimi	N	A dimi{H02:L} hal.	Finger exists.	liˈdɪmɪ ˈhal .
+shorim	N	A shorim{H02:L} hal.	Shoulder exists.	loˈʃorɪm ˈhal .
+zolo	N	A zolo{H02:L} hal.	Neck exists.	loˈzolo ˈhal .
+nusu	N	A nusu{H02:L} hal.	Nose exists.	luˈnusu ˈhal .
+beruho	N	A beruho{H02:L} hal.	Jaw exists.	lɛbɛˈrəo ˈhal .
+kira	N	A kira{H02:L} hal.	Nail exists.	liˈkɪra ˈhal .
+sumiha	N	A sumiha{H02:L} hal.	Eyelid exists.	lusuˈmɪha ˈhal .
+gula	N	A gula{H02:L} hal.	Throat exists.	luˈgula ˈhal .
+buruhe	N	A buruhe{H02:L} hal.	Belly exists.	lubuˈrəɛ ˈhal .
+yunu	N	A yunu{H02:L} hal.	Bone marrow exists.	luˈjunu ˈhal .
+lasha	N	A lasha{H02:L} hal.	Tear track exists.	loˈlaʃa ˈhal .
+sharu	N	A sharu{H02:L} hal.	Skin of fruit exists.	loˈʃaru ˈhal .
+pomahe	N	A pomahe{H02:L} hal.	Uncertainty exists.	lopoˈmahɛ ˈhal .
+resa	N	A resa{H02:L} hal.	Safety exists.	lɛˈrɛsa ˈhal .
+muru	N	A muru{H02:L} hal.	Regret exists.	luˈmuru ˈhal .
+senuha	N	A senuha{H02:L} hal.	Silence kept for another exists.	lɛsɛˈnəa ˈhal .
+reya	N	A reya{H02:L} hal.	Mercy exists.	lɛˈrɛja ˈhal .
+shulo	N	A shulo{H02:L} hal.	Patience exists.	luˈʃulo ˈhal .
+yila	N	A yila{H02:L} hal.	Jealousy exists.	liˈjɪla ˈhal .
+zemi	N	A zemi{H02:L} hal.	Gratitude exists.	lɛˈzɛmɪ ˈhal .
+dona	N	A dona{H02:L} hal.	Dignity exists.	loˈdona ˈhal .
+malu	N	A malu{H02:L} hal.	Grief for a living person exists.	loˈmalu ˈhal .
+hanu	N	A hanu{H02:L} hal.	Belonging exists.	loˈhanu ˈhal .
+liri	N	A liri{H02:L} hal.	Delight exists.	liˈlɪrɪ ˈhal .
+horo	N	A horo{H02:L} hal.	Age exists.	loˈhoro ˈhal .
+kelu	N	A kelu{H02:L} hal.	Balance of money exists.	lɛˈkɛlu ˈhal .
+samu	N	A samu{H02:L} hal.	Half exists.	loˈsamu ˈhal .
+galiha	N	A galiha{H02:L} hal.	Weight exists.	logaˈlɪha ˈhal .
+bodo	N	A bodo{H02:L} hal.	Length exists.	loˈbodo ˈhal .
+zuri	N	A zuri{H02:L} hal.	Measure of grain exists.	luˈzurɪ ˈhal .
+mila	N	A mila{H02:L} hal.	Distance walked in a day exists.	liˈmɪla ˈhal .
+teluha	N	A teluha{H02:L} hal.	Season of rains exists.	lɛtɛˈləa ˈhal .
+doya	N	A doya{H02:L} hal.	Dry season exists.	loˈdoja ˈhal .
+kulu	N	A kulu{H02:L} hal.	Winter exists.	luˈkulu ˈhal .
+nemi	N	A nemi{H02:L} hal.	Summer exists.	lɛˈnɛmɪ ˈhal .
+yori	N	A yori{H02:L} hal.	Spring exists.	loˈjorɪ ˈhal .
+banuhe	N	A banuhe{H02:L} hal.	Autumn exists.	lobaˈnəɛ ˈhal .
+dali	N	A dali{H02:L} hal.	Yesterday evening exists.	loˈdalɪ ˈhal .
+sumora	N	A sumora{H02:L} hal.	Midnight exists.	lusuˈmora ˈhal .
+yene	N	A yene{H02:L} hal.	Day after tomorrow exists.	lɛˈjɛnɛ ˈhal .
+sali	N	A sali{H02:L} hal.	Week of seven days exists.	loˈsalɪ ˈhal .
+ral	N	A ral{H02:L} hal.	Month exists.	ˈloral ˈhal .
+thene	N	A thene{H02:L} hal.	Next occasion exists.	lɛˈθɛnɛ ˈhal .
+rinu	N	A rinu{H02:L} hal.	First occasion exists.	liˈrɪnu ˈhal .
+tayahe	N	A tayahe{H02:L} hal.	Turn of the tide exists.	lotaˈjahɛ ˈhal .
+zumi	N	A zumi{H02:L} hal.	Hole exists.	luˈzumɪ ˈhal .
+neruma	N	A neruma{H02:L} hal.	Cave exists.	lɛnɛˈruma ˈhal .
+ziriha	N	A ziriha{H02:L} hal.	Spark exists.	lizɪˈrɪha ˈhal .
+puru	N	A puru{H02:L} hal.	Smoke hole exists.	luˈpuru ˈhal .
+nebu	N	A nebu{H02:L} hal.	Dust exists.	lɛˈnɛbu ˈhal .
+tolu	N	A tolu{H02:L} hal.	Clay exists.	loˈtolu ˈhal .
+kuri	N	A kuri{H02:L} hal.	Metal exists.	luˈkurɪ ˈhal .
+zamiha	N	A zamiha{H02:L} hal.	Copper exists.	lozaˈmɪha ˈhal .
+beruhey	N	A beruhey{H02:L} hal.	Silver exists.	lɛbɛrəˈɛjə ˈhal .
+suno	N	A suno{H02:L} hal.	Gold exists.	luˈsuno ˈhal .
+shalohe	N	A shalohe{H02:L} hal.	Wood for building exists.	loʃaˈlohɛ ˈhal .
+neli	N	A neli{H02:L} hal.	Plank exists.	lɛˈnɛlɪ ˈhal .
+pomu	N	A pomu{H02:L} hal.	Post exists.	loˈpomu ˈhal .
+gaha	N	A gaha{H02:L} hal.	Stair exists.	loˈgaha ˈhal .
+sekuhe	N	A sekuhe{H02:L} hal.	Ladder exists.	lɛsɛˈkəɛ ˈhal .
+thol	N	A thol{H02:L} hal.	Window exists.	ˈloθol ˈhal .
+lari	N	A lari{H02:L} hal.	Mat exists.	loˈlarɪ ˈhal .
+posu	N	A posu{H02:L} hal.	Yard exists.	loˈposu ˈhal .
+nere	N	A nere{H02:L} hal.	Stove exists.	lɛˈnɛrɛ ˈhal .
+banuha	N	A banuha{H02:L} hal.	Fence exists.	lobaˈnəa ˈhal .
+loka	N	A loka{H02:L} hal.	Net exists.	loˈloka ˈhal .
+biriha	N	A biriha{H02:L} hal.	Hook exists.	libɪˈrɪha ˈhal .
+horohe	N	A horohe{H02:L} hal.	Handle exists.	lohoˈrohɛ ˈhal .
+kano	N	A kano{H02:L} hal.	Wheel exists.	loˈkano ˈhal .
+mashiha	N	A mashiha{H02:L} hal.	Knot exists.	lomaˈʃɪha ˈhal .
+dalu	N	A dalu{H02:L} hal.	Basket lid exists.	loˈdalu ˈhal .
+thunu	N	A thunu{H02:L} hal.	Jar exists.	luˈθunu ˈhal .
+zore	N	A zore{H02:L} hal.	Bowl for measuring exists.	loˈzorɛ ˈhal .
+lumiha	N	A lumiha{H02:L} hal.	Mirror exists.	luluˈmɪha ˈhal .
+sashi	N	A sashi{H02:L} hal.	Needle exists.	loˈsaʃɪ ˈhal .
+gimu	N	A gimu{H02:L} hal.	Cloth dye exists.	liˈgɪmu ˈhal .
+tumahe	N	A tumahe{H02:L} hal.	Shoe sole exists.	lutuˈmahɛ ˈhal .
+zinu	N	A zinu{H02:L} hal.	Map exists.	liˈzɪnu ˈhal .
+keru	N	A keru{H02:L} hal.	Mark of ownership exists.	lɛˈkɛru ˈhal .
+kulo	N	A kulo{H02:L} hal.	Flag exists.	luˈkulo ˈhal .
+boru	N	A boru{H02:L} hal.	Bread dough exists.	loˈboru ˈhal .
+soruhe	N	A soruhe{H02:L} hal.	Vegetable exists.	losoˈrəɛ ˈhal .
+meli	N	A meli{H02:L} hal.	Leaf used for tea exists.	lɛˈmɛlɪ ˈhal .
+shali	N	A shali{H02:L} hal.	Onion exists.	loˈʃalɪ ˈhal .
+norahe	N	A norahe{H02:L} hal.	Root crop exists.	lonoˈrahɛ ˈhal .
+thara	N	A thara{H02:L} hal.	Flour exists.	loˈθara ˈhal .
+sula	N	A sula{H02:L} hal.	Meat for eating exists.	luˈsula ˈhal .
+zuni	N	A zuni{H02:L} hal.	Mushroom exists.	luˈzunɪ ˈhal .
+pela	N	A pela{H02:L} hal.	Berry exists.	lɛˈpɛla ˈhal .
+sido	N	A sido{H02:L} hal.	Sour milk exists.	liˈsɪdo ˈhal .
+wemu	N	A wemu{H02:L} hal.	Butter exists.	lɛˈwɛmu ˈhal .
+tasi	N	A tasi{H02:L} hal.	Bean exists.	loˈtasɪ ˈhal .
+noli	N	A noli{H02:L} hal.	Scent exists.	loˈnolɪ ˈhal .
+hunu	N	A hunu{H02:L} hal.	Hunger after illness exists.	luˈhunu ˈhal .
+kiri	N	A kiri{H02:L} hal.	Insect bite exists.	liˈkɪrɪ ˈhal .
+winu	N	A winu{H02:L} hal.	Medicine exists.	liˈwɪnu ˈhal .
+masha	N	A masha{H02:L} hal.	Bandage exists.	loˈmaʃa ˈhal .
+zeli	N	A zeli{H02:L} hal.	Cure exists.	lɛˈzɛlɪ ˈhal .
+loro	N	A loro{H02:L} hal.	Message that arrived too late exists.	loˈloro ˈhal .
+kuta	N	A kuta{H02:L} hal.	Trap exists.	luˈkuta ˈhal .
+woruhe	N	A woruhe{H02:L} hal.	Permission to cross exists.	lowoˈrəɛ ˈhal .
+bek	V	A Mi{H02:L} bek shay{H02:R}?	I break something what?	ˈlimɪ ˈbɛk ʃaˈjəla ?
+zunim	V	A Mi{H02:L} zunim shay{H02:R}?	I darken what?	ˈlimɪ ˈzunɪm ʃaˈjəla ?
+shar	V	A Mi{H02:L} shar shay{H02:R}?	I lose sight of what?	ˈlimɪ ˈʃar ʃaˈjəla ?
+nolum	V	A Mi{H02:L} nolum shay{H02:R}?	I imitate a voice what?	ˈlimɪ ˈnolum ʃaˈjəla ?
+gim	V	A Mi{H02:L} gim shay{H02:R}?	I dye what?	ˈlimɪ ˈgɪm ʃaˈjəla ?
+thal	V	A Mi{H02:L} thal shay{H02:R}?	I divide into parts what?	ˈlimɪ ˈθal ʃaˈjəla ?
+durem	V	A Mi{H02:L} durem shay{H02:R}?	I weigh what?	ˈlimɪ ˈdurɛm ʃaˈjəla ?
+bilem	V	A Mi{H02:L} bilem shay{H02:R}?	I measure what?	ˈlimɪ ˈbɪlɛm ʃaˈjəla ?
+tor	V	A Mi{H02:L} tor shay{H02:R}?	I bind what?	ˈlimɪ ˈtor ʃaˈjəla ?
+yir	V	A Mi{H02:L} yir shay{H02:R}?	I release what?	ˈlimɪ ˈjɪr ʃaˈjəla ?
+bes	V	A Mi{H02:L} bes shay{H02:R}?	I carry on the back what?	ˈlimɪ ˈbɛs ʃaˈjəla ?
+nash	V	A Mi{H02:L} nash shay{H02:R}?	I throw what?	ˈlimɪ ˈnaʃ ʃaˈjəla ?
+yelim	V	A Mi{H02:L} yelim shay{H02:R}?	I name what?	ˈlimɪ ˈjɛlɪm ʃaˈjəla ?
+lurum	V	A Mi{H02:L} lurum shay{H02:R}?	I touch lightly what?	ˈlimɪ ˈlurum ʃaˈjəla ?
+shom	V	A Mi{H02:L} shom shay{H02:R}?	I cover what?	ˈlimɪ ˈʃom ʃaˈjəla ?
+noy	V	A Mi{H02:L} noy shay{H02:R}?	I uncover what?	ˈlimɪ ˈnojə ʃaˈjəla ?
+ril	V	A Mi{H02:L} ril shay{H02:R}?	I follow what?	ˈlimɪ ˈrɪl ʃaˈjəla ?
+shelum	V	A Mi{H02:L} shelum shay{H02:R}?	I enter by crossing what?	ˈlimɪ ˈʃɛlum ʃaˈjəla ?
+shunim	V	A Mi{H02:L} shunim shay{H02:R}?	I obey what?	ˈlimɪ ˈʃunɪm ʃaˈjəla ?
+wor	V	A Mi{H02:L} wor shay{H02:R}?	I owe a duty to what?	ˈlimɪ ˈwor ʃaˈjəla ?
+yelum	V	A Mi{H02:L} yelum shay{H02:R}?	I identify what?	ˈlimɪ ˈjɛlum ʃaˈjəla ?
+zeru	V	A Mi{H02:L} zeru shay{H02:R}?	I burn something what?	ˈlimɪ ˈzɛru ʃaˈjəla ?
+nolim	V	A Mi{H02:L} nolim shay{H02:R}?	I hear against one's will what?	ˈlimɪ ˈnolɪm ʃaˈjəla ?
+gorum	V	A Mi{H02:L} gorum shay{H02:R}?	I punish what?	ˈlimɪ ˈgorum ʃaˈjəla ?
+yor	V	A Mi{H02:L} yor shay{H02:R}?	I gather people together what?	ˈlimɪ ˈjor ʃaˈjəla ?
+parim	V	A Mi{H02:L} parim shay{H02:R}?	I intend what?	ˈlimɪ ˈparɪm ʃaˈjəla ?
+worum	V	A Mi{H02:L} worum shay{H02:R}?	I require what?	ˈlimɪ ˈworum ʃaˈjəla ?
+tal	V	A Mi{H02:L} tal shay{H02:R}?	I permit what?	ˈlimɪ ˈtal ʃaˈjəla ?
+gon	V	A Mi{H02:L} gon shay{H02:R}?	I refuse what?	ˈlimɪ ˈgon ʃaˈjəla ?
+lumim	V	A Mi{H02:L} lumim shay{H02:R}?	I illuminate what?	ˈlimɪ ˈlumɪm ʃaˈjəla ?
+wimel	V	A Mi{H02:L} wimel shay{H02:R}?	I rescue what?	ˈlimɪ ˈwɪmɛl ʃaˈjəla ?
+tirim	V	A Mi{H02:L} tirim shay{H02:R}?	I sew what?	ˈlimɪ ˈtɪrɪm ʃaˈjəla ?
+kiru	V	A Mi{H02:L} kiru shay{H02:R}?	I scratch what?	ˈlimɪ ˈkɪru ʃaˈjəla ?
+nolimha	V	A Mi{H02:L} nolimha shay{H02:R}?	I overhear by chance what?	ˈlimɪ nolɪˈməha ʃaˈjəla ?
+shumim	V	A Mi{H02:L} shumim shay{H02:R}?	I smell something what?	ˈlimɪ ˈʃumɪm ʃaˈjəla ?
+pamim	V	A Mi{H02:L} pamim shay{H02:R}?	I feed what?	ˈlimɪ ˈpamɪm ʃaˈjəla ?
+dinim	V	A Mi{H02:L} dinim shay{H02:R}?	I give a drink to what?	ˈlimɪ ˈdɪnɪm ʃaˈjəla ?
+girim	V	A Mi{H02:L} girim shay{H02:R}?	I raise a child what?	ˈlimɪ ˈgɪrɪm ʃaˈjəla ?
+mashim	V	A Mi{H02:L} mashim shay{H02:R}?	I kiss what?	ˈlimɪ ˈmaʃɪm ʃaˈjəla ?
+nelu	V	A Mi{H02:L} nelu shay{H02:R}?	I repair a relationship with what?	ˈlimɪ ˈnɛlu ʃaˈjəla ?
+borim	V	A Mi{H02:L} borim shay{H02:R}?	I dig what?	ˈlimɪ ˈborɪm ʃaˈjəla ?
+yurum	V	A Mi{H02:L} yurum shay{H02:R}?	I mix what?	ˈlimɪ ˈjurum ʃaˈjəla ?
+derim	V	A Mi{H02:L} derim shay{H02:R}?	I tie up what?	ˈlimɪ ˈdɛrɪm ʃaˈjəla ?
+beshum	V	A Mi{H02:L} beshum shay{H02:R}?	I remove clothing what?	ˈlimɪ ˈbɛʃum ʃaˈjəla ?
+zahe	V	A Mi{H02:L} zahe shay{H02:R}?	I translate in speech what?	ˈlimɪ ˈzahɛ ʃaˈjəla ?
+sulem	V	A Mi{H02:L} sulem shay{H02:R}?	I bury what?	ˈlimɪ ˈsulɛm ʃaˈjəla ?
+dolum	V	A Mi{H02:L} dolum shay{H02:R}?	I pour what?	ˈlimɪ ˈdolum ʃaˈjəla ?
+telim	V	A Mi{H02:L} telim shay{H02:R}?	I visit what?	ˈlimɪ ˈtɛlɪm ʃaˈjəla ?
+sarem	V	A Mi{H02:L} sarem shay{H02:R}?	I exchange what?	ˈlimɪ ˈsarɛm ʃaˈjəla ?
+meru	V	A Mi{H02:L} meru shay{H02:R}?	I harvest what?	ˈlimɪ ˈmɛru ʃaˈjəla ?
+loku	V	A Mi{H02:L} loku shay{H02:R}?	I catch in a net what?	ˈlimɪ ˈloku ʃaˈjəla ?
+zinuhe	V	A Mi{H02:L} zinuhe shay{H02:R}?	I draw what?	ˈlimɪ zɪˈnəɛ ʃaˈjəla ?
+rimim	V	A Mi{H02:L} rimim shay{H02:R}?	I push what?	ˈlimɪ ˈrɪmɪm ʃaˈjəla ?
+darul	V	A Mi{H02:L} darul shay{H02:R}?	I pull what?	ˈlimɪ ˈdarul ʃaˈjəla ?
+shalum	V	A Mi{H02:L} shalum shay{H02:R}?	I cut into three what?	ˈlimɪ ˈʃalum ʃaˈjəla ?
+korim	V	A Mi{H02:L} korim shay{H02:R}?	I carve what?	ˈlimɪ ˈkorɪm ʃaˈjəla ?
+gimel	V	A Mi{H02:L} gimel shay{H02:R}?	I color in what?	ˈlimɪ ˈgɪmɛl ʃaˈjəla ?
+pirem	V	A Mi{H02:L} pirem shay{H02:R}?	I reduce in size what?	ˈlimɪ ˈpɪrɛm ʃaˈjəla ?
+talum	V	A Mi{H02:L} talum shay{H02:R}?	I enlarge what?	ˈlimɪ ˈtalum ʃaˈjəla ?
+borel	V	A Mi{H02:L} borel shay{H02:R}?	I plant in earth what?	ˈlimɪ ˈborɛl ʃaˈjəla ?
+lirum	V	A Mi{H02:L} lirum shay{H02:R}?	I pay back what?	ˈlimɪ ˈlɪrum ʃaˈjəla ?
+sarim	V	A Mi{H02:L} sarim shay{H02:R}?	I judge what?	ˈlimɪ ˈsarɪm ʃaˈjəla ?
+bunum	V	A Mi{H02:L} bunum shay{H02:R}?	I chase what?	ˈlimɪ ˈbunum ʃaˈjəla ?
+rumim	V	A Mi{H02:L} rumim shay{H02:R}?	I cross what?	ˈlimɪ ˈrumɪm ʃaˈjəla ?
+dunim	V	A Mi{H02:L} dunim shay{H02:R}?	I send away what?	ˈlimɪ ˈdunɪm ʃaˈjəla ?
+gahir	V	A Mi{H02:L} gahir shay{H02:R}?	I climb what?	ˈlimɪ ˈgahɪr ʃaˈjəla ?
+tilu	V	A Mi{H02:L} tilu shay{H02:R}?	I greet by name what?	ˈlimɪ ˈtɪlu ʃaˈjəla ?
+sidum	V	A Mi{H02:L} sidum shay{H02:R}?	I taste what?	ˈlimɪ ˈsɪdum ʃaˈjəla ?
+lamim	V	A Mi{H02:L} lamim shay{H02:R}?	I make someone laugh what?	ˈlimɪ ˈlamɪm ʃaˈjəla ?
+nerim	V	A Mi{H02:L} nerim shay{H02:R}?	I boil what?	ˈlimɪ ˈnɛrɪm ʃaˈjəla ?
+kalum	V	A Mi{H02:L} kalum shay{H02:R}?	I strike what?	ˈlimɪ ˈkalum ʃaˈjəla ?
+gashim	V	A Mi{H02:L} gashim shay{H02:R}?	I copy a text what?	ˈlimɪ ˈgaʃɪm ʃaˈjəla ?
+sunim	V	A Mi{H02:L} sunim shay{H02:R}?	I conceal evidence of what?	ˈlimɪ ˈsunɪm ʃaˈjəla ?
+wam	V	A Mi{H02:L} wam shay{H02:R}?	I ask for what?	ˈlimɪ ˈwam ʃaˈjəla ?
+lesh	V	A Mi{H02:L} lesh shay{H02:R}?	I choose to leave behind what?	ˈlimɪ ˈlɛʃ ʃaˈjəla ?
+tam	V	A Mi{H02:L} tam shay{H02:R}?	I finish what?	ˈlimɪ ˈtam ʃaˈjəla ?
+goru	V	A Rak{H02:L} goru?	Who argues?	ˈlorak ˈgoru ?
+tunu	V	A Rak{H02:L} tunu?	Who arrives unexpectedly?	ˈlorak ˈtunu ?
+sinu	V	A Rak{H02:L} sinu?	Who leaves secretly?	ˈlorak ˈsɪnu ?
+rimu	V	A Rak{H02:L} rimu?	Who moves?	ˈlorak ˈrɪmu ?
+tori	V	A Rak{H02:L} tori?	Who turns?	ˈlorak ˈtorɪ ?
+waluhe	V	A Rak{H02:L} waluhe?	Who hesitates?	ˈlorak waˈləɛ ?
+shora	V	A Rak{H02:L} shora?	Who dawns?	ˈlorak ˈʃora ?
+niri	V	A Rak{H02:L} niri?	Who drifts?	ˈlorak ˈnɪrɪ ?
+yeli	V	A Rak{H02:L} yeli?	Who is called?	ˈlorak ˈjɛlɪ ?
+lurumha	V	A Rak{H02:L} lurumha?	Who leans?	ˈlorak luruˈməha ?
+muruhe	V	A Rak{H02:L} muruhe?	Who repents?	ˈlorak muˈrəɛ ?
+borum	V	A Rak{H02:L} borum?	Who takes root?	ˈlorak ˈborum ?
+munim	V	A Rak{H02:L} munim?	Who clouds over?	ˈlorak ˈmunɪm ?
+ton	V	A Rak{H02:L} ton?	Who falls asleep?	ˈlorak ˈton ?
+gemiha	V	A Rak{H02:L} gemiha?	Who recovers from illness?	ˈlorak gɛˈmɪha ?
+mashihe	V	A Rak{H02:L} mashihe?	Who falls in love?	ˈlorak maˈʃɪhɛ ?
+shumel	V	A Rak{H02:L} shumel?	Who breathes?	ˈlorak ˈʃumɛl ?
+seni	V	A Rak{H02:L} seni?	Who keeps watch?	ˈlorak ˈsɛnɪ ?
+norum	V	A Rak{H02:L} norum?	Who lingers?	ˈlorak ˈnorum ?
+sherim	V	A Rak{H02:L} sherim?	Who rises early?	ˈlorak ˈʃɛrɪm ?
+gelim	V	A Rak{H02:L} gelim?	Who lies deliberately?	ˈlorak ˈgɛlɪm ?
+tirimha	V	A Rak{H02:L} tirimha?	Who is related?	ˈlorak tɪrɪˈməha ?
+lumel	V	A Rak{H02:L} lumel?	Who glows faintly?	ˈlorak ˈlumɛl ?
+dunelhe	V	A Rak{H02:L} dunelhe?	Who grows tired?	ˈlorak dunɛˈləhɛ ?
+rimelhe	V	A Rak{H02:L} rimelhe?	Who steps aside?	ˈlorak rɪmɛˈləhɛ ?
+baru	V	A Rak{H02:L} baru?	Who floats?	ˈlorak ˈbaru ?
+nuy	V	A Rak{H02:L} nuy?	Who disappears?	ˈlorak ˈnujə ?
+thoy	V	A Rak{H02:L} thoy?	Who appears suddenly?	ˈlorak ˈθojə ?
+mirem	V	A Rak{H02:L} mirem?	Who comes apart?	ˈlorak ˈmɪrɛm ?
+yale	ADJ	A Shay{H02:L} yale?	What is open to negotiation?	loˈʃajə ˈjalɛ ?
+sade	ADJ	A Shay{H02:L} sade?	What is fair?	loˈʃajə ˈsadɛ ?
+ruli	ADJ	A Shay{H02:L} ruli?	What is lawful?	loˈʃajə ˈrulɪ ?
+hub	ADJ	A Shay{H02:L} hub?	What is heavy with rain?	loˈʃajə ˈhubə ?
+seri	ADJ	A Shay{H02:L} seri?	What is clear?	loˈʃajə ˈsɛrɪ ?
+lodi	ADJ	A Shay{H02:L} lodi?	What is low?	loˈʃajə ˈlodɪ ?
+nari	ADJ	A Shay{H02:L} nari?	What is high?	loˈʃajə ˈnarɪ ?
+pahi	ADJ	A Shay{H02:L} pahi?	What is shallow?	loˈʃajə ˈpahɪ ?
+duri	ADJ	A Shay{H02:L} duri?	What is deep?	loˈʃajə ˈdurɪ ?
+niya	ADJ	A Shay{H02:L} niya?	What is narrow enough for one?	loˈʃajə ˈnɪja ?
+rami	ADJ	A Shay{H02:L} rami?	What is costly?	loˈʃajə ˈramɪ ?
+riku	ADJ	A Shay{H02:L} riku?	What is cheap?	loˈʃajə ˈrɪku ?
+zulu	ADJ	A Shay{H02:L} zulu?	What is rich?	loˈʃajə ˈzulu ?
+tihu	ADJ	A Shay{H02:L} tihu?	What is poor?	loˈʃajə ˈtɪhu ?
+hori	ADJ	A Shay{H02:L} hori?	What is ripe?	loˈʃajə ˈhorɪ ?
+sheni	ADJ	A Shay{H02:L} sheni?	What is raw?	loˈʃajə ˈʃɛnɪ ?
+panuhe	ADJ	A Shay{H02:L} panuhe?	What is rough?	loˈʃajə paˈnəɛ ?
+teyi	ADJ	A Shay{H02:L} teyi?	What is smooth?	loˈʃajə ˈtɛjɪ ?
+heru	ADJ	A Shay{H02:L} heru?	What is empty of people?	loˈʃajə ˈhɛru ?
+suru	ADJ	A Shay{H02:L} suru?	What is full?	loˈʃajə ˈsuru ?
+gidi	ADJ	A Shay{H02:L} gidi?	What is bitter?	loˈʃajə ˈgɪdɪ ?
+sid	ADJ	A Shay{H02:L} sid?	What is sour?	loˈʃajə ˈsɪd ?
+lab	ADJ	A Shay{H02:L} lab?	What is soft?	loˈʃajə ˈlabə ?
+kok	ADJ	A Shay{H02:L} kok?	What is hard?	loˈʃajə ˈkok ?
+dom	ADJ	A Shay{H02:L} dom?	What is round?	loˈʃajə ˈdom ?
+sherahe	ADJ	A Shay{H02:L} sherahe?	What is pale?	loˈʃajə ʃɛˈrahɛ ?
+kemi	ADJ	A Shay{H02:L} kemi?	What is yellow?	loˈʃajə ˈkɛmɪ ?
+zul	ADJ	A Shay{H02:L} zul?	What is gray?	loˈʃajə ˈzul ?
+lira	ADJ	A Shay{H02:L} lira?	What is free of debt?	loˈʃajə ˈlɪra ?
+thumi	ADJ	A Shay{H02:L} thumi?	What is awake?	loˈʃajə ˈθumɪ ?
+roli	ADJ	A Shay{H02:L} roli?	What is alive?	loˈʃajə ˈrolɪ ?
+masu	ADJ	A Shay{H02:L} masu?	What is dead?	loˈʃajə ˈmasu ?
+zhara	ADJ	A Shay{H02:L} zhara?	What is ashamed?	loˈʃajə zəˈhara ?
+milu	ADJ	A Shay{H02:L} milu?	What is kind?	loˈʃajə ˈmɪlu ?
+shomel	ADJ	A Shay{H02:L} shomel?	What is covered?	loˈʃajə ˈʃomɛl ?
+weshul	ADJ	A Shay{H02:L} weshul?	What is audible?	loˈʃajə ˈwɛʃul ?
+narel	ADJ	A Shay{H02:L} narel?	What is visible?	loˈʃajə ˈnarɛl ?
+thilem	ADJ	A Shay{H02:L} thilem?	What is possible?	loˈʃajə ˈθɪlɛm ?
+giruhe	ADJ	A Shay{H02:L} giruhe?	What is necessary?	loˈʃajə gɪˈrəɛ ?
+sene	ADV	A Mi{H02:L} rimu sene.	I move quietly.	ˈlimɪ ˈrɪmu ˈsɛnɛ .
+hera	ADV	A Mi{H02:L} rimu hera.	I move alone.	ˈlimɪ ˈrɪmu ˈhɛra .
+luro	ADV	A Mi{H02:L} rimu luro.	I move inside.	ˈlimɪ ˈrɪmu ˈluro .
+rako	ADV	A Mi{H02:L} rimu rako.	I move outside.	ˈlimɪ ˈrɪmu ˈrako .
+torahe	ADV	A Mi{H02:L} rimu torahe.	I move nearby.	ˈlimɪ ˈrɪmu toˈrahɛ .
+sorim	ADV	A Mi{H02:L} rimu sorim.	I move immediately.	ˈlimɪ ˈrɪmu ˈsorɪm .
+paluhe	ADV	A Mi{H02:L} rimu paluhe.	I move seldom.	ˈlimɪ ˈrɪmu paˈləɛ .
+bore	ADV	A Mi{H02:L} rimu bore.	I move before dawn.	ˈlimɪ ˈrɪmu ˈborɛ .
+deya	ADV	A Mi{H02:L} rimu deya.	I move afterwards.	ˈlimɪ ˈrɪmu ˈdɛja .
+wirihe	ADV	A Mi{H02:L} rimu wirihe.	I move in writing.	ˈlimɪ ˈrɪmu wɪˈrɪhɛ .
+sulen	ADV	A Mi{H02:L} rimu sulen.	I move once.	ˈlimɪ ˈrɪmu ˈsulɛn .
+tenten	ADV	A Mi{H02:L} rimu tenten.	I move twice.	ˈlimɪ ˈrɪmu ˈtɛntɛn .
+morihe	ADV	A Mi{H02:L} rimu morihe.	I move at night.	ˈlimɪ ˈrɪmu moˈrɪhɛ .
+suni	ADV	A Mi{H02:L} rimu suni.	I move deliberately.	ˈlimɪ ˈrɪmu ˈsunɪ .
+nathu	ADV	A Mi{H02:L} rimu nathu.	I move by accident.	ˈlimɪ ˈrɪmu ˈnaθu .
+goruhe	ADV	A Mi{H02:L} rimu goruhe.	I move loudly.	ˈlimɪ ˈrɪmu goˈrəɛ .
+nore	ADV	A Mi{H02:L} rimu nore.	I move as usual.	ˈlimɪ ˈrɪmu ˈnorɛ .
+yali	ADV	A Mi{H02:L} rimu yali.	I move also.	ˈlimɪ ˈrɪmu ˈjalɪ .
+suy	ADV	A Mi{H02:L} rimu suy.	I move only.	ˈlimɪ ˈrɪmu ˈsujə .
+miru	ADV	A Mi{H02:L} rimu miru.	I move even so.	ˈlimɪ ˈrɪmu ˈmɪru .
+tale	CONJ	A Mi{H02:L} sul, tale ti{H02:L} dun.	I come, if you go.	ˈlimɪ ˈsul , ˈtalɛ ˈlitɪ ˈdun .
+gai	CONJ	A Mi{H02:L} sul, gai ti{H02:L} dun.	I come, or you go.	ˈlimɪ ˈsul , ˈgaɪ ˈlitɪ ˈdun .
+rey	CONJ	A Mi{H02:L} sul, rey ti{H02:L} dun.	I come, because you go.	ˈlimɪ ˈsul , ˈrɛjə ˈlitɪ ˈdun .
+sayi	COMP	A Mi{H02:L} wal, sayi ti{H02:L} sul.	I say that you come.	ˈlimɪ ˈwal , ˈsajɪ ˈlitɪ ˈsul .
+bai	PART	A Mi{H02:L} bai sul.	I can come.	ˈlimɪ ˈbaɪ ˈsul .
+wora	PART	A Mi{H02:L} wora sul.	I must come.	ˈlimɪ ˈwora ˈsul .
+yoi	PART	A Mi{H02:L} yoi sul.	I intend to come.	ˈlimɪ ˈjoɪ ˈsul .
+ori	PART	A Mi{H02:L} ori sul.	I come [underway].	ˈlimɪj ˈorɪ ˈsul .
+tamu	PART	A Mi{H02:L} tamu sul.	I come [completed].	ˈlimɪ ˈtamu ˈsul .
+rue	PART	A Mi{H02:L} rue sul.	I come [customary].	ˈlimɪ ˈruɛ ˈsul .
+sai	PART	A Mi sai shen{H02:L} sul.	My friend comes.	ˈmɪ ˈsaɪ ˈlɛʃɛn ˈsul .
+dai	PART	A Mi{H02:L} laru dai ti.	I am ready greater than you.	ˈlimɪ ˈlaru ˈdaɪ ˈtɪ .
+hei	PART	A Shen{H02:L} hei ti{H02:R} nar sul.	Friend who sees you comes.	ˈlɛʃɛn ˈhɛɪ ˈtɪlɪ ˈnar ˈsul .
+rei	PART	A Shen{H02:L} rei ti{H02:L} nar sul.	Friend who you see comes.	ˈlɛʃɛn ˈrɛɪ ˈlitɪ ˈnar ˈsul .
+sui	PART	A Mi{H02:L} nar sui.	I see myself.	ˈlimɪ ˈnar ˈsuɪ .
+yawi	PART	A Min{H02:L} wim yawi.	We help one another.	ˈlimɪn ˈwɪm ˈjawɪ .
+nei	PART	A Ti{H02:L} sul? / B Nei.	I come.	ˈnɛɪ .
+naye	PART	A Mi{H02:L} sul. / A Naye mi{H02:L} dun.	Correction — I go.	ˈnajɛ ˈlimɪ ˈdun .
+senuy	PART	A Hoyoyin. / B Senuy.	Please say that again.	sɛˈnujə .
+teluye	PART	A Nekū. / B Teluye mi{H02:L} melu shen{H02:R}.	Purpose supplied · I remember a friend.	tɛˈlujɛ ˈlimɪ ˈmɛlu ʃɛˈnəla .
+mone	WH	A Ti{H02:L} sul mone?	You come when?	ˈlitɪ ˈsul ˈmonɛ ?
+para	WH	A Ti{H02:L} sul para?	You come why?	ˈlitɪ ˈsul ˈpara ?
+thiri	WH	A Ti{H02:L} sul thiri?	You come how?	ˈlitɪ ˈsul ˈθɪrɪ ?
+kemu	WH	A Mi{H02:L} nar kemu hama{H02:R}?	I see how many cup?	ˈlimɪ ˈnar ˈkɛmu haˈmala ?
+sina	PRO	A sina{H02:L} hal.	Someone indeterminate exists.	liˈsɪna ˈhal .
+luma	PRO	A luma{H02:L} hal.	Something indeterminate exists.	luˈluma ˈhal .
+shei	CONJ	A Mi{H02:L} sul, shei ti{H02:L} dun.	I come, unless you go.	ˈlimɪ ˈsul , ˈʃɛɪ ˈlitɪ ˈdun .
+wari	CONJ	A Mi{H02:L} sul, wari ti{H02:L} dun.	I come, before you go.	ˈlimɪ ˈsul , ˈwarɪ ˈlitɪ ˈdun .
+dori	CONJ	A Mi{H02:L} sul, dori ti{H02:L} dun.	I come, after you go.	ˈlimɪ ˈsul , ˈdorɪ ˈlitɪ ˈdun .
+lashi	CONJ	A Mi{H02:L} sul, lashi ti{H02:L} dun.	I come, although you go.	ˈlimɪ ˈsul , ˈlaʃɪ ˈlitɪ ˈdun .
+sori	ADV	A Mi{H02:L} rimu sori.	I move again from the start.	ˈlimɪ ˈrɪmu ˈsorɪ .
+hura	ADV	A Mi{H02:L} rimu hura.	I move on the return journey.	ˈlimɪ ˈrɪmu ˈhura .
+tarahe	ADV	A Mi{H02:L} rimu tarahe.	I move soon after.	ˈlimɪ ˈrɪmu taˈrahɛ .
+mehi	ADV	A Mi{H02:L} rimu mehi.	I move at first.	ˈlimɪ ˈrɪmu ˈmɛhɪ .
+nuruhe	ADV	A Mi{H02:L} rimu nuruhe.	I move reluctantly.	ˈlimɪ ˈrɪmu nuˈrəɛ .
+teli	ADV	A Mi{H02:L} rimu teli.	I move nearly within reach.	ˈlimɪ ˈrɪmu ˈtɛlɪ .
+sala	ADV	A Mi{H02:L} rimu sala.	I move in turn.	ˈlimɪ ˈrɪmu ˈsala .
+muno	ADV	A Mi{H02:L} rimu muno.	I move never.	ˈlimɪ ˈrɪmu ˈmuno .
+kuni	ADV	A Mi{H02:L} rimu kuni.	I move daily.	ˈlimɪ ˈrɪmu ˈkunɪ .
+yorihe	ADV	A Mi{H02:L} rimu yorihe.	I move once each season.	ˈlimɪ ˈrɪmu joˈrɪhɛ .
+yudo	ADV	A Mi{H02:L} rimu yudo.	I move separately.	ˈlimɪ ˈrɪmu ˈjudo .
+tero	ADV	A Mi{H02:L} rimu tero.	I move at the same moment.	ˈlimɪ ˈrɪmu ˈtɛro .
+payo	ADV	A Mi{H02:L} rimu payo.	I move in secret.	ˈlimɪ ˈrɪmu ˈpajo .
+teruho	ADV	A Mi{H02:L} rimu teruho.	I move barefoot.	ˈlimɪ ˈrɪmu tɛˈrəo .
+hali	ADV	A Mi{H02:L} rimu hali.	I move on loan.	ˈlimɪ ˈrɪmu ˈhalɪ .
+hoda	ADV	A Mi{H02:L} rimu hoda.	I move in public.	ˈlimɪ ˈrɪmu ˈhoda .
+shura	ADV	A Mi{H02:L} rimu shura.	I move downstream.	ˈlimɪ ˈrɪmu ˈʃura .
+thura	ADV	A Mi{H02:L} rimu thura.	I move upstream.	ˈlimɪ ˈrɪmu ˈθura .
+sanya	ADV	A Mi{H02:L} rimu sanya.	I move ashore.	ˈlimɪ ˈrɪmu saˈnəja .
+nayehe	ADV	A Mi{H02:L} rimu nayehe.	I move any longer.	ˈlimɪ ˈrɪmu naˈjɛhɛ .
+lawo	ADV	A Mi{H02:L} rimu lawo.	I move out of courtesy.	ˈlimɪ ˈrɪmu ˈlawo .
+suli	ADV	A Mi{H02:L} rimu suli.	I move safely.	ˈlimɪ ˈrɪmu ˈsulɪ .
+zorehe	ADV	A Mi{H02:L} rimu zorehe.	I move by the measure.	ˈlimɪ ˈrɪmu zoˈrɛhɛ .
+birahe	ADV	A Mi{H02:L} rimu birahe.	I move by common decision.	ˈlimɪ ˈrɪmu bɪˈrahɛ .
+hiri	ADV	A Mi{H02:L} rimu hiri.	I move on foot.	ˈlimɪ ˈrɪmu ˈhɪrɪ .
+rume	ADV	A Mi{H02:L} rimu rume.	I move halfway across.	ˈlimɪ ˈrɪmu ˈrumɛ .
+thu	ADP	A Mi{H02:L} rimu thu res.	I move beneath house.	ˈlimɪ ˈrɪmu ˈθu ˈrɛs .
+sha	ADP	A Mi{H02:L} rimu sha res.	I move above house.	ˈlimɪ ˈrɪmu ˈʃa ˈrɛs .
+nera	ADP	A Mi{H02:L} rimu nera res.	I move beside house.	ˈlimɪ ˈrɪmu ˈnɛra ˈrɛs .
+borahe	ADP	A Mi{H02:L} rimu borahe res.	I move between the sides of house.	ˈlimɪ ˈrɪmu boˈrahɛ ˈrɛs .
+kadi	ADP	A Mi{H02:L} rimu kadi res.	I move beyond house.	ˈlimɪ ˈrɪmu ˈkadɪ ˈrɛs .
+yelo	ADP	A Mi{H02:L} rimu yelo res.	I move along house.	ˈlimɪ ˈrɪmu ˈjɛlo ˈrɛs .
+male	ADP	A Mi{H02:L} rimu male res.	I move without house.	ˈlimɪ ˈrɪmu ˈmalɛ ˈrɛs .
+sura	ADP	A Mi{H02:L} rimu sura res.	I move through house.	ˈlimɪ ˈrɪmu ˈsura ˈrɛs .
+hayo	ADP	A Mi{H02:L} rimu hayo res.	I move in place of house.	ˈlimɪ ˈrɪmu ˈhajo ˈrɛs .
+nebi	ADP	A Mi{H02:L} rimu nebi res.	I move on behalf of house.	ˈlimɪ ˈrɪmu ˈnɛbɪ ˈrɛs .
+wahi	ADJ	A Shay{H02:L} wahi?	What is welcome?	loˈʃajə ˈwahɪ ?
+birehe	ADJ	A Shay{H02:L} birehe?	What is premature?	loˈʃajə bɪˈrɛhɛ ?
+zemihe	ADJ	A Shay{H02:L} zemihe?	What is grateful?	loˈʃajə zɛˈmɪhɛ ?
+theli	ADJ	A Shay{H02:L} theli?	What is patient with delay?	loˈʃajə ˈθɛlɪ ?
+keruho	ADJ	A Shay{H02:L} keruho?	What is overdue?	loˈʃajə kɛˈrəo ?
+nare	ADJ	A Shay{H02:L} nare?	What is free to leave?	loˈʃajə ˈnarɛ ?
+solu	ADJ	A Shay{H02:L} solu?	What is whole in number?	loˈʃajə ˈsolu ?
+mali	ADJ	A Shay{H02:L} mali?	What is insufficient?	loˈʃajə ˈmalɪ ?
+dabe	ADJ	A Shay{H02:L} dabe?	What is enough?	loˈʃajə ˈdabɛ ?
+kimel	ADJ	A Shay{H02:L} kimel?	What is accurate?	loˈʃajə ˈkɪmɛl ?
+lita	ADJ	A Shay{H02:L} lita?	What is even?	loˈʃajə ˈlɪta ?
+shumu	ADJ	A Shay{H02:L} shumu?	What is fragrant?	loˈʃajə ˈʃumu ?
+sewu	ADJ	A Shay{H02:L} sewu?	What is stale?	loˈʃajə ˈsɛwu ?
+melohe	ADJ	A Shay{H02:L} melohe?	What is inherited?	loˈʃajə mɛˈlohɛ ?
+giral	ADJ	A Shay{H02:L} giral?	What is fertile?	loˈʃajə ˈgɪral ?
+doni	ADJ	A Shay{H02:L} doni?	What is ripe for harvest?	loˈʃajə ˈdonɪ ?
+runo	ADJ	A Shay{H02:L} runo?	What is safe to drink?	loˈʃajə ˈruno ?
+mayu	ADJ	A Shay{H02:L} mayu?	What is poisonous?	loˈʃajə ˈmaju ?
+tomu	ADJ	A Shay{H02:L} tomu?	What is dense?	loˈʃajə ˈtomu ?
+nilu	ADJ	A Shay{H02:L} nilu?	What is sparse?	loˈʃajə ˈnɪlu ?
+rumel	ADJ	A Shay{H02:L} rumel?	What is crooked?	loˈʃajə ˈrumɛl ?
+sanu	ADJ	A Shay{H02:L} sanu?	What is flat?	loˈʃajə ˈsanu ?
+golo	ADJ	A Shay{H02:L} golo?	What is hollow?	loˈʃajə ˈgolo ?
+seru	ADJ	A Shay{H02:L} seru?	What is transparent?	loˈʃajə ˈsɛru ?
+paluya	ADJ	A Shay{H02:L} paluya?	What is feverish?	loˈʃajə paˈluja ?
+yulum	ADJ	A Shay{H02:L} yulum?	What is hidden?	loˈʃajə ˈjulum ?
+nodu	ADJ	A Shay{H02:L} nodu?	What is deaf?	loˈʃajə ˈnodu ?
+bare	ADJ	A Shay{H02:L} bare?	What is blind?	loˈʃajə ˈbarɛ ?
+tehi	ADJ	A Shay{H02:L} tehi?	What is awake before sunrise?	loˈʃajə ˈtɛhɪ ?
+rimo	ADJ	A Shay{H02:L} rimo?	What is touching?	loˈʃajə ˈrɪmo ?
+neriha	ADJ	A Shay{H02:L} neriha?	What is expected?	loˈʃajə nɛˈrɪha ?
+hushu	ADJ	A Shay{H02:L} hushu?	What is quiet enough to hear breathing?	loˈʃajə ˈhuʃu ?
+lubi	ADJ	A Shay{H02:L} lubi?	What is gentle?	loˈʃajə ˈlubɪ ?
+hoyu	ADJ	A Shay{H02:L} hoyu?	What is fond?	loˈʃajə ˈhoju ?
+bali	ADJ	A Shay{H02:L} bali?	What is afraid to speak?	loˈʃajə ˈbalɪ ?
+wela	ADJ	A Shay{H02:L} wela?	What is willing?	loˈʃajə ˈwɛla ?
+thino	ADJ	A Shay{H02:L} thino?	What is uncertain?	loˈʃajə ˈθɪno ?
+shuma	ADJ	A Shay{H02:L} shuma?	What is sour smelling?	loˈʃajə ˈʃuma ?
+gahu	ADJ	A Shay{H02:L} gahu?	What is steep?	loˈʃajə ˈgahu ?
+nedu	ADJ	A Shay{H02:L} nedu?	What is old enough to remember?	loˈʃajə ˈnɛdu ?
+kera	ADJ	A Shay{H02:L} kera?	What is sharp?	loˈʃajə ˈkɛra ?
+lunu	ADJ	A Shay{H02:L} lunu?	What is blunt?	loˈʃajə ˈlunu ?
+goruha	ADJ	A Shay{H02:L} goruha?	What is hostile?	loˈʃajə goˈrəa ?
+sida	ADJ	A Shay{H02:L} sida?	What is equal in value?	loˈʃajə ˈsɪda ?
+pelu	ADJ	A Shay{H02:L} pelu?	What is tiny?	loˈʃajə ˈpɛlu ?
+zoryu	ADJ	A Shay{H02:L} zoryu?	What is sealed against water?	loˈʃajə zoˈrəju ?
+shala	ADJ	A Shay{H02:L} shala?	What is shallow enough to wade?	loˈʃajə ˈʃala ?
+nura	ADJ	A Shay{H02:L} nura?	What is ashamed of an obligation?	loˈʃajə ˈnura ?
+suga	ADJ	A Shay{H02:L} suga?	What is damp?	loˈʃajə ˈsuga ?
+balu	V	A Mi{H02:L} balu shay{H02:R}?	I carry by boat what?	ˈlimɪ ˈbalu ʃaˈjəla ?
+ganuhe	V	A Mi{H02:L} ganuhe shay{H02:R}?	I accept a gift what?	ˈlimɪ gaˈnəɛ ʃaˈjəla ?
+meyo	V	A Mi{H02:L} meyo shay{H02:R}?	I adopt what?	ˈlimɪ ˈmɛjo ʃaˈjəla ?
+shurahe	V	A Mi{H02:L} shurahe shay{H02:R}?	I float something downstream what?	ˈlimɪ ʃuˈrahɛ ʃaˈjəla ?
+remu	V	A Mi{H02:L} remu shay{H02:R}?	I recognize by sound what?	ˈlimɪ ˈrɛmu ʃaˈjəla ?
+hanuhe	V	A Mi{H02:L} hanuhe shay{H02:R}?	I welcome as kin what?	ˈlimɪ haˈnəɛ ʃaˈjəla ?
+renu	V	A Mi{H02:L} renu shay{H02:R}?	I return a borrowed thing what?	ˈlimɪ ˈrɛnu ʃaˈjəla ?
+thirum	V	A Mi{H02:L} thirum shay{H02:R}?	I demonstrate what?	ˈlimɪ ˈθɪrum ʃaˈjəla ?
+norim	V	A Mi{H02:L} norim shay{H02:R}?	I expect what?	ˈlimɪ ˈnorɪm ʃaˈjəla ?
+lasu	V	A Mi{H02:L} lasu shay{H02:R}?	I watch over what?	ˈlimɪ ˈlasu ʃaˈjəla ?
+silo	V	A Mi{H02:L} silo shay{H02:R}?	I recognize by sight what?	ˈlimɪ ˈsɪlo ʃaˈjəla ?
+woruha	V	A Mi{H02:L} woruha shay{H02:R}?	I undertake responsibility for what?	ˈlimɪ woˈrəa ʃaˈjəla ?
+demu	V	A Mi{H02:L} demu shay{H02:R}?	I count as present what?	ˈlimɪ ˈdɛmu ʃaˈjəla ?
+shilu	V	A Mi{H02:L} shilu shay{H02:R}?	I leave out of a count what?	ˈlimɪ ˈʃɪlu ʃaˈjəla ?
+nomu	V	A Mi{H02:L} nomu shay{H02:R}?	I demand an account from what?	ˈlimɪ ˈnomu ʃaˈjəla ?
+hoyim	V	A Mi{H02:L} hoyim shay{H02:R}?	I invite what?	ˈlimɪ ˈhojɪm ʃaˈjəla ?
+yarahe	V	A Mi{H02:L} yarahe shay{H02:R}?	I pull ashore what?	ˈlimɪ jaˈrahɛ ʃaˈjəla ?
+dumel	V	A Mi{H02:L} dumel shay{H02:R}?	I hire what?	ˈlimɪ ˈdumɛl ʃaˈjəla ?
+thore	V	A Mi{H02:L} thore shay{H02:R}?	I release from service what?	ˈlimɪ ˈθorɛ ʃaˈjəla ?
+bide	V	A Mi{H02:L} bide shay{H02:R}?	I fold what?	ˈlimɪ ˈbɪdɛ ʃaˈjəla ?
+nole	V	A Mi{H02:L} nole shay{H02:R}?	I repeat aloud what?	ˈlimɪ ˈnolɛ ʃaˈjəla ?
+yano	V	A Mi{H02:L} yano shay{H02:R}?	I compare what?	ˈlimɪ ˈjano ʃaˈjəla ?
+kunuhe	V	A Mi{H02:L} kunuhe shay{H02:R}?	I date a record what?	ˈlimɪ kuˈnəɛ ʃaˈjəla ?
+ragu	V	A Mi{H02:L} ragu shay{H02:R}?	I witness a signature what?	ˈlimɪ ˈragu ʃaˈjəla ?
+shenim	V	A Mi{H02:L} shenim shay{H02:R}?	I befriend what?	ˈlimɪ ˈʃɛnɪm ʃaˈjəla ?
+zarahe	V	A Mi{H02:L} zarahe shay{H02:R}?	I trade for what?	ˈlimɪ zaˈrahɛ ʃaˈjəla ?
+yorim	V	A Mi{H02:L} yorim shay{H02:R}?	I gather into one place what?	ˈlimɪ ˈjorɪm ʃaˈjəla ?
+pilu	V	A Mi{H02:L} pilu shay{H02:R}?	I pick up what?	ˈlimɪ ˈpɪlu ʃaˈjəla ?
+theru	V	A Mi{H02:L} theru shay{H02:R}?	I put down what?	ˈlimɪ ˈθɛru ʃaˈjəla ?
+benuhe	V	A Mi{H02:L} benuhe shay{H02:R}?	I explain what?	ˈlimɪ bɛˈnəɛ ʃaˈjəla ?
+telum	V	A Mi{H02:L} telum shay{H02:R}?	I shorten what?	ˈlimɪ ˈtɛlum ʃaˈjəla ?
+garem	V	A Mi{H02:L} garem shay{H02:R}?	I lengthen what?	ˈlimɪ ˈgarɛm ʃaˈjəla ?
+wis	V	A Mi{H02:L} wis shay{H02:R}?	I wipe dry what?	ˈlimɪ ˈwɪs ʃaˈjəla ?
+kirihe	V	A Mi{H02:L} kirihe shay{H02:R}?	I pierce what?	ˈlimɪ kɪˈrɪhɛ ʃaˈjəla ?
+mire	V	A Mi{H02:L} mire shay{H02:R}?	I stir liquid what?	ˈlimɪ ˈmɪrɛ ʃaˈjəla ?
+golem	V	A Mi{H02:L} golem shay{H02:R}?	I hollow out what?	ˈlimɪ ˈgolɛm ʃaˈjəla ?
+kalim	V	A Mi{H02:L} kalim shay{H02:R}?	I ring a bell what?	ˈlimɪ ˈkalɪm ʃaˈjəla ?
+dalo	V	A Mi{H02:L} dalo shay{H02:R}?	I throw away what?	ˈlimɪ ˈdalo ʃaˈjəla ?
+ruha	V	A Mi{H02:L} ruha shay{H02:R}?	I erase what?	ˈlimɪ ˈrəa ʃaˈjəla ?
+saluhe	V	A Mi{H02:L} saluhe shay{H02:R}?	I seal a document what?	ˈlimɪ saˈləɛ ʃaˈjəla ?
+neril	V	A Mi{H02:L} neril shay{H02:R}?	I lower on a rope what?	ˈlimɪ ˈnɛrɪl ʃaˈjəla ?
+gahar	V	A Mi{H02:L} gahar shay{H02:R}?	I lift from below what?	ˈlimɪ ˈgahar ʃaˈjəla ?
+tashi	V	A Mi{H02:L} tashi shay{H02:R}?	I pass on a report what?	ˈlimɪ ˈtaʃɪ ʃaˈjəla ?
+pami	V	A Mi{H02:L} pami shay{H02:R}?	I share a meal with what?	ˈlimɪ ˈpamɪ ʃaˈjəla ?
+kerim	V	A Mi{H02:L} kerim shay{H02:R}?	I sharpen what?	ˈlimɪ ˈkɛrɪm ʃaˈjəla ?
+welu	V	A Mi{H02:L} welu shay{H02:R}?	I agree to what?	ˈlimɪ ˈwɛlu ʃaˈjəla ?
+mirim	V	A Mi{H02:L} mirim shay{H02:R}?	I count out a share what?	ˈlimɪ ˈmɪrɪm ʃaˈjəla ?
+nemul	V	A Mi{H02:L} nemul shay{H02:R}?	I memorize what?	ˈlimɪ ˈnɛmul ʃaˈjəla ?
+galihe	V	A Mi{H02:L} galihe shay{H02:R}?	I comfort what?	ˈlimɪ gaˈlɪhɛ ʃaˈjəla ?
+lashihe	V	A Mi{H02:L} lashihe shay{H02:R}?	I mourn what?	ˈlimɪ laˈʃɪhɛ ʃaˈjəla ?
+zalim	V	A Mi{H02:L} zalim shay{H02:R}?	I salt food what?	ˈlimɪ ˈzalɪm ʃaˈjəla ?
+sayihe	V	A Mi{H02:L} sayihe shay{H02:R}?	I quote word for word what?	ˈlimɪ saˈjɪhɛ ʃaˈjəla ?
+masho	V	A Mi{H02:L} masho shay{H02:R}?	I hold to the chest what?	ˈlimɪ ˈmaʃo ʃaˈjəla ?
+gili	V	A Mi{H02:L} gili shay{H02:R}?	I pay for what?	ˈlimɪ ˈgɪlɪ ʃaˈjəla ?
+doruhe	V	A Mi{H02:L} doruhe shay{H02:R}?	I accompany to the door what?	ˈlimɪ doˈrəɛ ʃaˈjəla ?
+terim	V	A Mi{H02:L} terim shay{H02:R}?	I bind a wound what?	ˈlimɪ ˈtɛrɪm ʃaˈjəla ?
+buruha	V	A Mi{H02:L} buruha shay{H02:R}?	I pick fruit what?	ˈlimɪ buˈrəa ʃaˈjəla ?
+kure	V	A Mi{H02:L} kure shay{H02:R}?	I polish what?	ˈlimɪ ˈkurɛ ʃaˈjəla ?
+hilu	V	A Mi{H02:L} hilu shay{H02:R}?	I point out what?	ˈlimɪ ˈhɪlu ʃaˈjəla ?
+zemiha	V	A Mi{H02:L} zemiha shay{H02:R}?	I thank what?	ˈlimɪ zɛˈmɪha ʃaˈjəla ?
+hima	V	A Mi{H02:L} hima shay{H02:R}?	I interrupt what?	ˈlimɪ ˈhɪma ʃaˈjəla ?
+doyim	V	A Mi{H02:L} doyim shay{H02:R}?	I empty a vessel what?	ˈlimɪ ˈdojɪm ʃaˈjəla ?
+siyu	V	A Mi{H02:L} siyu shay{H02:R}?	I fill a vessel what?	ˈlimɪ ˈsɪju ʃaˈjəla ?
+borelhi	V	A Mi{H02:L} borelhi shay{H02:R}?	I uproot what?	ˈlimɪ borɛˈləhɪ ʃaˈjəla ?
+lare	V	A Mi{H02:L} lare shay{H02:R}?	I lend a hand to what?	ˈlimɪ ˈlarɛ ʃaˈjəla ?
+shiruhe	V	A Mi{H02:L} shiruhe shay{H02:R}?	I tell a story about what?	ˈlimɪ ʃɪˈrəɛ ʃaˈjəla ?
+dase	V	A Mi{H02:L} dase shay{H02:R}?	I replace what?	ˈlimɪ ˈdasɛ ʃaˈjəla ?
+tume	V	A Mi{H02:L} tume shay{H02:R}?	I knock against what?	ˈlimɪ ˈtumɛ ʃaˈjəla ?
+tumi	V	A Rak{H02:L} tumi?	Who knocks at a door?	ˈlorak ˈtumɪ ?
+thirim	V	A Rak{H02:L} thirim?	Who flies?	ˈlorak ˈθɪrɪm ?
+zarem	V	A Rak{H02:L} zarem?	Who rusts?	ˈlorak ˈzarɛm ?
+miyu	V	A Rak{H02:L} miyu?	Who stays overnight?	ˈlorak ˈmɪju ?
+daluhe	V	A Rak{H02:L} daluhe?	Who spills?	ˈlorak daˈləɛ ?
+suruhe	V	A Rak{H02:L} suruhe?	Who overflows?	ˈlorak suˈrəɛ ?
+shim	V	A Rak{H02:L} shim?	Who trembles?	ˈlorak ˈʃɪm ?
+hare	V	A Rak{H02:L} hare?	Who bows in greeting?	ˈlorak ˈharɛ ?
+medu	V	A Rak{H02:L} medu?	Who is absent at roll call?	ˈlorak ˈmɛdu ?
+duyu	V	A Rak{H02:L} duyu?	Who becomes quiet?	ˈlorak ˈduju ?
+herim	V	A Rak{H02:L} herim?	Who takes shelter?	ˈlorak ˈhɛrɪm ?
+shomi	V	A Rak{H02:L} shomi?	Who kneels?	ˈlorak ˈʃomɪ ?
+nethim	V	A Rak{H02:L} nethim?	Who confesses?	ˈlorak ˈnɛθɪm ?
+genu	V	A Rak{H02:L} genu?	Who is missing?	ˈlorak ˈgɛnu ?
+nami	V	A Rak{H02:L} nami?	Who wakes from a dream?	ˈlorak ˈnamɪ ?
+selaheya	V	A Rak{H02:L} selaheya?	Who sweetens?	ˈlorak sɛlaˈhɛja ?
+benuha	V	A Rak{H02:L} benuha?	Who hesitates before answering?	ˈlorak bɛˈnəa ?
+yol	V	A Rak{H02:L} yol?	Who calls out?	ˈlorak ˈjol ?
+koru	V	A Rak{H02:L} koru?	Who docks a boat?	ˈlorak ˈkoru ?
+rumu	V	A Rak{H02:L} rumu?	Who wades?	ˈlorak ˈrumu ?
+kuli	V	A Rak{H02:L} kuli?	Who settles to the bottom?	ˈlorak ˈkulɪ ?
+humo	V	A Rak{H02:L} humo?	Who floats to the surface?	ˈlorak ˈhumo ?
+tari	V	A Rak{H02:L} tari?	Who sets out on a journey?	ˈlorak ˈtarɪ ?
+talu	V	A Rak{H02:L} talu?	Who asks permission?	ˈlorak ˈtalu ?
+norehe	V	A Rak{H02:L} norehe?	Who keeps a customary practice?	ˈlorak noˈrɛhɛ ?
+lemi	V	A Mi{H02:L} lemi shay{H02:R}?	I listen for a familiar sound what?	ˈlimɪ ˈlɛmɪ ʃaˈjəla ?
+wiro	V	A Rak{H02:L} wiro?	Who corresponds by letter?	ˈlorak ˈwɪro ?
+gulu	V	A Rak{H02:L} gulu?	Who swallows?	ˈlorak ˈgulu ?
+ruwi	V	A Rak{H02:L} ruwi?	Who leaves on the outgoing tide?	ˈlorak ˈruwɪ ?
+zeri	V	A Rak{H02:L} zeri?	Who catches fire?	ˈlorak ˈzɛrɪ ?
+thaluhe	N	A thaluhe{H02:L} hal.	Month counted from the new moon exists.	loθaˈləɛ ˈhal .
+helim	N	A helim{H02:L} hal.	Sunrise exists.	lɛˈhɛlɪm ˈhal .
+zunel	N	A zunel{H02:L} hal.	Sunset exists.	luˈzunɛl ˈhal .
+woro	N	A woro{H02:L} hal.	Direction exists.	loˈworo ˈhal .
+tobu	N	A tobu{H02:L} hal.	North by the mountain exists.	loˈtobu ˈhal .
+sobo	N	A sobo{H02:L} hal.	South toward the sea exists.	loˈsobo ˈhal .
+kelo	N	A kelo{H02:L} hal.	East exists.	lɛˈkɛlo ˈhal .
+keme	N	A keme{H02:L} hal.	West exists.	lɛˈkɛmɛ ˈhal .
+taki	N	A taki{H02:L} hal.	Left side of a body exists.	loˈtakɪ ˈhal .
+reki	N	A reki{H02:L} hal.	Right side of a body exists.	lɛˈrɛkɪ ˈhal .
+nolu	N	A nolu{H02:L} hal.	Inside surface exists.	loˈnolu ˈhal .
+dumahe	N	A dumahe{H02:L} hal.	Summit exists.	luduˈmahɛ ˈhal .
+tulo	N	A tulo{H02:L} hal.	Underside exists.	luˈtulo ˈhal .
+kala	N	A kala{H02:L} hal.	Outside edge exists.	loˈkala ˈhal .
+minu	N	A minu{H02:L} hal.	Center of a gathering exists.	liˈmɪnu ˈhal .
+ruya	N	A ruya{H02:L} hal.	Bend in a channel exists.	luˈruja ˈhal .
+wodo	N	A wodo{H02:L} hal.	Whirlpool exists.	loˈwodo ˈhal .
+kunuha	N	A kunuha{H02:L} hal.	Shadow clock exists.	lukuˈnəa ˈhal .
+thire	N	A thire{H02:L} hal.	Season of returning birds exists.	liˈθɪrɛ ˈhal .
+nesu	N	A nesu{H02:L} hal.	Island exists.	lɛˈnɛsu ˈhal .
+shurahel	N	A shurahel{H02:L} hal.	Mouth of a river exists.	luʃuˈrahɛl ˈhal .
+madu	N	A madu{H02:L} hal.	Marsh exists.	loˈmadu ˈhal .
+dilu	N	A dilu{H02:L} hal.	Canal exists.	liˈdɪlu ˈhal .
+buri	N	A buri{H02:L} hal.	Spring of fresh water exists.	luˈburɪ ˈhal .
+donihe	N	A donihe{H02:L} hal.	Harvest exists.	lodoˈnɪhɛ ˈhal .
+yelara	N	A yelara{H02:L} hal.	Harbor exists.	lɛjɛˈlara ˈhal .
+gatu	N	A gatu{H02:L} hal.	Gate exists.	loˈgatu ˈhal .
+heruho	N	A heruho{H02:L} hal.	Tower exists.	lɛhɛˈrəo ˈhal .
+toraheya	N	A toraheya{H02:L} hal.	Archive exists.	lotoraˈhɛja ˈhal .
+neral	N	A neral{H02:L} hal.	School exists.	lɛˈnɛral ˈhal .
+doyo	N	A doyo{H02:L} hal.	Bathhouse exists.	loˈdojo ˈhal .
+siku	N	A siku{H02:L} hal.	Workshop exists.	liˈsɪku ˈhal .
+buso	N	A buso{H02:L} hal.	Sleeping platform exists.	luˈbuso ˈhal .
+torihe	N	A torihe{H02:L} hal.	Hinge exists.	lotoˈrɪhɛ ˈhal .
+kere	N	A kere{H02:L} hal.	Latch exists.	lɛˈkɛrɛ ˈhal .
+giriha	N	A giriha{H02:L} hal.	Beam of a house exists.	ligɪˈrɪha ˈhal .
+balahe	N	A balahe{H02:L} hal.	Fish trap exists.	lobaˈlahɛ ˈhal .
+yula	N	A yula{H02:L} hal.	Sail exists.	luˈjula ˈhal .
+rakohe	N	A rakohe{H02:L} hal.	Ship hull exists.	loraˈkohɛ ˈhal .
+rumi	N	A rumi{H02:L} hal.	Rudder exists.	luˈrumɪ ˈhal .
+daruha	N	A daruha{H02:L} hal.	Mast exists.	lodaˈrəa ˈhal .
+miruho	N	A miruho{H02:L} hal.	Anchor stone exists.	limɪˈrəo ˈhal .
+miso	N	A miso{H02:L} hal.	Mist on water exists.	liˈmɪso ˈhal .
+moku	N	A moku{H02:L} hal.	Reed exists.	loˈmoku ˈhal .
+pidi	N	A pidi{H02:L} hal.	Wax exists.	liˈpɪdɪ ˈhal .
+lori	N	A lori{H02:L} hal.	Bell exists.	loˈlorɪ ˈhal .
+dini	N	A dini{H02:L} hal.	Crack in a vessel exists.	liˈdɪnɪ ˈhal .
+pura	N	A pura{H02:L} hal.	Opening in a wall exists.	luˈpura ˈhal .
+nele	N	A nele{H02:L} hal.	Spare key exists.	lɛˈnɛlɛ ˈhal .
+salo	N	A salo{H02:L} hal.	Signature exists.	loˈsalo ˈhal .
+geru	N	A geru{H02:L} hal.	Seal stamp exists.	lɛˈgɛru ˈhal .
+sami	N	A sami{H02:L} hal.	Blank space in a text exists.	loˈsamɪ ˈhal .
+nelo	N	A nelo{H02:L} hal.	Erased word exists.	lɛˈnɛlo ˈhal .
+yuri	N	A yuri{H02:L} hal.	Paired marks exists.	luˈjurɪ ˈhal .
+nehal	N	A nehal{H02:L} hal.	Margin of a manuscript exists.	lɛˈnɛhal ˈhal .
+wolo	N	A wolo{H02:L} hal.	List of names exists.	loˈwolo ˈhal .
+henu	N	A henu{H02:L} hal.	Head count exists.	lɛˈhɛnu ˈhal .
+shedu	N	A shedu{H02:L} hal.	Person omitted from a list exists.	lɛˈʃɛdu ˈhal .
+sari	N	A sari{H02:L} hal.	Bearer of a family name exists.	loˈsarɪ ˈhal .
+saru	N	A saru{H02:L} hal.	Second witness exists.	loˈsaru ˈhal .
+payohe	N	A payohe{H02:L} hal.	Secret name exists.	lopaˈjohɛ ˈhal .
+kalu	N	A kalu{H02:L} hal.	Toll of a bell exists.	loˈkalu ˈhal .
+sheniha	N	A sheniha{H02:L} hal.	Apprentice scribe exists.	lɛʃɛˈnɪha ˈhal .
+mero	N	A mero{H02:L} hal.	Ferry fare exists.	lɛˈmɛro ˈhal .
+shara	N	A shara{H02:L} hal.	Child carried across for free exists.	loˈʃara ˈhal .
+roda	N	A roda{H02:L} hal.	Receipt exists.	loˈroda ˈhal .
+neriho	N	A neriho{H02:L} hal.	Visitor's sleeping mat exists.	lɛnɛˈrɪho ˈhal .
+pemahe	N	A pemahe{H02:L} hal.	Family connection by marriage exists.	lɛpɛˈmahɛ ˈhal .
+hami	N	A hami{H02:L} hal.	Older sibling exists.	loˈhamɪ ˈhal .
+malihe	N	A malihe{H02:L} hal.	Younger sibling exists.	lomaˈlɪhɛ ˈhal .
+duwi	N	A duwi{H02:L} hal.	Twin exists.	luˈduwɪ ˈhal .
+tholu	N	A tholu{H02:L} hal.	Widow exists.	loˈθolu ˈhal .
+silihe	N	A silihe{H02:L} hal.	Person washed for burial exists.	lisɪˈlɪhɛ ˈhal .
+kiriha	N	A kiriha{H02:L} hal.	Mourner exists.	likɪˈrɪha ˈhal .
+bori	N	A bori{H02:L} hal.	Burial ground exists.	loˈborɪ ˈhal .
+mashohe	N	A mashohe{H02:L} hal.	Embrace exists.	lomaˈʃohɛ ˈhal .
+saye	N	A saye{H02:L} hal.	Reply owed to the dead exists.	loˈsajɛ ˈhal .
+yehu	N	A yehu{H02:L} hal.	Second life of an object exists.	lɛˈjɛhu ˈhal .
+lomara	N	A lomara{H02:L} hal.	Empty place at a meal exists.	loloˈmara ˈhal .
+renara	N	A renara{H02:L} hal.	Scar left by a removed name exists.	lɛrɛˈnara ˈhal .
+yenu	N	A yenu{H02:L} hal.	Trace visible only after drying exists.	lɛˈjɛnu ˈhal .
+shayu	N	A shayu{H02:L} hal.	Story told as testimony exists.	loˈʃaju ˈhal .
+yelohe	N	A yelohe{H02:L} hal.	Road followed in a dream exists.	lɛjɛˈlohɛ ˈhal .
+leya	N	A leya{H02:L} hal.	Greeting answered too late exists.	lɛˈlɛja ˈhal .
+senuhahe	N	A senuhahe{H02:L} hal.	Silence following a question exists.	lɛsɛnəˈahɛ ˈhal .
+kowa	N	A kowa{H02:L} hal.	Boat exists.	loˈkowa ˈhal .
+pes	N	A pes{H02:L} hal.	Oar exists.	ˈlɛpɛs ˈhal .
+lama	N	A lama{H02:L} hal.	Landing exists.	loˈlama ˈhal .
+ama	N	A ama{H02:L} hal.	Mother exists.	loˈama ˈhal .
+me	N	A me{H02:L} hal.	Child exists.	ˈlɛmɛ ˈhal .
+saliyu	N	A saliyu{H02:L} hal.	Week of seven days exists.	losaˈlɪju ˈhal .
+amahe	N	A amahe{H02:L} hal.	Cup exists.	loaˈmahɛ ˈhal .
+neleu	N	A neleu{H02:L} hal.	Tea exists.	lɛnɛˈlɛu ˈhal .
+wolon	N	A wolon{H02:L} hal.	List of names exists.	loˈwolon ˈhal .
+kalun	N	A kalun{H02:L} hal.	Last safe crossing before high water exists.	loˈkalun ˈhal .
+salun	N	A salun{H02:L} hal.	Boatkeeper exists.	loˈsalun ˈhal .
+to	N	A to{H02:L} hal.	Water exists.	ˈloto ˈhal .
+nelash	N	A nelash{H02:L} hal.	Screen exists.	lɛˈnɛlaʃ ˈhal .
+nolir	N	A nolir{H02:L} hal.	Telephone exists.	loˈnolɪr ˈhal .
+seldar	N	A seldar{H02:L} hal.	Computer exists.	lɛˈsɛldar ˈhal .
+wirihir	N	A wirihir{H02:L} hal.	Network exists.	liwɪˈrɪhɪr ˈhal .
+nolsel	N	A nolsel{H02:L} hal.	Audio recording exists.	lonoˈləsɛl ˈhal .
+nolith	N	A nolith{H02:L} hal.	Video call exists.	lonoˈlɪθə ˈhal .
+weshir	N	A weshir{H02:L} hal.	Signal exists.	lɛˈwɛʃɪr ˈhal .
+lumgar	N	A lumgar{H02:L} hal.	Electricity exists.	luluˈməgar ˈhal .
+lumban	N	A lumban{H02:L} hal.	Battery exists.	luˈlumban ˈhal .
+selram	N	A selram{H02:L} hal.	Keyboard exists.	lɛsɛˈləram ˈhal .
+yelsel	N	A yelsel{H02:L} hal.	Account name exists.	lɛjɛˈləsɛl ˈhal .
+yelbar	N	A yelbar{H02:L} hal.	Private code exists.	lɛjɛˈləbar ˈhal .
+shenkad	N	A shenkad{H02:L} hal.	Privacy exists.	lɛˈʃɛŋkad ˈhal .
+weshkad	N	A weshkad{H02:L} hal.	Consent exists.	lɛwɛˈʃəkad ˈhal .
+selkad	N	A selkad{H02:L} hal.	Embargo exists.	lɛˈsɛlkad ˈhal .
+selren	N	A selren{H02:L} hal.	Corruption of a record exists.	lɛsɛˈlərɛn ˈhal .
+selmir	N	A selmir{H02:L} hal.	Backup copy exists.	lɛsɛˈləmɪr ˈhal .
+selnol	N	A selnol{H02:L} hal.	Recorded announcement exists.	lɛsɛˈlənol ˈhal .
+nolshe	N	A nolshe{H02:L} hal.	Interpreter exists.	lonoˈləʃɛ ˈhal .
+wiriha	N	A wiriha{H02:L} hal.	Inbox exists.	liwɪˈrɪha ˈhal .
+hirgar	N	A hirgar{H02:L} hal.	Public transport exists.	lihɪˈrəgar ˈhal .
+hirken	N	A hirken{H02:L} hal.	Station exists.	liˈhɪrkɛn ˈhal .
+hirpad	N	A hirpad{H02:L} hal.	Crossroads exists.	lihɪˈrəpad ˈhal .
+hirsel	N	A hirsel{H02:L} hal.	Ticket exists.	liˈhɪrsɛl ˈhal .
+hirnol	N	A hirnol{H02:L} hal.	Platform announcement exists.	lihɪˈrənol ˈhal .
+hirban	N	A hirban{H02:L} hal.	Bus exists.	lihɪˈrəban ˈhal .
+hirdal	N	A hirdal{H02:L} hal.	Train exists.	lihɪˈrədal ˈhal .
+norsel	N	A norsel{H02:L} hal.	Timetable exists.	loˈnorsɛl ˈhal .
+noram	N	A noram{H02:L} hal.	Clock exists.	loˈnoram ˈhal .
+norka	N	A norka{H02:L} hal.	Minute exists.	loˈnorka ˈhal .
+norsha	N	A norsha{H02:L} hal.	Hour exists.	lonoˈrəʃa ˈhal .
+garposh	N	A garposh{H02:L} hal.	Office exists.	logaˈrəpoʃ ˈhal .
+garhir	N	A garhir{H02:L} hal.	Career exists.	logaˈrəhɪr ˈhal .
+garzan	N	A garzan{H02:L} hal.	Contract exists.	logaˈrəzan ˈhal .
+garled	N	A garled{H02:L} hal.	Unemployment exists.	logaˈrəlɛd ˈhal .
+garner	N	A garner{H02:L} hal.	Wages exists.	logaˈrənɛr ˈhal .
+gartel	N	A gartel{H02:L} hal.	Colleague exists.	loˈgartɛl ˈhal .
+renposh	N	A renposh{H02:L} hal.	Clinic exists.	lɛˈrɛmpoʃ ˈhal .
+darres	N	A darres{H02:L} hal.	Hospital exists.	loˈdarɛs ˈhal .
+darshen	N	A darshen{H02:L} hal.	Caregiver exists.	lodaˈrəʃɛn ˈhal .
+darzel	N	A darzel{H02:L} hal.	Diagnosis exists.	lodaˈrəzɛl ˈhal .
+darwesh	N	A darwesh{H02:L} hal.	Breathing exists.	lodaˈrəwɛʃ ˈhal .
+weshled	N	A weshled{H02:L} hal.	Breathlessness exists.	lɛwɛˈʃəlɛd ˈhal .
+winuled	N	A winuled{H02:L} hal.	Missed dose exists.	liwɪˈnulɛd ˈhal .
+winukad	N	A winukad{H02:L} hal.	Dosage limit exists.	liwɪˈnukad ˈhal .
+winuren	N	A winuren{H02:L} hal.	Adverse reaction exists.	liwɪˈnurɛn ˈhal .
+ashled	N	A ashled{H02:L} hal.	Blindness exists.	loaˈʃəlɛd ˈhal .
+nolled	N	A nolled{H02:L} hal.	Loss of voice exists.	loˈnolɛd ˈhal .
+ramled	N	A ramled{H02:L} hal.	Numbness exists.	loraˈməlɛd ˈhal .
+marshen	N	A marshen{H02:L} hal.	Companion in grief exists.	lomaˈrəʃɛn ˈhal .
+melkad	N	A melkad{H02:L} hal.	Limit of recollection exists.	lɛˈmɛlkad ˈhal .
+melnol	N	A melnol{H02:L} hal.	Remembered voice exists.	lɛmɛˈlənol ˈhal .
+melhir	N	A melhir{H02:L} hal.	Chain of recollections exists.	lɛmɛˈləhɪr ˈhal .
+melren	N	A melren{H02:L} hal.	Painful memory exists.	lɛmɛˈlərɛn ˈhal .
+melsan	N	A melsan{H02:L} hal.	Shared past exists.	lɛmɛˈləsan ˈhal .
+melbez	N	A melbez{H02:L} hal.	False memory exists.	lɛmɛˈləbɛz ˈhal .
+melash	N	A melash{H02:L} hal.	Mental image exists.	lɛˈmɛlaʃ ˈhal .
+selbez	N	A selbez{H02:L} hal.	Misleading copy exists.	lɛsɛˈləbɛz ˈhal .
+nethled	N	A nethled{H02:L} hal.	Uncertainty exists.	lɛnɛˈθəlɛd ˈhal .
+nethram	N	A nethram{H02:L} hal.	Proof exists.	lɛnɛˈθəram ˈhal .
+nethkad	N	A nethkad{H02:L} hal.	Limit of knowledge exists.	lɛnɛˈθəkad ˈhal .
+parhir	N	A parhir{H02:L} hal.	Plan exists.	lopaˈrəhɪr ˈhal .
+parled	N	A parled{H02:L} hal.	Loss of direction exists.	lopaˈrəlɛd ˈhal .
+parshen	N	A parshen{H02:L} hal.	Common cause exists.	lopaˈrəʃɛn ˈhal .
+yelled	N	A yelled{H02:L} hal.	Anonymity exists.	lɛˈjɛlɛd ˈhal .
+yelmir	N	A yelmir{H02:L} hal.	Pseudonym exists.	lɛjɛˈləmɪr ˈhal .
+shelkad	N	A shelkad{H02:L} hal.	Access right exists.	lɛˈʃɛlkad ˈhal .
+reshir	N	A reshir{H02:L} hal.	Address exists.	lɛˈrɛʃɪr ˈhal .
+tewkad	N	A tewkad{H02:L} hal.	Water ration exists.	lɛtɛˈwəkad ˈhal .
+tewled	N	A tewled{H02:L} hal.	Drought exists.	lɛtɛˈwəlɛd ˈhal .
+lumled	N	A lumled{H02:L} hal.	Power outage exists.	luluˈməlɛd ˈhal .
+zomhir	N	A zomhir{H02:L} hal.	Fire escape exists.	lozoˈməhɪr ˈhal .
+dolkad	N	A dolkad{H02:L} hal.	Rain gauge exists.	loˈdolkad ˈhal .
+selim	V	A Mi{H02:L} selim shay{H02:R}?	I save a copy of what?	ˈlimɪ ˈsɛlɪm ʃaˈjəla ?
+selun	V	A Mi{H02:L} selun shay{H02:R}?	I restore what?	ˈlimɪ ˈsɛlun ʃaˈjəla ?
+nolsem	V	A Mi{H02:L} nolsem shay{H02:R}?	I record the sound of what?	ˈlimɪ noˈləsɛm ʃaˈjəla ?
+nolun	V	A Mi{H02:L} nolun shay{H02:R}?	I play back what?	ˈlimɪ ˈnolun ʃaˈjəla ?
+wirim	V	A Mi{H02:L} wirim shay{H02:R}?	I text what?	ˈlimɪ ˈwɪrɪm ʃaˈjəla ?
+weshkam	V	A Mi{H02:L} weshkam shay{H02:R}?	I authorize what?	ˈlimɪ wɛˈʃəkam ʃaˈjəla ?
+kadim	V	A Mi{H02:L} kadim shay{H02:R}?	I restrict what?	ˈlimɪ ˈkadɪm ʃaˈjəla ?
+kadun	V	A Mi{H02:L} kadun shay{H02:R}?	I release from restriction what?	ˈlimɪ ˈkadun ʃaˈjəla ?
+melun	V	A Mi{H02:L} melun shay{H02:R}?	I misremember what?	ˈlimɪ ˈmɛlun ʃaˈjəla ?
+melzim	V	A Mi{H02:L} melzim shay{H02:R}?	I remind what?	ˈlimɪ mɛˈləzɪm ʃaˈjəla ?
+nethrami	V	A Mi{H02:L} nethrami shay{H02:R}?	I verify what?	ˈlimɪ nɛθəˈramɪ ʃaˈjəla ?
+nethun	V	A Mi{H02:L} nethun shay{H02:R}?	I challenge what?	ˈlimɪ ˈnɛθun ʃaˈjəla ?
+bezim	V	A Mi{H02:L} bezim shay{H02:R}?	I conceal what?	ˈlimɪ ˈbɛzɪm ʃaˈjəla ?
+bezun	V	A Mi{H02:L} bezun shay{H02:R}?	I reveal what?	ˈlimɪ ˈbɛzun ʃaˈjəla ?
+parhirim	V	A Mi{H02:L} parhirim shay{H02:R}?	I plan what?	ˈlimɪ parəˈhɪrɪm ʃaˈjəla ?
+parun	V	A Mi{H02:L} parun shay{H02:R}?	I abandon what?	ˈlimɪ ˈparun ʃaˈjəla ?
+hirim	V	A Mi{H02:L} hirim shay{H02:R}?	I reserve what?	ˈlimɪ ˈhɪrɪm ʃaˈjəla ?
+hirun	V	A Mi{H02:L} hirun shay{H02:R}?	I cancel what?	ˈlimɪ ˈhɪrun ʃaˈjəla ?
+darashim	V	A Mi{H02:L} darashim shay{H02:R}?	I examine what?	ˈlimɪ daˈraʃɪm ʃaˈjəla ?
+winuhem	V	A Mi{H02:L} winuhem shay{H02:R}?	I treat what?	ˈlimɪ wɪˈnəɛm ʃaˈjəla ?
+ramun	V	A Mi{H02:L} ramun shay{H02:R}?	I unlock what?	ˈlimɪ ˈramun ʃaˈjəla ?
+lumbanim	V	A Mi{H02:L} lumbanim shay{H02:R}?	I charge what?	ˈlimɪ lumˈbanɪm ʃaˈjəla ?
+lumun	V	A Mi{H02:L} lumun shay{H02:R}?	I unplug what?	ˈlimɪ ˈlumun ʃaˈjəla ?
+zelim	V	A Mi{H02:L} zelim shay{H02:R}?	I diagnose what?	ˈlimɪ ˈzɛlɪm ʃaˈjəla ?
+noliri	V	A Rak{H02:L} noliri?	Who makes a phone call?	ˈlorak noˈlɪrɪ ?
+weshari	V	A Rak{H02:L} weshari?	Who loses the signal?	ˈlorak wɛˈʃarɪ ?
+weshuri	V	A Rak{H02:L} weshuri?	Who reconnects?	ˈlorak wɛˈʃurɪ ?
+lumari	V	A Rak{H02:L} lumari?	Who runs out of power?	ˈlorak luˈmarɪ ?
+norki	V	A Rak{H02:L} norki?	Who is late?	ˈlorak ˈnorkɪ ?
+norihe	V	A Rak{H02:L} norihe?	Who is on time?	ˈlorak noˈrɪhɛ ?
+melari	V	A Rak{H02:L} melari?	Who draws a blank?	ˈlorak mɛˈlarɪ ?
+meluri	V	A Rak{H02:L} meluri?	Who remembers suddenly?	ˈlorak mɛˈlurɪ ?
+parari	V	A Rak{H02:L} parari?	Who loses heart?	ˈlorak paˈrarɪ ?
+paruri	V	A Rak{H02:L} paruri?	Who regains resolve?	ˈlorak paˈrurɪ ?
+ramiri	V	A Rak{H02:L} ramiri?	Who goes numb?	ˈlorak raˈmɪrɪ ?
+daruri	V	A Rak{H02:L} daruri?	Who recovers from illness?	ˈlorak daˈrurɪ ?
+seliha	ADJ	A Shay{H02:L} seliha?	What is readable?	loˈʃajə sɛˈlɪha ?
+seluha	ADJ	A Shay{H02:L} seluha?	What is illegible?	loˈʃajə sɛˈləa ?
+weshila	ADJ	A Shay{H02:L} weshila?	What is authorized?	loˈʃajə wɛˈʃɪla ?
+weshula	ADJ	A Shay{H02:L} weshula?	What is unauthorized?	loˈʃajə wɛˈʃula ?
+nethila	ADJ	A Shay{H02:L} nethila?	What is verified?	loˈʃajə nɛˈθɪla ?
+nethula	ADJ	A Shay{H02:L} nethula?	What is unverified?	loˈʃajə nɛˈθula ?
+melila	ADJ	A Shay{H02:L} melila?	What is vivid?	loˈʃajə mɛˈlɪla ?
+melula	ADJ	A Shay{H02:L} melula?	What is indistinct?	loˈʃajə mɛˈlula ?
+hirila	ADJ	A Shay{H02:L} hirila?	What is accessible?	loˈʃajə hɪˈrɪla ?
+hirula	ADJ	A Shay{H02:L} hirula?	What is inaccessible?	loˈʃajə hɪˈrula ?
+lumila	ADJ	A Shay{H02:L} lumila?	What is charged?	loˈʃajə luˈmɪla ?
+lumula	ADJ	A Shay{H02:L} lumula?	What is depleted?	loˈʃajə luˈmula ?
+zalika	ADJ	A Shay{H02:L} zalika?	What is gay?	loˈʃajə zaˈlɪka ?
+zalira	ADJ	A Shay{H02:L} zalira?	What is lesbian?	loˈʃajə zaˈlɪra ?
+zalima	ADJ	A Shay{H02:L} zalima?	What is bisexual?	loˈʃajə zaˈlɪma ?
+zalishe	ADJ	A Shay{H02:L} zalishe?	What is asexual?	loˈʃajə zaˈlɪʃɛ ?
+zalito	ADJ	A Shay{H02:L} zalito?	What is straight?	loˈʃajə zaˈlɪto ?
+zalikad	N	A zalikad{H02:L} hal.	Sexual orientation exists.	lozaˈlɪkad ˈhal .
+zalinol	N	A zalinol{H02:L} hal.	Coming out exists.	lozaˈlɪnol ˈhal .
+lenahe	N	A lenahe{H02:L} hal.	Wife exists.	lɛlɛˈnahɛ ˈhal .
+lenari	N	A lenari{H02:L} hal.	Husband exists.	lɛlɛˈnarɪ ˈhal .
+shirshen	N	A shirshen{H02:L} hal.	Romantic partner exists.	liʃɪˈrəʃɛn ˈhal .
+melshi	ADJ	A Shay{H02:L} melshi?	What is sad?	loˈʃajə mɛˈləʃɪ ?
+eshiri	ADJ	A Shay{H02:L} eshiri?	What is calm?	loˈʃajə ɛˈʃɪrɪ ?
+nurihe	ADJ	A Shay{H02:L} nurihe?	What is worried?	loˈʃajə nuˈrɪhɛ ?
+marila	ADJ	A Shay{H02:L} marila?	What is grieving?	loˈʃajə maˈrɪla ?
+lumshi	ADJ	A Shay{H02:L} lumshi?	What is happy?	loˈʃajə luˈməʃɪ ?
+zomshi	ADJ	A Shay{H02:L} zomshi?	What is angry?	loˈʃajə zoˈməʃɪ ?
+weel	V	A Mi{H02:L} weel shay{H02:R}?	I listen for what?	ˈlimɪ ˈwil ʃaˈjəla ?
+seela	N	A seela{H02:L} hal.	A sound remembered after its source falls silent exists.	liˈsila ˈhal .
+reelu	V	A Mi{H02:L} reelu shay{H02:R}?	I recognize by sound what?	ˈlimɪ ˈrilu ʃaˈjəla ?
+seeli	ADJ	A Shay{H02:L} seeli?	What is faint but still audible?	loˈʃajə ˈsilɪ ?
+padur	N	A padur{H02:L} hal.	Stockpot exists.	loˈpadur ˈhal .
+padel	N	A padel{H02:L} hal.	Pot lid exists.	loˈpadɛl ˈhal .
+lomesh	N	A lomesh{H02:L} hal.	Cooking spoon exists.	loˈlomɛʃ ˈhal .
+torin	N	A torin{H02:L} hal.	Cutting board exists.	loˈtorɪn ˈhal .
+shuba	N	A shuba{H02:L} hal.	Kitchen knife exists.	luˈʃuba ˈhal .
+mashu	N	A mashu{H02:L} hal.	Mortar for grinding exists.	loˈmaʃu ˈhal .
+mashul	N	A mashul{H02:L} hal.	Pestle exists.	loˈmaʃul ˈhal .
+dinal	N	A dinal{H02:L} hal.	Drinking straw exists.	liˈdɪnal ˈhal .
+mole	N	A mole{H02:L} hal.	Yeast exists.	loˈmolɛ ˈhal .
+pamu	N	A pamu{H02:L} hal.	Crumb exists.	loˈpamu ˈhal .
+tomel	N	A tomel{H02:L} hal.	Crust of bread exists.	loˈtomɛl ˈhal .
+tomul	N	A tomul{H02:L} hal.	Unbaked dough exists.	loˈtomul ˈhal .
+tomas	N	A tomas{H02:L} hal.	Flatbread exists.	loˈtomas ˈhal .
+nerul	N	A nerul{H02:L} hal.	Tea leaves exists.	lɛˈnɛrul ˈhal .
+nedul	N	A nedul{H02:L} hal.	Kettle exists.	lɛˈnɛdul ˈhal .
+tumis	N	A tumis{H02:L} hal.	Bean paste exists.	luˈtumɪs ˈhal .
+balis	N	A balis{H02:L} hal.	Dried fish exists.	loˈbalɪs ˈhal .
+balash	N	A balash{H02:L} hal.	Fish bone exists.	loˈbalaʃ ˈhal .
+sorn	N	A sorn{H02:L} hal.	Cooking oil exists.	loˈsorən ˈhal .
+doga	N	A doga{H02:L} hal.	Vinegar exists.	loˈdoga ˈhal .
+pehu	N	A pehu{H02:L} hal.	Ground pepper exists.	lɛˈpɛhu ˈhal .
+peshul	N	A peshul{H02:L} hal.	Garlic clove exists.	lɛˈpɛʃul ˈhal .
+nelishul	N	A nelishul{H02:L} hal.	Spring onion exists.	lɛnɛˈlɪʃul ˈhal .
+mala	N	A mala{H02:L} hal.	Soup broth exists.	loˈmala ˈhal .
+lumelun	N	A lumelun{H02:L} hal.	Honeycomb exists.	luluˈmɛlun ˈhal .
+soth	N	A soth{H02:L} hal.	Peel exists.	loˈsoθə ˈhal .
+soriha	N	A soriha{H02:L} hal.	Aftertaste exists.	losoˈrɪha ˈhal .
+kemel	N	A kemel{H02:L} hal.	Cooking fire exists.	lɛˈkɛmɛl ˈhal .
+zeha	N	A zeha{H02:L} hal.	Ember exists.	lɛˈzɛha ˈhal .
+gulor	N	A gulor{H02:L} hal.	Washing basin exists.	luˈgulor ˈhal .
+salah	N	A salah{H02:L} hal.	Clean dishcloth exists.	losaˈlahə ˈhal .
+kiral	N	A kiral{H02:L} hal.	Leftover portion exists.	liˈkɪral ˈhal .
+lomir	V	A Mi{H02:L} lomir shay{H02:R}?	I simmer what?	ˈlimɪ ˈlomɪr ʃaˈjəla ?
+peles	V	A Mi{H02:L} peles shay{H02:R}?	I peel what?	ˈlimɪ ˈpɛlɛs ʃaˈjəla ?
+mashur	V	A Mi{H02:L} mashur shay{H02:R}?	I crush what?	ˈlimɪ ˈmaʃur ʃaˈjəla ?
+domir	V	A Mi{H02:L} domir shay{H02:R}?	I knead what?	ˈlimɪ ˈdomɪr ʃaˈjəla ?
+tomir	V	A Mi{H02:L} tomir shay{H02:R}?	I toast what?	ˈlimɪ ˈtomɪr ʃaˈjəla ?
+nolimel	V	A Mi{H02:L} nolimel shay{H02:R}?	I strain a liquid what?	ˈlimɪ noˈlɪmɛl ʃaˈjəla ?
+nerish	V	A Mi{H02:L} nerish shay{H02:R}?	I infuse what?	ˈlimɪ ˈnɛrɪʃ ʃaˈjəla ?
+gulish	V	A Mi{H02:L} gulish shay{H02:R}?	I rinse what?	ˈlimɪ ˈgulɪʃ ʃaˈjəla ?
+naruhe	V	A Mi{H02:L} naruhe shay{H02:R}?	I taste for seasoning what?	ˈlimɪ naˈrəɛ ʃaˈjəla ?
+sheru	V	A Mi{H02:L} sheru shay{H02:R}?	I pour out what?	ˈlimɪ ˈʃɛru ʃaˈjəla ?
+deril	V	A Mi{H02:L} deril shay{H02:R}?	I wrap up what?	ˈlimɪ ˈdɛrɪl ʃaˈjəla ?
+madur	V	A Mi{H02:L} madur shay{H02:R}?	I add seasoning to what?	ˈlimɪ ˈmadur ʃaˈjəla ?
+padum	V	A Rak{H02:L} padum?	Who boils over?	ˈlorak ˈpadum ?
+tomar	V	A Rak{H02:L} tomar?	Who rises as dough?	ˈlorak ˈtomar ?
+zemel	V	A Rak{H02:L} zemel?	Who smolders?	ˈlorak ˈzɛmɛl ?
+kile	V	A Rak{H02:L} kile?	Who drips?	ˈlorak ˈkɪlɛ ?
+melir	ADJ	A Shay{H02:L} melir?	What is undercooked?	loˈʃajə ˈmɛlɪr ?
+tomesh	ADJ	A Shay{H02:L} tomesh?	What is dry and stale?	loˈʃajə ˈtomɛʃ ?
+nuse	ADJ	A Shay{H02:L} nuse?	What is overripe?	loˈʃajə ˈnusɛ ?
+sulish	ADJ	A Shay{H02:L} sulish?	What is sour to the taste?	loˈʃajə ˈsulɪʃ ?
+dorel	ADJ	A Shay{H02:L} dorel?	What is greasy?	loˈʃajə ˈdorɛl ?
+pelin	ADJ	A Shay{H02:L} pelin?	What is crisp?	loˈʃajə ˈpɛlɪn ?
+berin	ADJ	A Shay{H02:L} berin?	What is bland?	loˈʃajə ˈbɛrɪn ?
+lomes	ADJ	A Shay{H02:L} lomes?	What is burnt on the bottom?	loˈʃajə ˈlomɛs ?
+resel	N	A resel{H02:L} hal.	Courtyard exists.	lɛˈrɛsɛl ˈhal .
+shelir	N	A shelir{H02:L} hal.	Door latch exists.	lɛˈʃɛlɪr ˈhal .
+shelor	N	A shelor{H02:L} hal.	Door hinge exists.	lɛˈʃɛlor ˈhal .
+resun	N	A resun{H02:L} hal.	Roof beam exists.	lɛˈrɛsun ˈhal .
+dolen	N	A dolen{H02:L} hal.	Roof leak exists.	loˈdolɛn ˈhal .
+sural	N	A sural{H02:L} hal.	Window shutter exists.	luˈsural ˈhal .
+nemel	N	A nemel{H02:L} hal.	Windowsill exists.	lɛˈnɛmɛl ˈhal .
+taran	N	A taran{H02:L} hal.	Sleeping mat exists.	loˈtaran ˈhal .
+sumel	N	A sumel{H02:L} hal.	Pillowcase exists.	luˈsumɛl ˈhal .
+sumal	N	A sumal{H02:L} hal.	Bedcover exists.	luˈsumal ˈhal .
+moral	N	A moral{H02:L} hal.	Night lamp exists.	loˈmoral ˈhal .
+dolin	N	A dolin{H02:L} hal.	Gutter exists.	loˈdolɪn ˈhal .
+gulun	N	A gulun{H02:L} hal.	Drain exists.	luˈgulun ˈhal .
+beshel	N	A beshel{H02:L} hal.	Laundry exists.	lɛˈbɛʃɛl ˈhal .
+beshal	N	A beshal{H02:L} hal.	Clothes peg exists.	lɛˈbɛʃal ˈhal .
+tiram	N	A tiram{H02:L} hal.	Seam exists.	liˈtɪram ˈhal .
+tirus	N	A tirus{H02:L} hal.	Patch of cloth exists.	liˈtɪrus ˈhal .
+sishal	N	A sishal{H02:L} hal.	Loose thread exists.	liˈsɪʃal ˈhal .
+mirul	N	A mirul{H02:L} hal.	Ankle exists.	liˈmɪrul ˈhal .
+gosel	N	A gosel{H02:L} hal.	Wrist exists.	loˈgosɛl ˈhal .
+naris	N	A naris{H02:L} hal.	Lower eyelid exists.	loˈnarɪs ˈhal .
+shanal	N	A shanal{H02:L} hal.	Earlobe exists.	loˈʃanal ˈhal .
+yuth	N	A yuth{H02:L} hal.	Chin exists.	luˈjuθə ˈhal .
+turel	N	A turel{H02:L} hal.	Kneecap exists.	luˈturɛl ˈhal .
+basil	N	A basil{H02:L} hal.	Bruise exists.	loˈbasɪl ˈhal .
+kiran	N	A kiran{H02:L} hal.	Splinter exists.	liˈkɪran ˈhal .
+shidel	N	A shidel{H02:L} hal.	Scar tissue exists.	liˈʃɪdɛl ˈhal .
+namer	N	A namer{H02:L} hal.	Sore throat exists.	loˈnamɛr ˈhal .
+shumal	N	A shumal{H02:L} hal.	Stuffy nose exists.	luˈʃumal ˈhal .
+zihen	N	A zihen{H02:L} hal.	Ache exists.	liˈzɪhɛn ˈhal .
+hures	N	A hures{H02:L} hal.	Dizzy spell exists.	luˈhurɛs ˈhal .
+nubel	N	A nubel{H02:L} hal.	Cough medicine exists.	luˈnubɛl ˈhal .
+kezul	N	A kezul{H02:L} hal.	Pressure bandage exists.	lɛˈkɛzul ˈhal .
+senim	N	A senim{H02:L} hal.	Dose of medicine exists.	lɛˈsɛnɪm ˈhal .
+sumer	N	A sumer{H02:L} hal.	Nap exists.	luˈsumɛr ˈhal .
+meyel	N	A meyel{H02:L} hal.	Cradle exists.	lɛˈmɛjɛl ˈhal .
+banur	N	A banur{H02:L} hal.	Nursing parent exists.	loˈbanur ˈhal .
+shenan	N	A shenan{H02:L} hal.	Family friend exists.	lɛˈʃɛnan ˈhal .
+ramul	N	A ramul{H02:L} hal.	Home carer exists.	loˈramul ˈhal .
+taren	N	A taren{H02:L} hal.	Stepfather exists.	loˈtarɛn ˈhal .
+banel	N	A banel{H02:L} hal.	Stepmother exists.	loˈbanɛl ˈhal .
+nenu	N	A nenu{H02:L} hal.	Foster child exists.	lɛˈnɛnu ˈhal .
+shadir	V	A Mi{H02:L} shadir shay{H02:R}?	I tuck in what?	ˈlimɪ ˈʃadɪr ʃaˈjəla ?
+sumir	V	A Mi{H02:L} sumir shay{H02:R}?	I rock to sleep what?	ˈlimɪ ˈsumɪr ʃaˈjəla ?
+ramish	V	A Mi{H02:L} ramish shay{H02:R}?	I soothe what?	ˈlimɪ ˈramɪʃ ʃaˈjəla ?
+tirusim	V	A Mi{H02:L} tirusim shay{H02:R}?	I patch what?	ˈlimɪ tɪˈrusɪm ʃaˈjəla ?
+mirel	V	A Mi{H02:L} mirel shay{H02:R}?	I tuck away what?	ˈlimɪ ˈmɪrɛl ʃaˈjəla ?
+nuber	V	A Mi{H02:L} nuber shay{H02:R}?	I swallow whole what?	ˈlimɪ ˈnubɛr ʃaˈjəla ?
+gulam	V	A Mi{H02:L} gulam shay{H02:R}?	I scrub what?	ˈlimɪ ˈgulam ʃaˈjəla ?
+besher	V	A Mi{H02:L} besher shay{H02:R}?	I hang up to dry what?	ˈlimɪ ˈbɛʃɛr ʃaˈjəla ?
+shemul	V	A Mi{H02:L} shemul shay{H02:R}?	I sweep what?	ˈlimɪ ˈʃɛmul ʃaˈjəla ?
+sihur	V	A Mi{H02:L} sihur shay{H02:R}?	I dry with a cloth what?	ˈlimɪ ˈsɪhur ʃaˈjəla ?
+sumen	V	A Rak{H02:L} sumen?	Who snores?	ˈlorak ˈsumɛn ?
+nuhim	V	A Rak{H02:L} nuhim?	Who sneezes?	ˈlorak ˈnəɪm ?
+shumer	V	A Rak{H02:L} shumer?	Who coughs?	ˈlorak ˈʃumɛr ?
+morin	V	A Rak{H02:L} morin?	Who shivers?	ˈlorak ˈmorɪn ?
+yamar	V	A Rak{H02:L} yamar?	Who yawns?	ˈlorak ˈjamar ?
+girel	V	A Rak{H02:L} girel?	Who stretches on waking?	ˈlorak ˈgɪrɛl ?
+senul	V	A Rak{H02:L} senul?	Who gets better?	ˈlorak ˈsɛnul ?
+beshir	V	A Rak{H02:L} beshir?	Who gets dressed?	ˈlorak ˈbɛʃɪr ?
+nelish	ADJ	A Shay{H02:L} nelish?	What is queasy?	loˈʃajə ˈnɛlɪʃ ?
+bamer	ADJ	A Shay{H02:L} bamer?	What is hot to the touch?	loˈʃajə ˈbamɛr ?
+sumish	ADJ	A Shay{H02:L} sumish?	What is drowsy?	loˈʃajə ˈsumɪʃ ?
+tiril	ADJ	A Shay{H02:L} tiril?	What is barefoot and cold?	loˈʃajə ˈtɪrɪl ?
+golir	ADJ	A Shay{H02:L} golir?	What is slippery?	loˈʃajə ˈgolɪr ?
+nameru	ADJ	A Shay{H02:L} nameru?	What is hoarse?	loˈʃajə naˈmɛru ?
+narush	ADJ	A Shay{H02:L} narush?	What is blurry?	loˈʃajə ˈnaruʃ ?
+ramen	ADJ	A Shay{H02:L} ramen?	What is tender to the touch?	loˈʃajə ˈramɛn ?
+tanar	N	A tanar{H02:L} hal.	Small change exists.	loˈtanar ˈhal .
+tanul	N	A tanul{H02:L} hal.	Advance payment exists.	loˈtanul ˈhal .
+tanes	N	A tanes{H02:L} hal.	Refund exists.	loˈtanɛs ˈhal .
+gilem	N	A gilem{H02:L} hal.	Shopping list exists.	liˈgɪlɛm ˈhal .
+tanim	N	A tanim{H02:L} hal.	Price tag exists.	loˈtanɪm ˈhal .
+birem	N	A birem{H02:L} hal.	Receipt for payment exists.	liˈbɪrɛm ˈhal .
+dorul	N	A dorul{H02:L} hal.	Market stall exists.	loˈdorul ˈhal .
+doral	N	A doral{H02:L} hal.	Closing price exists.	loˈdoral ˈhal .
+gilor	N	A gilor{H02:L} hal.	Regular customer exists.	liˈgɪlor ˈhal .
+kirun	N	A kirun{H02:L} hal.	Shortfall exists.	liˈkɪrun ˈhal .
+gilus	N	A gilus{H02:L} hal.	Bargain price exists.	liˈgɪlus ˈhal .
+girelta	N	A girelta{H02:L} hal.	Spare part exists.	ligɪˈrɛlta ˈhal .
+pamun	N	A pamun{H02:L} hal.	Packed lunch exists.	loˈpamun ˈhal .
+hador	N	A hador{H02:L} hal.	Queue exists.	loˈhador ˈhal .
+surel	N	A surel{H02:L} hal.	Entrance fee exists.	luˈsurɛl ˈhal .
+shakir	N	A shakir{H02:L} hal.	Ticket stub exists.	loˈʃakɪr ˈhal .
+nerash	N	A nerash{H02:L} hal.	Waiting room exists.	lɛˈnɛraʃ ˈhal .
+lames	N	A lames{H02:L} hal.	Fork in the road exists.	loˈlamɛs ˈhal .
+dunal	N	A dunal{H02:L} hal.	One-way fare exists.	luˈdunal ˈhal .
+rekal	N	A rekal{H02:L} hal.	Return fare exists.	lɛˈrɛkal ˈhal .
+suyel	N	A suyel{H02:L} hal.	Shortcut exists.	luˈsujɛl ˈhal .
+dorin	N	A dorin{H02:L} hal.	Detour exists.	loˈdorɪn ˈhal .
+baral	N	A baral{H02:L} hal.	Final stop exists.	loˈbaral ˈhal .
+turul	N	A turul{H02:L} hal.	Stopping place exists.	luˈturul ˈhal .
+sulor	N	A sulor{H02:L} hal.	Arrival time exists.	luˈsulor ˈhal .
+wunel	N	A wunel{H02:L} hal.	Delay exists.	luˈwunɛl ˈhal .
+korin	N	A korin{H02:L} hal.	Ferry route exists.	loˈkorɪn ˈhal .
+ramash	N	A ramash{H02:L} hal.	Mooring post exists.	loˈramaʃ ˈhal .
+deral	N	A deral{H02:L} hal.	Loose end of rope exists.	lɛˈdɛral ˈhal .
+koras	N	A koras{H02:L} hal.	Boat hull exists.	loˈkoras ˈhal .
+balor	N	A balor{H02:L} hal.	Fishing net exists.	loˈbalor ˈhal .
+dolash	N	A dolash{H02:L} hal.	Rain cape exists.	loˈdolaʃ ˈhal .
+yorel	N	A yorel{H02:L} hal.	Street corner exists.	loˈjorɛl ˈhal .
+lureh	N	A lureh{H02:L} hal.	Side alley exists.	luluˈrɛhə ˈhal .
+dorash	N	A dorash{H02:L} hal.	Back gate exists.	loˈdoraʃ ˈhal .
+merk	N	A merk{H02:L} hal.	Luggage exists.	ˈlɛmɛrk ˈhal .
+kulal	N	A kulal{H02:L} hal.	Freight exists.	luˈkulal ˈhal .
+keshul	N	A keshul{H02:L} hal.	Road closure exists.	lɛˈkɛʃul ˈhal .
+tanulir	V	A Mi{H02:L} tanulir shay{H02:R}?	I reimburse what?	ˈlimɪ taˈnulɪr ʃaˈjəla ?
+gilel	V	A Mi{H02:L} gilel shay{H02:R}?	I order in advance what?	ˈlimɪ ˈgɪlɛl ʃaˈjəla ?
+dorinim	V	A Mi{H02:L} dorinim shay{H02:R}?	I avoid what?	ˈlimɪ doˈrɪnɪm ʃaˈjəla ?
+doril	V	A Mi{H02:L} doril shay{H02:R}?	I trade away what?	ˈlimɪ ˈdorɪl ʃaˈjəla ?
+wunar	V	A Mi{H02:L} wunar shay{H02:R}?	I keep waiting what?	ˈlimɪ ˈwunar ʃaˈjəla ?
+sheril	V	A Mi{H02:L} sheril shay{H02:R}?	I unload what?	ˈlimɪ ˈʃɛrɪl ʃaˈjəla ?
+tanur	V	A Mi{H02:L} tanur shay{H02:R}?	I overcharge what?	ˈlimɪ ˈtanur ʃaˈjəla ?
+tanesim	V	A Mi{H02:L} tanesim shay{H02:R}?	I refund what?	ˈlimɪ taˈnɛsɪm ʃaˈjəla ?
+birel	V	A Mi{H02:L} birel shay{H02:R}?	I stamp a ticket what?	ˈlimɪ ˈbɪrɛl ʃaˈjəla ?
+sorel	V	A Mi{H02:L} sorel shay{H02:R}?	I swap for an equivalent what?	ˈlimɪ ˈsorɛl ʃaˈjəla ?
+ramor	V	A Mi{H02:L} ramor shay{H02:R}?	I moor what?	ˈlimɪ ˈramor ʃaˈjəla ?
+hadum	V	A Rak{H02:L} hadum?	Who lines up?	ˈlorak ˈhadum ?
+rekum	V	A Rak{H02:L} rekum?	Who goes back on foot?	ˈlorak ˈrɛkum ?
+shurem	V	A Rak{H02:L} shurem?	Who drifts downstream?	ˈlorak ˈʃurɛm ?
+wurem	V	A Rak{H02:L} wurem?	Who capsizes?	ˈlorak ˈwurɛm ?
+korem	V	A Rak{H02:L} korem?	Who disembarks?	ˈlorak ˈkorɛm ?
+doreth	V	A Rak{H02:L} doreth?	Who takes a detour?	ˈlorak doˈrɛθə ?
+kirish	ADJ	A Shay{H02:L} kirish?	What is short of money?	loˈʃajə ˈkɪrɪʃ ?
+gilis	ADJ	A Shay{H02:L} gilis?	What is affordable?	loˈʃajə ˈgɪlɪs ?
+ramis	ADJ	A Shay{H02:L} ramis?	What is crowded?	loˈʃajə ˈramɪs ?
+lunin	ADJ	A Shay{H02:L} lunin?	What is late for an appointment?	loˈʃajə ˈlunɪn ?
+wehar	ADJ	A Shay{H02:L} wehar?	What is available for hire?	loˈʃajə ˈwɛhar ?
+dunesh	ADJ	A Shay{H02:L} dunesh?	What is out of service?	loˈʃajə ˈdunɛʃ ?
+garul	N	A garul{H02:L} hal.	Work shift exists.	loˈgarul ˈhal .
+garel	N	A garel{H02:L} hal.	Day off exists.	loˈgarɛl ˈhal .
+garen	N	A garen{H02:L} hal.	Coworker exists.	loˈgarɛn ˈhal .
+yelen	N	A yelen{H02:L} hal.	Handwritten signature exists.	lɛˈjɛlɛn ˈhal .
+seris	N	A seris{H02:L} hal.	Draft of a letter exists.	lɛˈsɛrɪs ˈhal .
+serol	N	A serol{H02:L} hal.	Envelope exists.	lɛˈsɛrol ˈhal .
+wires	N	A wires{H02:L} hal.	Unread message exists.	liˈwɪrɛs ˈhal .
+wirun	N	A wirun{H02:L} hal.	Reply to a letter exists.	liˈwɪrun ˈhal .
+selel	N	A selel{H02:L} hal.	Margin of a page exists.	lɛˈsɛlɛl ˈhal .
+selas	N	A selas{H02:L} hal.	Footnote exists.	lɛˈsɛlas ˈhal .
+selur	N	A selur{H02:L} hal.	Copy of a record exists.	lɛˈsɛlur ˈhal .
+naril	N	A naril{H02:L} hal.	Screen exists.	loˈnarɪl ˈhal .
+nolesh	N	A nolesh{H02:L} hal.	Handset exists.	loˈnolɛʃ ˈhal .
+nolunir	N	A nolunir{H02:L} hal.	Missed call exists.	lonoˈlunɪr ˈhal .
+nolal	N	A nolal{H02:L} hal.	Voicemail exists.	loˈnolal ˈhal .
+yubal	N	A yubal{H02:L} hal.	Charging cable exists.	luˈjubal ˈhal .
+zomal	N	A zomal{H02:L} hal.	Battery charge exists.	loˈzomal ˈhal .
+tiral	N	A tiral{H02:L} hal.	Power cut exists.	liˈtɪral ˈhal .
+sarel	N	A sarel{H02:L} hal.	Signal strength exists.	loˈsarɛl ˈhal .
+kemur	N	A kemur{H02:L} hal.	Meeting place exists.	lɛˈkɛmur ˈhal .
+samar	N	A samar{H02:L} hal.	Appointment exists.	loˈsamar ˈhal .
+keshal	N	A keshal{H02:L} hal.	Deadline exists.	lɛˈkɛʃal ˈhal .
+dureh	N	A dureh{H02:L} hal.	Estimate of cost exists.	luduˈrɛhə ˈhal .
+dorer	N	A dorer{H02:L} hal.	Contract for a job exists.	loˈdorɛr ˈhal .
+melush	N	A melush{H02:L} hal.	Reminder exists.	lɛˈmɛluʃ ˈhal .
+senuhar	N	A senuhar{H02:L} hal.	Break from work exists.	lɛsɛˈnəar ˈhal .
+yurul	N	A yurul{H02:L} hal.	Shared responsibility exists.	luˈjurul ˈhal .
+larem	N	A larem{H02:L} hal.	Trainee craft worker exists.	loˈlarɛm ˈhal .
+tharul	N	A tharul{H02:L} hal.	Tutor exists.	loˈθarul ˈhal .
+shilin	N	A shilin{H02:L} hal.	Classmate exists.	liˈʃɪlɪn ˈhal .
+bimel	N	A bimel{H02:L} hal.	Reading lesson exists.	liˈbɪmɛl ˈhal .
+girem	N	A girem{H02:L} hal.	Toolkit exists.	liˈgɪrɛm ˈhal .
+derun	N	A derun{H02:L} hal.	Knot in a cord exists.	lɛˈdɛrun ˈhal .
+ramel	N	A ramel{H02:L} hal.	Handle of a tool exists.	loˈramɛl ˈhal .
+seram	V	A Mi{H02:L} seram shay{H02:R}?	I sign a document what?	ˈlimɪ ˈsɛram ʃaˈjəla ?
+selum	V	A Mi{H02:L} selum shay{H02:R}?	I copy by hand what?	ˈlimɪ ˈsɛlum ʃaˈjəla ?
+selurim	V	A Mi{H02:L} selurim shay{H02:R}?	I duplicate what?	ˈlimɪ sɛˈlurɪm ʃaˈjəla ?
+wirish	V	A Mi{H02:L} wirish shay{H02:R}?	I forward a message what?	ˈlimɪ ˈwɪrɪʃ ʃaˈjəla ?
+yubim	V	A Mi{H02:L} yubim shay{H02:R}?	I charge a battery what?	ˈlimɪ ˈjubɪm ʃaˈjəla ?
+nolur	V	A Mi{H02:L} nolur shay{H02:R}?	I dial what?	ˈlimɪ ˈnolur ʃaˈjəla ?
+nolirum	V	A Mi{H02:L} nolirum shay{H02:R}?	I call back what?	ˈlimɪ noˈlɪrum ʃaˈjəla ?
+yelar	V	A Mi{H02:L} yelar shay{H02:R}?	I spell out what?	ˈlimɪ ˈjɛlar ʃaˈjəla ?
+pemul	V	A Mi{H02:L} pemul shay{H02:R}?	I replace a part what?	ˈlimɪ ˈpɛmul ʃaˈjəla ?
+duner	V	A Mi{H02:L} duner shay{H02:R}?	I postpone what?	ˈlimɪ ˈdunɛr ʃaˈjəla ?
+samel	V	A Mi{H02:L} samel shay{H02:R}?	I schedule what?	ˈlimɪ ˈsamɛl ʃaˈjəla ?
+torish	V	A Mi{H02:L} torish shay{H02:R}?	I tighten what?	ˈlimɪ ˈtorɪʃ ʃaˈjəla ?
+yiril	V	A Mi{H02:L} yiril shay{H02:R}?	I loosen what?	ˈlimɪ ˈjɪrɪl ʃaˈjəla ?
+sorin	V	A Mi{H02:L} sorin shay{H02:R}?	I cut short what?	ˈlimɪ ˈsorɪn ʃaˈjəla ?
+shilur	V	A Mi{H02:L} shilur shay{H02:R}?	I rehearse what?	ˈlimɪ ˈʃɪlur ʃaˈjəla ?
+serin	V	A Rak{H02:L} serin?	Who writes back?	ˈlorak ˈsɛrɪn ?
+nolem	V	A Rak{H02:L} nolem?	Who rings out?	ˈlorak ˈnolɛm ?
+shiral	V	A Rak{H02:L} shiral?	Who takes a break?	ˈlorak ˈʃɪral ?
+garemul	V	A Rak{H02:L} garemul?	Who works late?	ˈlorak gaˈrɛmul ?
+soram	ADJ	A Shay{H02:L} soram?	What is busy with a task?	loˈʃajə ˈsoram ?
+bimish	ADJ	A Shay{H02:L} bimish?	What is legible?	loˈʃajə ˈbɪmɪʃ ?
+serush	ADJ	A Shay{H02:L} serush?	What is unsigned?	loˈʃajə ˈsɛruʃ ?
+girish	ADJ	A Shay{H02:L} girish?	What is unfinished?	loˈʃajə ˈgɪrɪʃ ?
+zomes	ADJ	A Shay{H02:L} zomes?	What is out of charge?	loˈʃajə ˈzomɛs ?
+noleshun	ADJ	A Shay{H02:L} noleshun?	What is on the line?	loˈʃajə noˈlɛʃun ?
+yurel	N	A yurel{H02:L} hal.	Invitation exists.	luˈjurɛl ˈhal .
+sheral	N	A sheral{H02:L} hal.	Shared secret exists.	lɛˈʃɛral ˈhal .
+nimeh	N	A nimeh{H02:L} hal.	Private worry exists.	linɪˈmɛhə ˈhal .
+shenur	N	A shenur{H02:L} hal.	Childhood friend exists.	lɛˈʃɛnur ˈhal .
+meyur	N	A meyur{H02:L} hal.	Youngest sibling exists.	lɛˈmɛjur ˈhal .
+tadur	N	A tadur{H02:L} hal.	Eldest sibling exists.	loˈtadur ˈhal .
+lumash	N	A lumash{H02:L} hal.	Good news exists.	luˈlumaʃ ˈhal .
+maral	N	A maral{H02:L} hal.	Bad news exists.	loˈmaral ˈhal .
+shenir	N	A shenir{H02:L} hal.	Acquaintance exists.	lɛˈʃɛnɪr ˈhal .
+shelar	N	A shelar{H02:L} hal.	Guest at the door exists.	lɛˈʃɛlar ˈhal .
+ramenul	N	A ramenul{H02:L} hal.	Helping hand exists.	loraˈmɛnul ˈhal .
+berel	N	A berel{H02:L} hal.	Apology exists.	lɛˈbɛrɛl ˈhal .
+berun	N	A berun{H02:L} hal.	Second chance exists.	lɛˈbɛrun ˈhal .
+senuro	N	A senuro{H02:L} hal.	Awkward silence exists.	lɛsɛˈnuro ˈhal .
+ganel	N	A ganel{H02:L} hal.	Compromise exists.	loˈganɛl ˈhal .
+shemir	N	A shemir{H02:L} hal.	Broken promise exists.	lɛˈʃɛmɪr ˈhal .
+ganur	N	A ganur{H02:L} hal.	Misunderstanding exists.	loˈganur ˈhal .
+nelir	N	A nelir{H02:L} hal.	Relief exists.	lɛˈnɛlɪr ˈhal .
+murun	N	A murun{H02:L} hal.	Homesickness exists.	luˈmurun ˈhal .
+gumer	N	A gumer{H02:L} hal.	Fright exists.	luˈgumɛr ˈhal .
+balar	N	A balar{H02:L} hal.	Embarrassment exists.	loˈbalar ˈhal .
+sorul	N	A sorul{H02:L} hal.	Excuse exists.	loˈsorul ˈhal .
+loram	N	A loram{H02:L} hal.	Debt of gratitude exists.	loˈloram ˈhal .
+shemis	N	A shemis{H02:L} hal.	Confidence shared in private exists.	lɛˈʃɛmɪs ˈhal .
+yoral	N	A yoral{H02:L} hal.	Public quarrel exists.	loˈjoral ˈhal .
+yurim	N	A yurim{H02:L} hal.	Reunion exists.	luˈjurɪm ˈhal .
+nemar	N	A nemar{H02:L} hal.	Suspicion exists.	lɛˈnɛmar ˈhal .
+melal	N	A melal{H02:L} hal.	Keepsake exists.	lɛˈmɛlal ˈhal .
+beram	V	A Mi{H02:L} beram shay{H02:R}?	I thank publicly what?	ˈlimɪ ˈbɛram ʃaˈjəla ?
+nimer	V	A Mi{H02:L} nimer shay{H02:R}?	I worry about what?	ˈlimɪ ˈnɪmɛr ʃaˈjəla ?
+marum	V	A Mi{H02:L} marum shay{H02:R}?	I disappoint what?	ˈlimɪ ˈmarum ʃaˈjəla ?
+giremur	V	A Mi{H02:L} giremur shay{H02:R}?	I admire what?	ˈlimɪ gɪˈrɛmur ʃaˈjəla ?
+sherum	V	A Mi{H02:L} sherum shay{H02:R}?	I invite home what?	ˈlimɪ ˈʃɛrum ʃaˈjəla ?
+lorim	V	A Mi{H02:L} lorim shay{H02:R}?	I welcome back what?	ˈlimɪ ˈlorɪm ʃaˈjəla ?
+yurelir	V	A Mi{H02:L} yurelir shay{H02:R}?	I introduce what?	ˈlimɪ juˈrɛlɪr ʃaˈjəla ?
+shirul	V	A Mi{H02:L} shirul shay{H02:R}?	I cheer up what?	ˈlimɪ ˈʃɪrul ʃaˈjəla ?
+sorun	V	A Mi{H02:L} sorun shay{H02:R}?	I contradict what?	ˈlimɪ ˈsorun ʃaˈjəla ?
+durim	V	A Mi{H02:L} durim shay{H02:R}?	I reassure what?	ˈlimɪ ˈdurɪm ʃaˈjəla ?
+nemir	V	A Mi{H02:L} nemir shay{H02:R}?	I doubt what?	ˈlimɪ ˈnɛmɪr ʃaˈjəla ?
+berinim	V	A Mi{H02:L} berinim shay{H02:R}?	I blame what?	ˈlimɪ bɛˈrɪnɪm ʃaˈjəla ?
+ganor	V	A Mi{H02:L} ganor shay{H02:R}?	I convince what?	ˈlimɪ ˈganor ʃaˈjəla ?
+muril	V	A Mi{H02:L} muril shay{H02:R}?	I long for what?	ˈlimɪ ˈmurɪl ʃaˈjəla ?
+suban	V	A Mi{H02:L} suban shay{H02:R}?	I praise what?	ˈlimɪ ˈsuban ʃaˈjəla ?
+berum	V	A Rak{H02:L} berum?	Who apologizes?	ˈlorak ˈbɛrum ?
+ganim	V	A Rak{H02:L} ganim?	Who makes peace?	ˈlorak ˈganɪm ?
+nimum	V	A Rak{H02:L} nimum?	Who calms down?	ˈlorak ˈnɪmum ?
+gumes	V	A Rak{H02:L} gumes?	Who panics?	ˈlorak ˈgumɛs ?
+murash	V	A Rak{H02:L} murash?	Who feels left out?	ˈlorak ˈmuraʃ ?
+yorem	V	A Rak{H02:L} yorem?	Who quarrels in public?	ˈlorak ˈjorɛm ?
+nemush	V	A Rak{H02:L} nemush?	Who changes one's mind?	ˈlorak ˈnɛmuʃ ?
+sorash	V	A Rak{H02:L} sorash?	Who pauses before answering?	ˈlorak ˈsoraʃ ?
+balaru	ADJ	A Shay{H02:L} balaru?	What is embarrassed?	loˈʃajə baˈlaru ?
+ganish	ADJ	A Shay{H02:L} ganish?	What is willing to compromise?	loˈʃajə ˈganɪʃ ?
+melin	ADJ	A Shay{H02:L} melin?	What is nostalgic?	loˈʃajə ˈmɛlɪn ?
+sherish	ADJ	A Shay{H02:L} sherish?	What is trustworthy?	loˈʃajə ˈʃɛrɪʃ ?
+gumin	ADJ	A Shay{H02:L} gumin?	What is uneasy?	loˈʃajə ˈgumɪn ?
+yurish	ADJ	A Shay{H02:L} yurish?	What is on good terms?	loˈʃajə ˈjurɪʃ ?
+lorish	ADJ	A Shay{H02:L} lorish?	What is grateful for hospitality?	loˈʃajə ˈlorɪʃ ?
+berish	ADJ	A Shay{H02:L} berish?	What is sorry?	loˈʃajə ˈbɛrɪʃ ?
+nuris	ADJ	A Shay{H02:L} nuris?	What is impatient?	loˈʃajə ˈnurɪs ?
+dolir	N	A dolir{H02:L} hal.	Drizzle exists.	loˈdolɪr ˈhal .
+dolar	N	A dolar{H02:L} hal.	Downpour exists.	loˈdolar ˈhal .
+dolun	N	A dolun{H02:L} hal.	Break in the rain exists.	loˈdolun ˈhal .
+worel	N	A worel{H02:L} hal.	Gust of wind exists.	loˈworɛl ˈhal .
+woral	N	A woral{H02:L} hal.	Shelter from wind exists.	loˈworal ˈhal .
+morul	N	A morul{H02:L} hal.	First light exists.	loˈmorul ˈhal .
+kunel	N	A kunel{H02:L} hal.	Midday heat exists.	luˈkunɛl ˈhal .
+moris	N	A moris{H02:L} hal.	Sundown exists.	loˈmorɪs ˈhal .
+woresh	N	A woresh{H02:L} hal.	Wind direction exists.	loˈworɛʃ ˈhal .
+shelun	N	A shelun{H02:L} hal.	River bend exists.	lɛˈʃɛlun ˈhal .
+shural	N	A shural{H02:L} hal.	Sandbank exists.	luˈʃural ˈhal .
+thuril	N	A thuril{H02:L} hal.	Headwaters exists.	luˈθurɪl ˈhal .
+borelil	N	A borelil{H02:L} hal.	Shallow water exists.	loboˈrɛlɪl ˈhal .
+mural	N	A mural{H02:L} hal.	Deep channel exists.	luˈmural ˈhal .
+korul	N	A korul{H02:L} hal.	Wake of a boat exists.	loˈkorul ˈhal .
+lomul	N	A lomul{H02:L} hal.	Smoke from a fire exists.	loˈlomul ˈhal .
+womel	N	A womel{H02:L} hal.	Scent carried on the wind exists.	loˈwomɛl ˈhal .
+sarelun	N	A sarelun{H02:L} hal.	Warning signal exists.	losaˈrɛlun ˈhal .
+balimel	N	A balimel{H02:L} hal.	Spawning season exists.	lobaˈlɪmɛl ˈhal .
+tamel	N	A tamel{H02:L} hal.	Low tide exists.	loˈtamɛl ˈhal .
+tamor	N	A tamor{H02:L} hal.	High tide exists.	loˈtamor ˈhal .
+suner	N	A suner{H02:L} hal.	Moonrise exists.	luˈsunɛr ˈhal .
+suril	N	A suril{H02:L} hal.	Footpath exists.	luˈsurɪl ˈhal .
+deresh	N	A deresh{H02:L} hal.	Hanging vine exists.	lɛˈdɛrɛʃ ˈhal .
+telur	N	A telur{H02:L} hal.	Seedling exists.	lɛˈtɛlur ˈhal .
+doler	V	A Rak{H02:L} doler?	Who drizzles?	ˈlorak ˈdolɛr ?
+wohim	V	A Rak{H02:L} wohim?	Who blows hard?	ˈlorak ˈwohɪm ?
+tamelir	V	A Rak{H02:L} tamelir?	Who ebbs?	ˈlorak taˈmɛlɪr ?
+tamur	V	A Rak{H02:L} tamur?	Who floods the banks?	ˈlorak ˈtamur ?
+morulir	V	A Rak{H02:L} morulir?	Who grows light?	ˈlorak moˈrulɪr ?
+shunum	V	A Rak{H02:L} shunum?	Who falls quiet?	ˈlorak ˈʃunum ?
+kures	V	A Rak{H02:L} kures?	Who thaws?	ˈlorak ˈkurɛs ?
+sirim	V	A Rak{H02:L} sirim?	Who brightens?	ˈlorak ˈsɪrɪm ?
+dolish	ADJ	A Shay{H02:L} dolish?	What is damp from rain?	loˈʃajə ˈdolɪʃ ?
+wori	ADJ	A Shay{H02:L} wori?	What is exposed to wind?	loˈʃajə ˈworɪ ?
+burish	ADJ	A Shay{H02:L} burish?	What is muddy?	loˈʃajə ˈburɪʃ ?
+shurish	ADJ	A Shay{H02:L} shurish?	What is shallow enough to wade?	loˈʃajə ˈʃurɪʃ ?
+murish	ADJ	A Shay{H02:L} murish?	What is deep underwater?	loˈʃajə ˈmurɪʃ ?
+moren	ADV	A Mi{H02:L} rimu moren.	I move at dusk.	ˈlimɪ ˈrɪmu ˈmorɛn .
+kunor	ADV	A Mi{H02:L} rimu kunor.	I move at midday.	ˈlimɪ ˈrɪmu ˈkunor .
+sirul	ADV	A Mi{H02:L} rimu sirul.	I move on waking.	ˈlimɪ ˈrɪmu ˈsɪrul .
+borelu	ADV	A Mi{H02:L} rimu borelu.	I move well before sunrise.	ˈlimɪ ˈrɪmu boˈrɛlu .
+yurash	ADV	A Mi{H02:L} rimu yurash.	I move in pairs.	ˈlimɪ ˈrɪmu ˈjuraʃ .
+lurehe	ADV	A Mi{H02:L} rimu lurehe.	I move out of sight.	ˈlimɪ ˈrɪmu luˈrɛhɛ .
+garuhe	ADV	A Mi{H02:L} rimu garuhe.	I move after work.	ˈlimɪ ˈrɪmu gaˈrəɛ .
+wenor	ADV	A Mi{H02:L} rimu wenor.	I move at the last moment.	ˈlimɪ ˈrɪmu ˈwɛnor .
+solihe	ADV	A Mi{H02:L} rimu solihe.	I move at short notice.	ˈlimɪ ˈrɪmu soˈlɪhɛ .
+wunore	ADV	A Mi{H02:L} rimu wunore.	I move for the time being.	ˈlimɪ ˈrɪmu wuˈnorɛ .
+dorene	ADV	A Mi{H02:L} rimu dorene.	I move on the way out.	ˈlimɪ ˈrɪmu doˈrɛnɛ .
+nedur	ADV	A Mi{H02:L} rimu nedur.	I move the day before yesterday.	ˈlimɪ ˈrɪmu ˈnɛdur .
+rauri	ADV	A Mi{H02:L} rimu rauri.	I move the day after tomorrow.	ˈlimɪ ˈrɪmu raˈurɪ .
+netha	ADV	A Mi{H02:L} rimu netha.	I move among family.	ˈlimɪ ˈrɪmu ˈnɛθa .
+sorala	ADV	A Mi{H02:L} rimu sorala.	I move with permission.	ˈlimɪ ˈrɪmu soˈrala .
+tudor	ADV	A Mi{H02:L} rimu tudor.	I move in confidence.	ˈlimɪ ˈrɪmu ˈtudor .
+yamesh	ADV	A Mi{H02:L} rimu yamesh.	I move as a favor.	ˈlimɪ ˈrɪmu ˈjamɛʃ .
+sorah	ADV	A Mi{H02:L} rimu sorah.	I move with respect.	ˈlimɪ ˈrɪmu soˈrahə .
+nolumir	ADV	A Mi{H02:L} rimu nolumir.	I move in a whisper.	ˈlimɪ ˈrɪmu noˈlumɪr .
+yarun	ADV	A Mi{H02:L} rimu yarun.	I move in front of witnesses.	ˈlimɪ ˈrɪmu ˈjarun .
+kura	N	A kura{H02:L} hal.	Boat exists.	luˈkura ˈhal .
+beri	N	A beri{H02:L} hal.	Oar exists.	lɛˈbɛrɪ ˈhal .
+norai	N	A norai{H02:L} hal.	Landing exists.	lonoˈraɪ ˈhal .
+inu	N	A inu{H02:L} hal.	Mother exists.	liˈɪnu ˈhal .
+soy	N	A soy{H02:L} hal.	Child exists.	loˈsojə ˈhal .
+hemu	N	A hemu{H02:L} hal.	Week of seven days exists.	lɛˈhɛmu ˈhal .
+kulun	N	A kulun{H02:L} hal.	Cup exists.	luˈkulun ˈhal .
+lenu	N	A lenu{H02:L} hal.	Tea exists.	lɛˈlɛnu ˈhal .
+wolu	N	A wolu{H02:L} hal.	List of names exists.	loˈwolu ˈhal .
+taku	N	A taku{H02:L} hal.	Last safe crossing before high water exists.	loˈtaku ˈhal .
+kori	N	A kori{H02:L} hal.	Boatkeeper exists.	loˈkorɪ ˈhal .
+diu	N	A diu{H02:L} hal.	Water exists.	liˈdɪu ˈhal .
+senir	N	A senir{H02:L} hal.	Friend exists.	lɛˈsɛnɪr ˈhal .
+shai	N	A shai{H02:L} hal.	Friend exists.	loˈʃaɪ ˈhal .
+doma	N	A doma{H02:L} hal.	Bread exists.	loˈdoma ˈhal .
+pamuhe	N	A pamuhe{H02:L} hal.	Bread exists.	lopaˈməɛ ˈhal .
+reta	N	A reta{H02:L} hal.	House exists.	lɛˈrɛta ˈhal .
+hesha	N	A hesha{H02:L} hal.	House exists.	lɛˈhɛʃa ˈhal .
+selu	N	A selu{H02:L} hal.	Door exists.	lɛˈsɛlu ˈhal .
+orah	N	A orah{H02:L} hal.	Door exists.	looˈrahə ˈhal .
+teruk	N	A teruk{H02:L} hal.	Rope exists.	lɛˈtɛruk ˈhal .
+wira	N	A wira{H02:L} hal.	Rope exists.	liˈwɪra ˈhal .
+nolunhe	N	A nolunhe{H02:L} hal.	Voice exists.	lonoluˈnəhɛ ˈhal .
+yoh	N	A yoh{H02:L} hal.	Voice exists.	loˈjohə ˈhal .
+tola	N	A tola{H02:L} hal.	Rain exists.	loˈtola ˈhal .
+mim	N	A mim{H02:L} hal.	Rain exists.	ˈlimɪm ˈhal .
+wosu	N	A wosu{H02:L} hal.	Wind exists.	loˈwosu ˈhal .
+hu	N	A hu{H02:L} hal.	Wind exists.	ˈluhu ˈhal .
+garah	N	A garah{H02:L} hal.	Work exists.	logaˈrahə ˈhal .
+gore	N	A gore{H02:L} hal.	Work exists.	loˈgorɛ ˈhal .
+somu	N	A somu{H02:L} hal.	Fire exists.	loˈsomu ˈhal .
+ishi	N	A ishi{H02:L} hal.	Fire exists.	liˈɪʃɪ ˈhal .
+moru	N	A moru{H02:L} hal.	Night exists.	loˈmoru ˈhal .
+wane	N	A wane{H02:L} hal.	Night exists.	loˈwanɛ ˈhal .
+ata	N	A ata{H02:L} hal.	Father exists.	loˈata ˈhal .
+ebu	N	A ebu{H02:L} hal.	Father exists.	lɛˈɛbu ˈhal .
+palun	N	A palun{H02:L} hal.	Fish exists.	loˈpalun ˈhal .
+ush	N	A ush{H02:L} hal.	Fish exists.	ˈluuʃ ˈhal .
+yera	N	A yera{H02:L} hal.	Verse of a song exists.	lɛˈjɛra ˈhal .
+yerash	N	A yerash{H02:L} hal.	Chorus of a song exists.	lɛˈjɛraʃ ˈhal .
+yerul	N	A yerul{H02:L} hal.	Lullaby exists.	lɛˈjɛrul ˈhal .
+yeran	N	A yeran{H02:L} hal.	Song passed down in a family exists.	lɛˈjɛran ˈhal .
+yerdol	N	A yerdol{H02:L} hal.	Song for hauling a boat exists.	lɛjɛˈrədol ˈhal .
+lomirul	N	A lomirul{H02:L} hal.	Work chant exists.	loloˈmɪrul ˈhal .
+senith	N	A senith{H02:L} hal.	Rest between notes exists.	lɛsɛˈnɪθə ˈhal .
+nahe	N	A nahe{H02:L} hal.	Breath mark exists.	loˈnahɛ ˈhal .
+noleshir	N	A noleshir{H02:L} hal.	Speaking pitch exists.	lonoˈlɛʃɪr ˈhal .
+nolure	N	A nolure{H02:L} hal.	Lower singing part exists.	lonoˈlurɛ ˈhal .
+nolirihe	N	A nolirihe{H02:L} hal.	High singing part exists.	lonolɪˈrɪhɛ ˈhal .
+lirash	N	A lirash{H02:L} hal.	Harmony exists.	liˈlɪraʃ ˈhal .
+salimel	N	A salimel{H02:L} hal.	Offbeat exists.	losaˈlɪmɛl ˈhal .
+ranish	N	A ranish{H02:L} hal.	Stretched animal skin exists.	loˈranɪʃ ˈhal .
+derish	N	A derish{H02:L} hal.	Instrument string exists.	lɛˈdɛrɪʃ ˈhal .
+kopal	N	A kopal{H02:L} hal.	Hollow drum exists.	loˈkopal ˈhal .
+silen	N	A silen{H02:L} hal.	Reed pipe exists.	liˈsɪlɛn ˈhal .
+noliban	N	A noliban{H02:L} hal.	Mouthpiece exists.	lonoˈlɪban ˈhal .
+gazer	N	A gazer{H02:L} hal.	Tuning peg exists.	loˈgazɛr ˈhal .
+yeren	N	A yeren{H02:L} hal.	Rehearsal exists.	lɛˈjɛrɛn ˈhal .
+perul	N	A perul{H02:L} hal.	Street performance exists.	lɛˈpɛrul ˈhal .
+moralun	N	A moralun{H02:L} hal.	Final song of the evening exists.	lomoˈralun ˈhal .
+noluse	N	A noluse{H02:L} hal.	Voice crack exists.	lonoˈlusɛ ˈhal .
+weshule	N	A weshule{H02:L} hal.	Performance remembered by ear exists.	lɛwɛˈʃulɛ ˈhal .
+narul	N	A narul{H02:L} hal.	Audience exists.	loˈnarul ˈhal .
+gazerim	V	A Mi{H02:L} gazerim shay{H02:R}?	I tune an instrument what?	ˈlimɪ gaˈzɛrɪm ʃaˈjəla ?
+derishim	V	A Mi{H02:L} derishim shay{H02:R}?	I pluck a string what?	ˈlimɪ dɛˈrɪʃɪm ʃaˈjəla ?
+kopir	V	A Mi{H02:L} kopir shay{H02:R}?	I beat a rhythm on what?	ˈlimɪ ˈkopɪr ʃaˈjəla ?
+yerish	V	A Mi{H02:L} yerish shay{H02:R}?	I hum what?	ˈlimɪ ˈjɛrɪʃ ʃaˈjəla ?
+noler	V	A Mi{H02:L} noler shay{H02:R}?	I mimic a singing voice what?	ˈlimɪ ˈnolɛr ʃaˈjəla ?
+yuril	V	A Mi{H02:L} yuril shay{H02:R}?	I accompany a singer what?	ˈlimɪ ˈjurɪl ʃaˈjəla ?
+yerel	V	A Rak{H02:L} yerel?	Who sings together?	ˈlorak ˈjɛrɛl ?
+noleshim	V	A Rak{H02:L} noleshim?	Who sings off key?	ˈlorak noˈlɛʃɪm ?
+hesir	V	A Rak{H02:L} hesir?	Who whistles softly?	ˈlorak ˈhɛsɪr ?
+derishul	ADJ	A Shay{H02:L} derishul?	What is out of tune?	loˈʃajə dɛˈrɪʃul ?
+nolain	ADJ	A Shay{H02:L} nolain?	What is resonant?	loˈʃajə noˈlaɪn ?
+nolitun	ADJ	A Shay{H02:L} nolitun?	What is hushed?	loˈʃajə noˈlɪtun ?
+yerune	ADV	A Mi{H02:L} rimu yerune.	I move by ear.	ˈlimɪ ˈrɪmu jɛˈrunɛ .
+sherin	N	A sherin{H02:L} hal.	Warning bell exists.	lɛˈʃɛrɪn ˈhal .
+sherilun	N	A sherilun{H02:L} hal.	Bell clapper exists.	lɛʃɛˈrɪlun ˈhal .
+tamish	N	A tamish{H02:L} hal.	Tide mark exists.	loˈtamɪʃ ˈhal .
+tamalo	N	A tamalo{H02:L} hal.	Tide chart exists.	lotaˈmalo ˈhal .
+shurel	N	A shurel{H02:L} hal.	Current near the shore exists.	luˈʃurɛl ˈhal .
+thurash	N	A thurash{H02:L} hal.	Undertow exists.	luˈθuraʃ ˈhal .
+nerashul	N	A nerashul{H02:L} hal.	Sheltered inlet exists.	lɛnɛˈraʃul ˈhal .
+ramenor	N	A ramenor{H02:L} hal.	Wooden jetty exists.	loraˈmɛnor ˈhal .
+heshin	N	A heshin{H02:L} hal.	Outer harbor exists.	lɛˈhɛʃɪn ˈhal .
+koralun	N	A koralun{H02:L} hal.	Vessel lost at sea exists.	lokoˈralun ˈhal .
+koram	N	A koram{H02:L} hal.	Skiff exists.	loˈkoram ˈhal .
+korer	N	A korer{H02:L} hal.	Cargo barge exists.	loˈkorɛr ˈhal .
+deralun	N	A deralun{H02:L} hal.	Mooring line exists.	lɛdɛˈralun ˈhal .
+noris	N	A noris{H02:L} hal.	Stone used as a temporary anchor exists.	loˈnorɪs ˈhal .
+solum	N	A solum{H02:L} hal.	Short mast of a skiff exists.	loˈsolum ˈhal .
+wosh	N	A wosh{H02:L} hal.	Sail cloth exists.	ˈlowoʃ ˈhal .
+kirus	N	A kirus{H02:L} hal.	Keel exists.	liˈkɪrus ˈhal .
+norel	N	A norel{H02:L} hal.	Rib of a hull exists.	loˈnorɛl ˈhal .
+merek	N	A merek{H02:L} hal.	Driftwood exists.	lɛˈmɛrɛk ˈhal .
+lomeshul	N	A lomeshul{H02:L} hal.	Pine pitch exists.	loloˈmɛʃul ˈhal .
+berishul	N	A berishul{H02:L} hal.	Life belt exists.	lɛbɛˈrɪʃul ˈhal .
+sharil	N	A sharil{H02:L} hal.	Abandoned fishing net exists.	loˈʃarɪl ˈhal .
+ramur	N	A ramur{H02:L} hal.	Boathouse exists.	loˈramur ˈhal .
+korun	N	A korun{H02:L} hal.	Boat yard exists.	loˈkorun ˈhal .
+tamer	N	A tamer{H02:L} hal.	Tide watcher exists.	loˈtamɛr ˈhal .
+sheran	N	A sheran{H02:L} hal.	Bell keeper exists.	lɛˈʃɛran ˈhal .
+seluk	N	A seluk{H02:L} hal.	Logbook exists.	lɛˈsɛluk ˈhal .
+zomer	N	A zomer{H02:L} hal.	Beacon exists.	loˈzomɛr ˈhal .
+kudesh	N	A kudesh{H02:L} hal.	Fog bank exists.	luˈkudɛʃ ˈhal .
+woluhe	N	A woluhe{H02:L} hal.	Squall exists.	lowoˈləɛ ˈhal .
+kirem	N	A kirem{H02:L} hal.	Island beyond the channel exists.	liˈkɪrɛm ˈhal .
+tamul	N	A tamul{H02:L} hal.	Spit of sand exists.	loˈtamul ˈhal .
+norer	N	A norer{H02:L} hal.	Reef exists.	loˈnorɛr ˈhal .
+derune	N	A derune{H02:L} hal.	Broken strand exists.	lɛdɛˈrunɛ ˈhal .
+korerin	N	A korerin{H02:L} hal.	Passenger list exists.	lokoˈrɛrɪn ˈhal .
+norisum	V	A Mi{H02:L} norisum shay{H02:R}?	I anchor a vessel what?	ˈlimɪ noˈrɪsum ʃaˈjəla ?
+peshir	V	A Mi{H02:L} peshir shay{H02:R}?	I row a boat what?	ˈlimɪ ˈpɛʃɪr ʃaˈjəla ?
+thurem	V	A Mi{H02:L} thurem shay{H02:R}?	I tow against the current what?	ˈlimɪ ˈθurɛm ʃaˈjəla ?
+ramesh	V	A Mi{H02:L} ramesh shay{H02:R}?	I haul ashore what?	ˈlimɪ ˈramɛʃ ʃaˈjəla ?
+kiremur	V	A Mi{H02:L} kiremur shay{H02:R}?	I circle an island what?	ˈlimɪ kɪˈrɛmur ʃaˈjəla ?
+lomur	V	A Mi{H02:L} lomur shay{H02:R}?	I coat with pitch what?	ˈlimɪ ˈlomur ʃaˈjəla ?
+sherinim	V	A Mi{H02:L} sherinim shay{H02:R}?	I sound a warning what?	ˈlimɪ ʃɛˈrɪnɪm ʃaˈjəla ?
+tamesh	V	A Mi{H02:L} tamesh shay{H02:R}?	I mark the water level what?	ˈlimɪ ˈtamɛʃ ʃaˈjəla ?
+tharun	V	A Mi{H02:L} tharun shay{H02:R}?	I steer what?	ˈlimɪ ˈθarun ʃaˈjəla ?
+durash	V	A Mi{H02:L} durash shay{H02:R}?	I signal to what?	ˈlimɪ ˈduraʃ ʃaˈjəla ?
+kirum	V	A Mi{H02:L} kirum shay{H02:R}?	I seal a leak what?	ˈlimɪ ˈkɪrum ʃaˈjəla ?
+shuralim	V	A Rak{H02:L} shuralim?	Who runs aground?	ˈlorak ʃuˈralɪm ?
+ramure	V	A Rak{H02:L} ramure?	Who docks?	ˈlorak raˈmurɛ ?
+thurin	V	A Rak{H02:L} thurin?	Who swims against the current?	ˈlorak ˈθurɪn ?
+noreth	V	A Rak{H02:L} noreth?	Who drifts out to sea?	ˈlorak noˈrɛθə ?
+tamelish	ADJ	A Shay{H02:L} tamelish?	What is above the waterline?	loˈʃajə taˈmɛlɪʃ ?
+thuresh	ADJ	A Shay{H02:L} thuresh?	What is submerged?	loˈʃajə ˈθurɛʃ ?
+korish	ADJ	A Shay{H02:L} korish?	What is seaworthy?	loˈʃajə ˈkorɪʃ ?
+derul	ADJ	A Shay{H02:L} derul?	What is frayed?	loˈʃajə ˈdɛrul ?
+seral	N	A seral{H02:L} hal.	Public notice exists.	lɛˈsɛral ˈhal .
+seliri	N	A seliri{H02:L} hal.	Original copy exists.	lɛsɛˈlɪrɪ ˈhal .
+selesh	N	A selesh{H02:L} hal.	Carbon copy exists.	lɛˈsɛlɛʃ ˈhal .
+selomar	N	A selomar{H02:L} hal.	Archive of testimony exists.	lɛsɛˈlomar ˈhal .
+wolar	N	A wolar{H02:L} hal.	Registry office exists.	loˈwolar ˈhal .
+wolir	N	A wolir{H02:L} hal.	Register of births exists.	loˈwolɪr ˈhal .
+wolur	N	A wolur{H02:L} hal.	Register of deaths exists.	loˈwolur ˈhal .
+wolesh	N	A wolesh{H02:L} hal.	Missing entry exists.	loˈwolɛʃ ˈhal .
+yelash	N	A yelash{H02:L} hal.	Assumed name exists.	lɛˈjɛlaʃ ˈhal .
+yelur	N	A yelur{H02:L} hal.	Family name exists.	lɛˈjɛlur ˈhal .
+yelir	N	A yelir{H02:L} hal.	Childhood nickname exists.	lɛˈjɛlɪr ˈhal .
+yelor	N	A yelor{H02:L} hal.	Name of a place exists.	lɛˈjɛlor ˈhal .
+serem	N	A serem{H02:L} hal.	Ink stain exists.	lɛˈsɛrɛm ˈhal .
+serul	N	A serul{H02:L} hal.	Ink brush exists.	lɛˈsɛrul ˈhal .
+weshin	N	A weshin{H02:L} hal.	Fingerprint exists.	lɛˈwɛʃɪn ˈhal .
+selon	N	A selon{H02:L} hal.	Wax impression exists.	lɛˈsɛlon ˈhal .
+serushul	N	A serushul{H02:L} hal.	Amendment exists.	lɛsɛˈruʃul ˈhal .
+yelin	N	A yelin{H02:L} hal.	Witness signature exists.	lɛˈjɛlɪn ˈhal .
+gunar	N	A gunar{H02:L} hal.	Local council exists.	luˈgunar ˈhal .
+gunel	N	A gunel{H02:L} hal.	Public hearing exists.	luˈgunɛl ˈhal .
+ganesh	N	A ganesh{H02:L} hal.	Sworn statement exists.	loˈganɛʃ ˈhal .
+nayer	N	A nayer{H02:L} hal.	Retraction exists.	loˈnajɛr ˈhal .
+neshul	N	A neshul{H02:L} hal.	Objection exists.	lɛˈnɛʃul ˈhal .
+duril	N	A duril{H02:L} hal.	Permit to travel exists.	luˈdurɪl ˈhal .
+norelir	N	A norelir{H02:L} hal.	Joint ownership exists.	lonoˈrɛlɪr ˈhal .
+tanish	N	A tanish{H02:L} hal.	Debt payment exists.	loˈtanɪʃ ˈhal .
+sorir	N	A sorir{H02:L} hal.	Right of reply exists.	loˈsorɪr ˈhal .
+biremur	N	A biremur{H02:L} hal.	Return of property exists.	libɪˈrɛmur ˈhal .
+neruhal	N	A neruhal{H02:L} hal.	Person awaiting a hearing exists.	lɛnɛˈrəal ˈhal .
+soral	N	A soral{H02:L} hal.	Interpreter at a hearing exists.	loˈsoral ˈhal .
+lithar	N	A lithar{H02:L} hal.	Ruling by the council exists.	liˈlɪθar ˈhal .
+larin	N	A larin{H02:L} hal.	Line of succession exists.	loˈlarɪn ˈhal .
+melish	N	A melish{H02:L} hal.	Day of remembrance exists.	lɛˈmɛlɪʃ ˈhal .
+sharun	N	A sharun{H02:L} hal.	Missing person exists.	loˈʃarun ˈhal .
+serushim	V	A Mi{H02:L} serushim shay{H02:R}?	I amend what?	ˈlimɪ sɛˈruʃɪm ʃaˈjəla ?
+wolim	V	A Mi{H02:L} wolim shay{H02:R}?	I register officially what?	ˈlimɪ ˈwolɪm ʃaˈjəla ?
+wolurim	V	A Mi{H02:L} wolurim shay{H02:R}?	I declare dead what?	ˈlimɪ woˈlurɪm ʃaˈjəla ?
+yelurim	V	A Mi{H02:L} yelurim shay{H02:R}?	I inherit a name from what?	ˈlimɪ jɛˈlurɪm ʃaˈjəla ?
+selonim	V	A Mi{H02:L} selonim shay{H02:R}?	I authenticate what?	ˈlimɪ sɛˈlonɪm ʃaˈjəla ?
+garish	V	A Mi{H02:L} garish shay{H02:R}?	I contest a claim what?	ˈlimɪ ˈgarɪʃ ʃaˈjəla ?
+ganeshim	V	A Mi{H02:L} ganeshim shay{H02:R}?	I swear to what?	ˈlimɪ gaˈnɛʃɪm ʃaˈjəla ?
+sahar	V	A Mi{H02:L} sahar shay{H02:R}?	I clear of blame what?	ˈlimɪ ˈsahar ʃaˈjəla ?
+serulir	V	A Mi{H02:L} serulir shay{H02:R}?	I countersign what?	ˈlimɪ sɛˈrulɪr ʃaˈjəla ?
+telash	V	A Mi{H02:L} telash shay{H02:R}?	I withdraw an accusation against what?	ˈlimɪ ˈtɛlaʃ ʃaˈjəla ?
+yeles	V	A Mi{H02:L} yeles shay{H02:R}?	I misname what?	ˈlimɪ ˈjɛlɛs ʃaˈjəla ?
+soril	V	A Mi{H02:L} soril shay{H02:R}?	I read aloud to what?	ˈlimɪ ˈsorɪl ʃaˈjəla ?
+luner	V	A Mi{H02:L} luner shay{H02:R}?	I postpone a hearing on what?	ˈlimɪ ˈlunɛr ʃaˈjəla ?
+selish	V	A Mi{H02:L} selish shay{H02:R}?	I preserve in the testimony archive what?	ˈlimɪ ˈsɛlɪʃ ʃaˈjəla ?
+shalir	V	A Mi{H02:L} shalir shay{H02:R}?	I omit from a list what?	ˈlimɪ ˈʃalɪr ʃaˈjəla ?
+ganurim	V	A Rak{H02:L} ganurim?	Who testifies?	ˈlorak gaˈnurɪm ?
+soray	V	A Rak{H02:L} soray?	Who speaks out of turn?	ˈlorak soˈrajə ?
+ganeshul	ADJ	A Shay{H02:L} ganeshul?	What is under oath?	loˈʃajə gaˈnɛʃul ?
+nayeru	ADJ	A Shay{H02:L} nayeru?	What is withdrawn from the record?	loˈʃajə naˈjɛru ?
+wolish	ADJ	A Shay{H02:L} wolish?	What is unregistered?	loˈʃajə ˈwolɪʃ ?
+nolar	ADJ	A Shay{H02:L} nolar?	What is disputed?	loˈʃajə ˈnolar ?
+banesh	N	A banesh{H02:L} hal.	Mother's family exists.	loˈbanɛʃ ˈhal .
+tarosh	N	A tarosh{H02:L} hal.	Father's family exists.	loˈtaroʃ ˈhal .
+shenal	N	A shenal{H02:L} hal.	Childhood companion exists.	lɛˈʃɛnal ˈhal .
+meyash	N	A meyash{H02:L} hal.	Child of a sibling exists.	lɛˈmɛjaʃ ˈhal .
+tamerul	N	A tamerul{H02:L} hal.	Surviving partner exists.	lotaˈmɛrul ˈhal .
+banir	N	A banir{H02:L} hal.	Adoptive mother exists.	loˈbanɪr ˈhal .
+tarir	N	A tarir{H02:L} hal.	Adoptive father exists.	loˈtarɪr ˈhal .
+banelur	N	A banelur{H02:L} hal.	Birth parent exists.	lobaˈnɛlur ˈhal .
+meyar	N	A meyar{H02:L} hal.	Foundling exists.	lɛˈmɛjar ˈhal .
+shenesh	N	A shenesh{H02:L} hal.	Circle of friends treated as kin exists.	lɛˈʃɛnɛʃ ˈhal .
+yurashul	N	A yurashul{H02:L} hal.	Childhood home exists.	lujuˈraʃul ˈhal .
+ramal	N	A ramal{H02:L} hal.	Neighbor across the street exists.	loˈramal ˈhal .
+merish	N	A merish{H02:L} hal.	Reunion meal exists.	lɛˈmɛrɪʃ ˈhal .
+serinar	N	A serinar{H02:L} hal.	Mourning cloth exists.	lɛsɛˈrɪnar ˈhal .
+yeral	N	A yeral{H02:L} hal.	Funeral chant exists.	lɛˈjɛral ˈhal .
+zomeh	N	A zomeh{H02:L} hal.	Vigil flame exists.	lozoˈmɛhə ˈhal .
+melirun	N	A melirun{H02:L} hal.	Anniversary of a death exists.	lɛmɛˈlɪrun ˈhal .
+nemish	N	A nemish{H02:L} hal.	Half remembered face exists.	lɛˈnɛmɪʃ ˈhal .
+murilun	N	A murilun{H02:L} hal.	Ache of missing someone exists.	lumuˈrɪlun ˈhal .
+shener	N	A shener{H02:L} hal.	Person who knows your old name exists.	lɛˈʃɛnɛr ˈhal .
+yelinor	N	A yelinor{H02:L} hal.	Promise made to a child exists.	lɛjɛˈlɪnor ˈhal .
+helen	N	A helen{H02:L} hal.	Empty seat at a table exists.	lɛˈhɛlɛn ˈhal .
+sulenor	N	A sulenor{H02:L} hal.	First visit after a loss exists.	lusuˈlɛnor ˈhal .
+galeh	N	A galeh{H02:L} hal.	Moment of recognition exists.	logaˈlɛhə ˈhal .
+nimesh	N	A nimesh{H02:L} hal.	Lump in the throat exists.	liˈnɪmɛʃ ˈhal .
+shenalir	V	A Mi{H02:L} shenalir shay{H02:R}?	I grow up alongside what?	ˈlimɪ ʃɛˈnalɪr ʃaˈjəla ?
+yurar	V	A Mi{H02:L} yurar shay{H02:R}?	I take into one's household what?	ˈlimɪ ˈjurar ʃaˈjəla ?
+murashim	V	A Mi{H02:L} murashim shay{H02:R}?	I leave behind what?	ˈlimɪ muˈraʃɪm ʃaˈjəla ?
+sorimar	V	A Mi{H02:L} sorimar shay{H02:R}?	I speak well of what?	ˈlimɪ soˈrɪmar ʃaˈjəla ?
+yeler	V	A Mi{H02:L} yeler shay{H02:R}?	I name in memory of what?	ˈlimɪ ˈjɛlɛr ʃaˈjəla ?
+shenirum	V	A Mi{H02:L} shenirum shay{H02:R}?	I recognize after years apart what?	ˈlimɪ ʃɛˈnɪrum ʃaˈjəla ?
+zomehir	V	A Mi{H02:L} zomehir shay{H02:R}?	I keep vigil for what?	ˈlimɪ zoˈmɛhɪr ʃaˈjəla ?
+nimehir	V	A Mi{H02:L} nimehir shay{H02:R}?	I grieve for what?	ˈlimɪ nɪˈmɛhɪr ʃaˈjəla ?
+ramurim	V	A Mi{H02:L} ramurim shay{H02:R}?	I take by the hand what?	ˈlimɪ raˈmurɪm ʃaˈjəla ?
+melashir	V	A Mi{H02:L} melashir shay{H02:R}?	I remember imperfectly what?	ˈlimɪ mɛˈlaʃɪr ʃaˈjəla ?
+galehim	V	A Rak{H02:L} galehim?	Who comes to recognize oneself?	ˈlorak gaˈlɛhɪm ?
+muren	V	A Rak{H02:L} muren?	Who aches with longing?	ˈlorak ˈmurɛn ?
+sener	V	A Rak{H02:L} sener?	Who sits in silence together?	ˈlorak ˈsɛnɛr ?
+marish	ADJ	A Shay{H02:L} marish?	What is recently bereaved?	loˈʃajə ˈmarɪʃ ?
+lumarish	ADJ	A Shay{H02:L} lumarish?	What is relieved after worry?	loˈʃajə luˈmarɪʃ ?
+shalish	ADJ	A Shay{H02:L} shalish?	What is absent without word?	loˈʃajə ˈʃalɪʃ ?
+melori	ADJ	A Shay{H02:L} melori?	What is hard to forget?	loˈʃajə mɛˈlorɪ ?
+sulera	ADV	A Mi{H02:L} rimu sulera.	I move for the first time in years.	ˈlimɪ ˈrɪmu suˈlɛra .
+yurene	ADV	A Mi{H02:L} rimu yurene.	I move as a family.	ˈlimɪ ˈrɪmu juˈrɛnɛ .
+kunar	N	A kunar{H02:L} hal.	Date on the calendar exists.	luˈkunar ˈhal .
+kunoril	N	A kunoril{H02:L} hal.	Half day exists.	lukuˈnorɪl ˈhal .
+morash	N	A morash{H02:L} hal.	Night before a journey exists.	loˈmoraʃ ˈhal .
+salunor	N	A salunor{H02:L} hal.	Working week exists.	losaˈlunor ˈhal .
+yarash	N	A yarash{H02:L} hal.	Spare hour exists.	loˈjaraʃ ˈhal .
+larim	N	A larim{H02:L} hal.	Appointment time exists.	loˈlarɪm ˈhal .
+limer	N	A limer{H02:L} hal.	Time left exists.	liˈlɪmɛr ˈhal .
+sular	N	A sular{H02:L} hal.	Arrival gate exists.	luˈsular ˈhal .
+dunar	N	A dunar{H02:L} hal.	Departure gate exists.	luˈdunar ˈhal .
+hayul	N	A hayul{H02:L} hal.	Alternative route exists.	loˈhajul ˈhal .
+yoremul	N	A yoremul{H02:L} hal.	Wrong turn exists.	lojoˈrɛmul ˈhal .
+tulash	N	A tulash{H02:L} hal.	Upper street exists.	luˈtulaʃ ˈhal .
+delash	N	A delash{H02:L} hal.	Lower street exists.	lɛˈdɛlaʃ ˈhal .
+liyur	N	A liyur{H02:L} hal.	Left bank exists.	liˈlɪjur ˈhal .
+rayur	N	A rayur{H02:L} hal.	Right bank exists.	loˈrajur ˈhal .
+toler	N	A toler{H02:L} hal.	Meeting point exists.	loˈtolɛr ˈhal .
+sulon	N	A sulon{H02:L} hal.	Connecting service exists.	luˈsulon ˈhal .
+rekir	N	A rekir{H02:L} hal.	Return journey exists.	lɛˈrɛkɪr ˈhal .
+dareh	N	A dareh{H02:L} hal.	Walking distance exists.	lodaˈrɛhə ˈhal .
+nelur	N	A nelur{H02:L} hal.	Pace of travel exists.	lɛˈnɛlur ˈhal .
+kunarim	V	A Mi{H02:L} kunarim shay{H02:R}?	I set a date for what?	ˈlimɪ kuˈnarɪm ʃaˈjəla ?
+duneshim	V	A Mi{H02:L} duneshim shay{H02:R}?	I cancel a journey what?	ˈlimɪ duˈnɛʃɪm ʃaˈjəla ?
+yoremir	V	A Mi{H02:L} yoremir shay{H02:R}?	I take the wrong turn at what?	ˈlimɪ joˈrɛmɪr ʃaˈjəla ?
+reshiru	V	A Mi{H02:L} reshiru shay{H02:R}?	I walk around what?	ˈlimɪ rɛˈʃɪru ʃaˈjəla ?
+garelir	V	A Mi{H02:L} garelir shay{H02:R}?	I set aside time for what?	ˈlimɪ gaˈrɛlɪr ʃaˈjəla ?
+sulay	V	A Mi{H02:L} sulay shay{H02:R}?	I meet on arrival what?	ˈlimɪ suˈlajə ʃaˈjəla ?
+tolerim	V	A Rak{H02:L} tolerim?	Who meets at an agreed place?	ˈlorak toˈlɛrɪm ?
+lerash	V	A Rak{H02:L} lerash?	Who is delayed?	ˈlorak ˈlɛraʃ ?
+reshun	V	A Rak{H02:L} reshun?	Who sets out on foot?	ˈlorak ˈrɛʃun ?
+darehu	ADJ	A Shay{H02:L} darehu?	What is within walking distance?	loˈʃajə daˈrɛhu ?
+sulira	ADJ	A Shay{H02:L} sulira?	What is ahead of schedule?	loˈʃajə suˈlɪra ?
+darish	ADJ	A Shay{H02:L} darish?	What is difficult to reach?	loˈʃajə ˈdarɪʃ ?
+kunore	ADV	A Mi{H02:L} rimu kunore.	I move at noon today.	ˈlimɪ ˈrɪmu kuˈnorɛ .
+morira	ADV	A Mi{H02:L} rimu morira.	I move tonight after dark.	ˈlimɪ ˈrɪmu moˈrɪra .
+boreya	ADV	A Mi{H02:L} rimu boreya.	I move before sunrise tomorrow.	ˈlimɪ ˈrɪmu boˈrɛja .
+lunor	ADV	A Mi{H02:L} rimu lunor.	I move at the latest.	ˈlimɪ ˈrɪmu ˈlunor .
+biren	ADV	A Mi{H02:L} rimu biren.	I move at the earliest.	ˈlimɪ ˈrɪmu ˈbɪrɛn .
+nerane	ADV	A Mi{H02:L} rimu nerane.	I move on the near side.	ˈlimɪ ˈrɪmu nɛˈranɛ .
+kadine	ADV	A Mi{H02:L} rimu kadine.	I move on the far side.	ˈlimɪ ˈrɪmu kaˈdɪnɛ .
+wuneri	ADV	A Mi{H02:L} rimu wuneri.	I move until further notice.	ˈlimɪ ˈrɪmu wuˈnɛrɪ .
+sorunel	N	A sorunel{H02:L} hal.	Question left unanswered exists.	losoˈrunɛl ˈhal .
+sorilem	N	A sorilem{H02:L} hal.	Interruption during a story exists.	losoˈrɪlɛm ˈhal .
+nolira	N	A nolira{H02:L} hal.	Word on the tip of the tongue exists.	lonoˈlɪra ˈhal .
+shilash	N	A shilash{H02:L} hal.	New skill exists.	liˈʃɪlaʃ ˈhal .
+seren	N	A seren{H02:L} hal.	Practice sheet exists.	lɛˈsɛrɛn ˈhal .
+seresh	N	A seresh{H02:L} hal.	Misspelling exists.	lɛˈsɛrɛʃ ˈhal .
+weshar	N	A weshar{H02:L} hal.	Stroke of a pen exists.	lɛˈwɛʃar ˈhal .
+yamel	N	A yamel{H02:L} hal.	Sample sentence exists.	loˈjamɛl ˈhal .
+nolel	N	A nolel{H02:L} hal.	Second telling exists.	loˈnolɛl ˈhal .
+noleth	N	A noleth{H02:L} hal.	Rumor repeated as fact exists.	lonoˈlɛθə ˈhal .
+telen	N	A telen{H02:L} hal.	Shortened expression exists.	lɛˈtɛlɛn ˈhal .
+sorame	N	A sorame{H02:L} hal.	Change of subject exists.	losoˈramɛ ˈhal .
+lireh	N	A lireh{H02:L} hal.	Misunderstanding caused by sound exists.	lilɪˈrɛhə ˈhal .
+nameri	N	A nameri{H02:L} hal.	Shared assumption exists.	lonaˈmɛrɪ ˈhal .
+nerimel	N	A nerimel{H02:L} hal.	Point of agreement exists.	lɛnɛˈrɪmɛl ˈhal .
+sorish	N	A sorish{H02:L} hal.	Polite disagreement exists.	loˈsorɪʃ ˈhal .
+nureh	N	A nureh{H02:L} hal.	Warning given too late exists.	lunuˈrɛhə ˈhal .
+yurir	N	A yurir{H02:L} hal.	Double meaning exists.	luˈjurɪr ˈhal .
+merun	N	A merun{H02:L} hal.	Joke between friends exists.	lɛˈmɛrun ˈhal .
+silenor	N	A silenor{H02:L} hal.	Voice in the next room exists.	lisɪˈlɛnor ˈhal .
+soreth	V	A Mi{H02:L} soreth shay{H02:R}?	I ask again about what?	ˈlimɪ soˈrɛθə ʃaˈjəla ?
+nolerim	V	A Mi{H02:L} nolerim shay{H02:R}?	I repeat back to what?	ˈlimɪ noˈlɛrɪm ʃaˈjəla ?
+telenim	V	A Mi{H02:L} telenim shay{H02:R}?	I abbreviate what?	ˈlimɪ tɛˈlɛnɪm ʃaˈjəla ?
+werish	V	A Mi{H02:L} werish shay{H02:R}?	I mishear what?	ˈlimɪ ˈwɛrɪʃ ʃaˈjəla ?
+shilashim	V	A Mi{H02:L} shilashim shay{H02:R}?	I learn by imitation what?	ˈlimɪ ʃɪˈlaʃɪm ʃaˈjəla ?
+sorunim	V	A Mi{H02:L} sorunim shay{H02:R}?	I leave unanswered what?	ˈlimɪ soˈrunɪm ʃaˈjəla ?
+ganelir	V	A Mi{H02:L} ganelir shay{H02:R}?	I agree on what?	ˈlimɪ gaˈnɛlɪr ʃaˈjəla ?
+zorer	V	A Mi{H02:L} zorer shay{H02:R}?	I correct a spelling what?	ˈlimɪ ˈzorɛr ʃaˈjəla ?
+noresh	V	A Mi{H02:L} noresh shay{H02:R}?	I tell differently what?	ˈlimɪ ˈnorɛʃ ʃaˈjəla ?
+yarish	V	A Mi{H02:L} yarish shay{H02:R}?	I tease gently what?	ˈlimɪ ˈjarɪʃ ʃaˈjəla ?
+lumesh	V	A Rak{H02:L} lumesh?	Who laughs out of relief?	ˈlorak ˈlumɛʃ ?
+sorilun	V	A Rak{H02:L} sorilun?	Who loses one's place?	ˈlorak soˈrɪlun ?
+senuhir	V	A Rak{H02:L} senuhir?	Who trails off while speaking?	ˈlorak sɛˈnəɪr ?
+sorimu	ADJ	A Shay{H02:L} sorimu?	What is hard to put into words?	loˈʃajə soˈrɪmu ?
+wesharil	ADJ	A Shay{H02:L} wesharil?	What is written by hand?	loˈʃajə wɛˈʃarɪl ?
+lirehu	ADJ	A Shay{H02:L} lirehu?	What is easy to mishear?	loˈʃajə lɪˈrɛhu ?
+noleru	ADV	A Mi{H02:L} rimu noleru.	I move in other words.	ˈlimɪ ˈrɪmu noˈlɛru .
+nureha	ADV	A Mi{H02:L} rimu nureha.	I move as a warning.	ˈlimɪ ˈrɪmu nuˈrɛha .
+sorane	ADV	A Mi{H02:L} rimu sorane.	I move in reply.	ˈlimɪ ˈrɪmu soˈranɛ .
+eri	N	A eri{H02:L} hal.	Skilled practitioner exists.	lɛˈɛrɪ ˈhal .
+oro	N	A oro{H02:L} hal.	Customary work site exists.	loˈoro ˈhal .
+elu	N	A elu{H02:L} hal.	Implement exists.	lɛˈɛlu ˈhal .
+uhe	N	A uhe{H02:L} hal.	Result left behind exists.	loˈəɛ ˈhal .
+iha	N	A iha{H02:L} hal.	Group working together exists.	liˈɪha ˈhal .
+borelin	N	A borelin{H02:L} hal.	Seed bed exists.	loboˈrɛlɪn ˈhal .
+borelimel	N	A borelimel{H02:L} hal.	Spring planting exists.	loborɛˈlɪmɛl ˈhal .
+boralun	N	A boralun{H02:L} hal.	First harvest exists.	loboˈralun ˈhal .
+marush	N	A marush{H02:L} hal.	Salt marsh exists.	loˈmaruʃ ˈhal .
+doleshi	N	A doleshi{H02:L} hal.	Rainwater barrel exists.	lodoˈlɛʃɪ ˈhal .
+yulesh	N	A yulesh{H02:L} hal.	Shaded bank exists.	luˈjulɛʃ ˈhal .
+limar	N	A limar{H02:L} hal.	Edible reed exists.	liˈlɪmar ˈhal .
+tulor	N	A tulor{H02:L} hal.	Fallen branch exists.	luˈtulor ˈhal .
+delor	N	A delor{H02:L} hal.	Exposed root exists.	lɛˈdɛlor ˈhal .
+kumalul	N	A kumalul{H02:L} hal.	Orchard wall exists.	lukuˈmalul ˈhal .
+lishin	N	A lishin{H02:L} hal.	Moss on stone exists.	liˈlɪʃɪn ˈhal .
+narumil	N	A narumil{H02:L} hal.	Reed basket exists.	lonaˈrumɪl ˈhal .
+borahir	V	A Mi{H02:L} borahir shay{H02:R}?	I transplant what?	ˈlimɪ boˈrahɪr ʃaˈjəla ?
+lishir	V	A Mi{H02:L} lishir shay{H02:R}?	I strip bark from what?	ˈlimɪ ˈlɪʃɪr ʃaˈjəla ?
+mashurim	V	A Mi{H02:L} mashurim shay{H02:R}?	I grind into flour what?	ˈlimɪ maˈʃurɪm ʃaˈjəla ?
+borish	ADJ	A Shay{H02:L} borish?	What is ready to harvest?	loˈʃajə ˈborɪʃ ?
+eha	REF	A Mi{H02:L} nar shen{H02:R}. / B Eha sum.	You sleep.	ˈɛha ˈsum .
+ehe	REF	A Mi{H02:L} nar shen{H02:R}. / B Ehe mi{H02:L} melu.	I remember a friend.	ˈɛhɛ ˈlimɪ ˈmɛlu .
+ehi	REF	A Mi{H02:L} nar shen{H02:R}. / B Ehi sul.	Friend comes.	ˈɛhɪ ˈsul .
+ehu	REF	A Mi{H02:L} nar shen{H02:R}. / B Ehu mi{H02:L} ler.	I hear you.	ˈɛhu ˈlimɪ ˈlɛr .
+eho	REF	A Mi{H02:L} nar shen{H02:R}. / B Eho melu.	You remember a friend.	ˈɛho ˈmɛlu .
+ohe	REF	A Mi{H02:L} nar shen{H02:R}. / B Ohe nar.	Friend sees you.	ˈohɛ ˈnar .
+eya	REF	A Mi{H02:L} nar shen{H02:R}. / B Eya.	I see a friend.	ˈɛja .
+eyo	REF	A Mi{H02:L} nar shen{H02:R}. / B Eyo.	I do not see a friend.	ˈɛjo .
+eyi	REF	A Mi{H02:L} nar shen{H02:R}. / A Eyi?	You see a friend?	ˈɛjɪ ?

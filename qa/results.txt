@@ -1,0 +1,25 @@
+1752 Counter({'CanadianAboriginal': 707, 'Cyrillic': 248, 'Mongolian': 129, 'Greek': 115, 'OldHungarian': 102, 'Runic': 83, 'OldTurkic': 73, 'Tifinagh': 57, 'Latin': 52, 'Carian': 49, 'OldItalic': 35, 'Lycian': 29, 'Ogham': 26, 'Gothic': 25, 'Phoenician': 22})
+ancestral [('R13', 270), ('R15', 256), ('R14', 212), ('R18', 171), ('R17', 162), ('R20', 144)] 1995
+[1.0426918  0.2044538  0.16875318] [1.06914816 0.21063837 0.18157902]
+manuscript [('R13', 270), ('R15', 256), ('R14', 212), ('R18', 171), ('R17', 162), ('R20', 144)] 1995
+[1.01595661 0.2021667  0.17315231] [1.02559563 0.20644643 0.18834381]
+everyday [('R13', 67), ('R17', 43), ('R24', 42), ('R15', 38), ('R14', 36), ('R03', 34)] 458
+[1.00883662 0.18672911 0.18313759] [1.01706435 0.16491879 0.19262608]
+R02 R04 [(np.float64(0.879), np.float64(0.59)), (np.float64(0.9), np.float64(0.575))]
+H01 Q02 [(np.float64(0.873), np.float64(0.595)), (np.float64(0.874), np.float64(0.547))]
+R17 R20 [(np.float64(0.826), np.float64(0.708)), (np.float64(0.861), np.float64(0.68))]
+F05 HST3 [(np.float64(0.614), np.float64(0.472)), (np.float64(0.543), np.float64(0.407))]
+F06 HST4 [(np.float64(0.827), np.float64(0.621)), (np.float64(0.829), np.float64(0.597))]
+R01 (0.796, 'ancestral', ('Mongolian', 6176)) (0.799, 'ancestral', 'S02')
+R04 (0.855, 'everyday', ('Mongolian', 6178)) (0.785, 'ancestral', 'R01')
+R17 (0.808, 'ancestral', ('Mongolian', 6185)) (0.808, 'ancestral', 'S02')
+R20 (0.828, 'ancestral', ('CanadianAboriginal', 6367)) (0.804, 'ancestral', 'F06')
+H01 (0.852, 'everyday', ('Mongolian', 6279)) (0.733, 'everyday', 'F01')
+Q02 (0.85, 'manuscript', ('OldTurkic', 68675)) (0.778, 'ancestral', 'R23')
+C01 (0.797, 'everyday', ('OldHungarian', 68835)) (0.799, 'everyday', 'R05')
+F04 (0.832, 'everyday', ('CanadianAboriginal', 5443)) (0.805, 'ancestral', 'R17')
+F05 (0.777, 'everyday', ('CanadianAboriginal', 5482)) (0.725, 'everyday', 'Q01')
+F06 (0.844, 'ancestral', ('CanadianAboriginal', 5312)) (0.804, 'ancestral', 'R20')
+min overlap ancestral (105, 'R20')
+min overlap manuscript (55, 'R20')
+min overlap everyday (50, 'R20')

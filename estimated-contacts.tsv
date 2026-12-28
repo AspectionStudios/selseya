@@ -1,0 +1,25 @@
+case	order	reported	model	matches	measured
+ABC	lambu mazkad asnakazé	1 2 2	2 3 2	1	3
+ABCD	lambu mazkad asnakazé nekū	1 4 3 1	2 3 2 1	1	4
+ABCDE	lambu mazkad asnakazé nekū mãt	2 2 3 2 1	1 2 3 2 1	4	5
+ABCDEF	lambu mazkad asnakazé nekū mãt lous	1 2 3 2 1 0	1 2 3 2 1 0	6	6
+ABCDEFG	lambu mazkad asnakazé nekū mãt lous thiel	1 2 3 3 2 1 0	1 2 3 3 2 1 0	7	7
+ABCDEFGH	lambu mazkad asnakazé nekū mãt lous thiel ettu	1 2 3 3 2 2 1 0	1 2 3 3 2 2 1 0	8	8
+ABCDEFGHI	lambu mazkad asnakazé nekū mãt lous thiel ettu hoyoyin	1 3 3 3 2 2 0 2 3	1 3 3 3 2 2 0 2 3	9	9
+ABCDEFGHIJ	lambu mazkad asnakazé nekū mãt lous thiel ettu hoyoyin waggamashami	1 3 3 3 2 2 2 1 3 4	1 3 3 3 2 2 0 1 3 4	9	10
+original	waggamashami ettu hoyoyin thiel nekū mãt lous asnakazé lambu mazkad	2 1 3 0 1 1 1 3 1 3	2 1 3 0 1 1 1 3 1 3	10	10
+omit mazkad	waggamashami ettu hoyoyin thiel nekū mãt lous asnakazé lambu	3 1 3 1 2 2 1 3 0	3 1 3 1 2 2 1 3 0	9	9
+omit asnakazé	waggamashami ettu hoyoyin thiel nekū mãt lous lambu mazkad	3 2 3 2 1 1 0 2 3	3 2 3 2 1 1 0 2 3	9	9
+omit both	waggamashami ettu hoyoyin thiel nekū mãt lous lambu	3 1 3 2 2 1 0 0	3 1 3 2 2 2 0 0	7	8
+continuation	waggamashami asnakazé mazkad	2 3 2	2 3 2	3	3
+continuation	asnakazé waggamashami mazkad	2 3 2	2 3 2	3	3
+continuation	waggamashami mazkad asnakazé	2 3 2	2 3 2	3	3
+continuation	mazkad asnakazé waggamashami	? 3 ?	2 3 2	1	1
+continuation	asnakazé mazkad waggamashami	? 3 ?	2 3 2	1	1
+continuation	mazkad waggamashami asnakazé	? 3 ?	2 3 2	1	1
+continuation	nekū mãt lous	? 3 ?	2 3 2	1	1
+continuation	lous mãt nekū	? 3 ?	2 3 2	1	1
+continuation	waggamashami asnakazé mazkad lambu	2 3 3 1	2 3 3 1	4	4
+continuation	waggamashami asnakazé mazkad lambu hoyoyin	2 3 3 1 0	2 3 3 1 0	5	5
+continuation	waggamashami asnakazé mazkad hoyoyin lambu	2 3 3 1 0	2 3 3 1 0	5	5
+continuation	waggamashami asnakazé hoyoyin mazkad lambu	? 3 2 3 ?	2 3 2 3 2	3	3

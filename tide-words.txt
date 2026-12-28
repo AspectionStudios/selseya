@@ -1,0 +1,331 @@
+# Sound and performance
+N
+yera verse of a song
+yerash chorus of a song
+yerul lullaby
+yeran song passed down in a family
+yerdol song for hauling a boat
+lomirul work chant
+senith rest between notes
+nahe breath mark
+noleshir speaking pitch
+nolure lower singing part
+nolirihe high singing part
+lirash harmony
+salimel offbeat
+ranish stretched animal skin
+derish instrument string
+kopal hollow drum
+silen reed pipe
+noliban mouthpiece
+gazer tuning peg
+yeren rehearsal
+perul street performance
+moralun final song of the evening
+noluse voice crack
+weshule performance remembered by ear
+narul audience
+V
+gazerim tune an instrument
+derishim pluck a string
+kopir beat a rhythm on
+yerish hum
+noler mimic a singing voice
+yuril accompany a singer
+I
+yerel sing together
+noleshim sing off key
+hesir whistle softly
+ADJ
+derishul out of tune
+nolain resonant
+nolitun hushed
+ADV
+yerune by ear
+# Sea and craft
+N
+sherin warning bell
+sherilun bell clapper
+tamish tide mark
+tamalo tide chart
+shurel current near the shore
+thurash undertow
+nerashul sheltered inlet
+ramenor wooden jetty
+heshin outer harbor
+koralun vessel lost at sea
+koram skiff
+korer cargo barge
+deralun mooring line
+noris stone used as a temporary anchor
+solum short mast of a skiff
+wosh sail cloth
+kirus keel
+norel rib of a hull
+merek driftwood
+lomeshul pine pitch
+berishul life belt
+sharil abandoned fishing net
+ramur boathouse
+korun boat yard
+tamer tide watcher
+sheran bell keeper
+seluk logbook
+zomer beacon
+kudesh fog bank
+woluhe squall
+kirem island beyond the channel
+tamul spit of sand
+norer reef
+derune broken strand
+korerin passenger list
+V
+norisum anchor a vessel
+peshir row a boat
+thurem tow against the current
+ramesh haul ashore
+kiremur circle an island
+lomur coat with pitch
+sherinim sound a warning
+tamesh mark the water level
+tharun steer
+durash signal to
+kirum seal a leak
+I
+shuralim run aground
+ramure dock
+thurin swim against the current
+noreth drift out to sea
+ADJ
+tamelish above the waterline
+thuresh submerged
+korish seaworthy
+derul frayed
+# Records and public life
+N
+seral public notice
+seliri original copy
+selesh carbon copy
+selomar archive of testimony
+wolar registry office
+wolir register of births
+wolur register of deaths
+wolesh missing entry
+yelash assumed name
+yelur family name
+yelir childhood nickname
+yelor name of a place
+serem ink stain
+serul ink brush
+weshin fingerprint
+selon wax impression
+serushul amendment
+yelin witness signature
+gunar local council
+gunel public hearing
+ganesh sworn statement
+nayer retraction
+neshul objection
+duril permit to travel
+norelir joint ownership
+tanish debt payment
+sorir right of reply
+biremur return of property
+neruhal person awaiting a hearing
+soral interpreter at a hearing
+lithar ruling by the council
+larin line of succession
+melish day of remembrance
+sharun missing person
+V
+serushim amend
+wolim register officially
+wolurim declare dead
+yelurim inherit a name from
+selonim authenticate
+garish contest a claim
+ganeshim swear to
+sahar clear of blame
+serulir countersign
+telash withdraw an accusation against
+yeles misname
+soril read aloud to
+luner postpone a hearing on
+selish preserve in the testimony archive
+shalir omit from a list
+I
+ganurim testify
+soray speak out of turn
+ADJ
+ganeshul under oath
+nayeru withdrawn from the record
+wolish unregistered
+nolar disputed
+# Bonds and remembrance
+N
+banesh mother's family
+tarosh father's family
+shenal childhood companion
+meyash child of a sibling
+tamerul surviving partner
+banir adoptive mother
+tarir adoptive father
+banelur birth parent
+meyar foundling
+shenesh circle of friends treated as kin
+yurashul childhood home
+ramal neighbor across the street
+merish reunion meal
+serinar mourning cloth
+yeral funeral chant
+zomeh vigil flame
+melirun anniversary of a death
+nemish half remembered face
+murilun ache of missing someone
+shener person who knows your old name
+yelinor promise made to a child
+helen empty seat at a table
+sulenor first visit after a loss
+galeh moment of recognition
+nimesh lump in the throat
+V
+shenalir grow up alongside
+yurar take into one's household
+murashim leave behind
+sorimar speak well of
+yeler name in memory of
+shenirum recognize after years apart
+zomehir keep vigil for
+nimehir grieve for
+ramurim take by the hand
+melashir remember imperfectly
+I
+galehim come to recognize oneself
+muren ache with longing
+sener sit in silence together
+ADJ
+marish recently bereaved
+lumarish relieved after worry
+shalish absent without word
+melori hard to forget
+ADV
+sulera for the first time in years
+yurene as a family
+# Planning and directions
+N
+kunar date on the calendar
+kunoril half day
+morash night before a journey
+salunor working week
+yarash spare hour
+larim appointment time
+limer time left
+sular arrival gate
+dunar departure gate
+hayul alternative route
+yoremul wrong turn
+tulash upper street
+delash lower street
+liyur left bank
+rayur right bank
+toler meeting point
+sulon connecting service
+rekir return journey
+dareh walking distance
+nelur pace of travel
+V
+kunarim set a date for
+duneshim cancel a journey
+yoremir take the wrong turn at
+reshiru walk around
+garelir set aside time for
+sulay meet on arrival
+I
+tolerim meet at an agreed place
+lerash be delayed
+reshun set out on foot
+ADJ
+darehu within walking distance
+sulira ahead of schedule
+darish difficult to reach
+ADV
+kunore at noon today
+morira tonight after dark
+boreya before sunrise tomorrow
+lunor at the latest
+biren at the earliest
+nerane on the near side
+kadine on the far side
+wuneri until further notice
+# Learning and conversation
+N
+sorunel question left unanswered
+sorilem interruption during a story
+nolira word on the tip of the tongue
+shilash new skill
+seren practice sheet
+seresh misspelling
+weshar stroke of a pen
+yamel sample sentence
+nolel second telling
+noleth rumor repeated as fact
+telen shortened expression
+sorame change of subject
+lireh misunderstanding caused by sound
+nameri shared assumption
+nerimel point of agreement
+sorish polite disagreement
+nureh warning given too late
+yurir double meaning
+merun joke between friends
+silenor voice in the next room
+V
+soreth ask again about
+nolerim repeat back to
+telenim abbreviate
+werish mishear
+shilashim learn by imitation
+sorunim leave unanswered
+ganelir agree on
+zorer correct a spelling
+noresh tell differently
+yarish tease gently
+I
+lumesh laugh out of relief
+sorilun lose one's place
+senuhir trail off while speaking
+ADJ
+sorimu hard to put into words
+wesharil written by hand
+lirehu easy to mishear
+ADV
+noleru in other words
+nureha as a warning
+sorane in reply
+# New uses of old skills
+N
+eri skilled practitioner
+oro customary work site
+elu implement
+uhe result left behind
+iha group working together
+# Gardens and the shore
+N
+borelin seed bed
+borelimel spring planting
+boralun first harvest
+marush salt marsh
+doleshi rainwater barrel
+yulesh shaded bank
+limar edible reed
+tulor fallen branch
+delor exposed root
+kumalul orchard wall
+lishin moss on stone
+narumil reed basket
+V
+borahir transplant
+lishir strip bark from
+mashurim grind into flour
+ADJ
+borish ready to harvest

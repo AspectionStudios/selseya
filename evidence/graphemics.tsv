@@ -1,0 +1,34 @@
+trial	configuration	reading or response	segmentation	verbatim SVG
+G01	first sequence, upper first pair	MAH-HAH-ESH-KAH-ZEEK | UGH-ESH | KAY-ZEZZ-EH-DAD	2-1-2	04
+G02	first sequence, attachment removed	MAH-KASH-EH | UGH-ESH | FAH-SHE-MAH KAHL	2-1-2	05
+G03	first sequence, upper final pair	MAH-SHE-NEH | KAH-ZEE > KAL | HA-FESH-NAH-ALE	transition into middle	06
+G04	first sequence, upper both pairs	MEZ-NO-AL | HESH-MA-NAM | AL-ZOO-LA-ZEEK	three reported groups	—
+G05	alternate five roots, baseline	MEH-KAL-ASH | KEEZ-ZEEZ | EEH-NM-OW | MAH-KEEL-SHA	2-1-1-1	07
+G06	alternate five roots, upper first pair	MAH-KN-KUZZ-ZUKK | HAH-NAH-ACK | ESH-EH-ESH | PAH-MAH	2-1-1-1	08
+G07	repeat of G02 reported	MAH-ZAH-OOL | KAL-KNUL | KEEZ-AH-UH-NAH-HAH	2-1-2	—
+G08	changed spacing	MAH-KUH-ZU | KAL-AM-NU-HAL | EH-NEH-OW	2-2-1, inferred for glyph 4	—
+G09	fourth glyph moved	MUH-OW | EH-NO-EH | KAL-KNUZZ | HE-TOO-MEH-KN-UH	1-1-1-2	—
+G10	segmentation-only repeat of G08	First two together, branch and G together, last alone	2-2-1	—
+G11	repeat of G09 reported	First two separate, last two merge with middle	1-1-3	—
+G12	G11 layout with added connecting stroke	First two merge with middle, last two separate	3-1-1	—
+G13	repeat of G12 reported	Rejected stroke. Middle and second together, first separate, last two joined	1-2-2	—
+G14	actual shared stroke in 2–3	First joins merged pair, last two separate	preferred (1+2+3)/4/5	09
+G15	adjusted spacing around G14	Felt like there was a missing middle glyph, G and last ought to combine	—	10
+G16A	outer clusters, empty center	Felt like a missing glyph	—	—
+G16B	branching glyph at center	Strong preference over A, placement right but duplicate identity felt redundant	—	—
+G17A	loop at center	Less pleasing than G16B	—	—
+G17B	spine at center	Felt like it should merge	—	—
+G17C	knot at center	Felt best	—	—
+G18A	first environment for knot	Felt like inverse of B	—	—
+G18B	second environment for knot	Felt like inverse of A	—	—
+G18C	third environment for knot	Felt most wrong	—	—
+G19A	left-biased knot	Natural and pleasant, behind B	—	—
+G19B	intermediate knot	Preferred	—	—
+G19C	right-biased knot	Felt wrong	—	—
+G20A	reversed clusters, left-biased knot	Preferred	—	—
+G20B	reversed clusters, intermediate knot	Felt wrong	—	—
+G20C	reversed clusters, right-biased knot	Felt strongly wrong	—	—
+G21A	first orientation	More familiar, comparable readability	—	—
+G21B	exact reflection reported	Slight aesthetic preference, user started from right	—	—
+G22A	new sequence, first orientation	Preferred over B, read right to left	—	—
+G22B	new sequence reflected	Read right to left	—	—

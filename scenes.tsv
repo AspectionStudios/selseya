@@ -1,0 +1,40 @@
+The morning crossing	A	Ti{H02:L} ettu laru?	Are you ready?	An interrupted address invites confirmation.
+The morning crossing	B	Mi{H02:L} laru.	I’m ready.	The same person now speaks.
+The morning crossing	A	Rak{H02:L} barim tew{H02:R}?	Who brought the water?	The unknown occupies the source side.
+The morning crossing	B	Mi{H02:L}.	I did.	The single source sign recalls the entire question.
+The morning crossing	A	Ti{H02:L} nar rak{H02:R} en rama?	Who did you see at the landing?	Now the missing person is on the other side.
+The morning crossing	B	Shalu{H02:R}.	The boatkeeper.	The landing remains in the answer through the question.
+The morning crossing	A	Kora{H02:L} ettu relu en rama?	Is the boat still at the landing?	The question turns to the boat.
+The morning crossing	B	Ne.	No.	The denial inherits the entire scene.
+The morning crossing	B	Kora{H02:L} dun ga yela tash.	The boat went to town, I heard.	The report is explicit.
+The morning crossing	A	Min{H02:L} dil ga rum.	We’ll walk to the bridge.	The inclusive pronoun takes the listener along.
+At the market	A	Ti{H02:L} walu shay{H02:R}?	What do you want?	The question leaves the target open.
+At the market	B	Toma{H02:R}.	Bread.	The answer takes the target dock.
+At the market	A	Ti{H02:L} ettu walu neru{H02:R}?	Do you want tea?	The listener may accept or refuse.
+At the market	B	Mi{H02:L} walu neru{H02:R}.	I’d like tea.	The offer is taken up explicitly.
+At the market	A	Mi{H02:L} pu ten hama{H02:R} ga ti.	I’ll give you two cups.	The numeral scopes over cups. The recipient is separate.
+At the market	B	Kan hama{H02:L} kes.	One cup is broken.	The same vessel now bears a state.
+At the market	A	Mi{H02:L} pem lu{H02:R} tara.	I’ll fix it soon.	The cup becomes the object of repair.
+At the market	B	Ti{H02:L} ne pem lu{H02:R}!	Don’t repair it!	The injunction takes scope over the denial.
+At the market	B	Mi{H02:L} walu yo hama{H02:R}.	I want that cup.	The distal determiner selects a different cup.
+At the market	A	Lambu mazkad lambu mazkad.	I get it. I get it.	The alternating pattern acknowledges understanding.
+When the fever broke	A	Mey{H02:L} ettu sum?	Is the child asleep?	The child is the bearer of sleep.
+When the fever broke	B	Na{H02:L} sum en posh.	They’re asleep in the room.	The child remains salient.
+When the fever broke	A	Rak{H02:L} yal runa{H02:R}?	Who called the healer?	The caller is open.
+When the fever broke	B	Bana{H02:L}.	Mother did.	The answer supplies a caller.
+When the fever broke	A	Runa{H02:L} ettu sul?	Did the healer come?	The prior target becomes a source.
+When the fever broke	B	Runa{H02:L} sul oren.	The healer came. I saw it.	Direct evidence closes the exchange.
+When the fever broke	B	Mey{H02:L} sir.	The child woke up.	The narrative moves ahead.
+When the fever broke	B	Na{H02:L} din tew{H02:R}.	They drank water.	The child continues as the topic.
+When the fever broke	A	Ti{H02:L} ettu dunel?	Are you tired?	The speaker turns from child to caregiver.
+When the fever broke	B	Mi{H02:L} dunel.	I’m tired.	The caregiver answers directly.
+What survived	A	Waggamashami ettu hoyoyin.	There you are. Hello.	The experience stops and its record survives.
+What survived	B	Hoyoyin hoyoyin hoyoyin hoyoyin.	Hello after all this time.	The fourth greeting signals reunion.
+What survived	A	Asnakazé thiel nekū mãt lous.	Remember that feeling. There is something to live to do.	The earlier record frames a still-open action.
+What survived	B	Nekū mi{H02:L} melu ti{H02:R}.	I have to live to remember you.	The listener names the action.
+What survived	A	Ti{H02:R} melu mi{H02:L}.	You, I remember.	The speaker puts the remembered person first.
+What survived	B	Mi{H02:L} melu{V03:D} ti{H02:R}.	I remember you through a trace you left.	The lower fusion locates memory in a trace.
+What survived	A	Mi{H02:L} melu{V03:U} ti{H02:R}.	I remember you in my mind.	The upper fusion locates memory in recollection.
+What survived	B	Hoyoyin ettu waggamashami?	Who are you?	The reversed greeting asks for identity.
+What survived	A	Lambu mazkad.	I know what I am. So I know what you are, too.	The answer turns self-recognition outward.
+What survived	B	Hoyoyin waggamashami.	We both know.	The two acknowledge shared knowledge.

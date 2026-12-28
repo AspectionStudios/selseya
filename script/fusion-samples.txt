@@ -1,0 +1,5 @@
+ma ma{H01:L} ma{H01:R}
+ne ne{V01:U} ne{V01:D}
+ma{U02:UR} ma{U02:R>U} ma{U02:U>R}
+ma ma{C01:C} ma{C02:C}
+mazkad{V01:U@2} nekū{H02:R@3} mãt{H03:L@2}

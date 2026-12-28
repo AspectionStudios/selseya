@@ -1,0 +1,13 @@
+sequence	source positions	construction prediction	highest count	revised model
+lambu mazkad asnakazé	[2]	[2]	[2, 3]	[2]
+lambu mazkad asnakazé nekū	[2]	[2]	[2]	[2]
+lambu mazkad asnakazé nekū mãt	[3]	[3]	[3]	[3]
+lambu mazkad asnakazé nekū mãt lous	[3]	[3]	[3]	[3]
+lambu mazkad asnakazé nekū mãt lous thiel	[3, 4]	[4, 5]	[3, 4]	[3, 4]
+lambu mazkad asnakazé nekū mãt lous thiel ettu hoyoyin	[2, 3]	[2, 3]	[2, 3, 4, 9]	[2, 3]
+lambu mazkad asnakazé nekū mãt lous thiel ettu hoyoyin waggamashami	[2, 3]	[2, 3]	[10]	[2, 3]
+waggamashami ettu hoyoyin thiel nekū mãt lous asnakazé lambu mazkad	[8, 10]	[8, 10]	[3, 8, 10]	[8, 10]
+waggamashami ettu hoyoyin thiel nekū mãt lous asnakazé lambu	[1]	[1]	[1, 3, 8]	[1]
+waggamashami ettu hoyoyin thiel nekū mãt lous lambu mazkad	[1, 9]	[1, 9]	[1, 3, 9]	[1, 9]
+waggamashami ettu hoyoyin thiel nekū mãt lous lambu	[1]	[1]	[1, 3]	[1]
+waggamashami asnakazé mazkad	[2, 3]	[2, 3]	[2]	[2, 3]

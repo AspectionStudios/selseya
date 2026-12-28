@@ -1,0 +1,99 @@
+# The empty chair
+A Shelim lawo!|Come in, please.
+B Mi{H02:L} nar ten taran{H02:R}.|I see two mats.
+A Kan taran{H02:L} el.|One is empty.
+B Rak{H02:L} ramu yora?|Who sits there?
+A Mi sai bana{H02:L}.|My mother.
+B Na{H02:L} yoi sul?|Is she coming?
+A Ne.|No.
+A Na{H02:L} mas{U02:DL} horu.|She died a long time ago.
+B Mi{H02:L} darun taran{H02:R}?|May I borrow the mat?
+A Ti{H02:L} ramu yora lawo!|Please, sit there.
+# Salt
+B Mi{H02:L} berem seluk{H02:R} do kirem.|I brought a logbook from the island.
+A Seluk{H02:L} wura.|It's wet.
+B Zaliha{H02:L} goya hal en tora.|There's still salt in the paper.
+A Mi{H02:L} tes seluk{H02:R}.|I'll open it.
+B Eha wun lawo!|Wait a moment, please.
+B Ti{H02:L} nar weshin{H02:R}?|Can you see the mark of a finger?
+A Nei.|Yes.
+B Ehi bari?|Is it red?
+A Weshin{H02:L} bari, go gash{H02:L} goli.|The print is red. The ink is black.
+B Mi sai bana{H02:L} ser gash{H02:R} hei goli.|My mother wrote in black.
+# The two books
+A Mi{H02:L} nar shal yel{H02:R}.|I can make out three names.
+B Eya.|So can I.
+A Mi{H02:L} nar shal yel{H02:R} en wolur.|I see three names in the register of deaths.
+B Eyo.|I don't.
+B Mi{H02:L} nar ten yel{H02:R} en wolur.|I see two in the death book.
+A Ti{H02:L} bim wolir{H02:R}!|Read the birth book.
+B Wolo{H02:L} el.|The list is empty.
+A Naye mi{H02:L} nar ten yel{H02:R} en wolur.|I was wrong. There are two in the death book.
+B Shal yel{H02:L} hal en seluk.|Three names in the log.
+A Rak{H02:L} shalir yel{H02:R}?|Who left a name out?
+# The crossing
+B Ti sai bana{H02:L}.|Your mother.
+A Ti{H02:L} nemu mi sai bana{H02:R}?|You knew my mother?
+B Nei.|I did.
+B Mi{H02:L} noor{U02:D} ti sai bana{H02:R} en koram.|I saw her from a little way off, in the skiff.
+A Waggamashami ettu hoyoyin.|Go back there a moment. Come back to me.
+B Mi{H02:L} melu{R21:UL} mi sai bana{H02:R}.|I remember my own mother by her voice.
+A Eya.|I remember her voice too.
+B Mi sai bana{H02:L} yer, wan koram{H02:L} thomim.|My mother was singing as the skiff went down.
+A Ti{H02:L} ler yera{H02:R}?|Did you hear the verse?
+B Ne.|No.
+# The hauling song
+B Mi{H02:L} lor yerash{H02:R}.|I heard the refrain.
+A Ti{H02:L} yer lawo!|Sing it, please.
+B Der{H02:L} zesh, go ram{H02:L} piri.|Heavy the rope, small the hand.
+B Kan ram{H02:L} por tew{H02:R}.|One hand carries the water.
+B Ten ram{H02:L} por mey{H02:R}.|Two hands carry the child.
+A Senuy.|Once more.
+B Ten ram{H02:L} por mey{H02:R}.|Two hands carry the child.
+A Mi sai bana{H02:L} yer yo maru{H02:R}.|My mother sang that song.
+B Na{H02:L} yer yera{H02:R}?|Did she sing the verse?
+A Ne.|No.
+# Another hand
+A Mi{H02:L} melu{R21:UR} mey{H02:R}.|I remember the voice I imagined for a child.
+B Asnakazé{U02:D}.|Think back to the view from the shore.
+A Eha{U02:D} nar shay{H02:R}?|What did the witness see?
+B Ti sai bana{H02:L} ramurim mey{H02:R}.|Your mother took the child's hand.
+A Ehi mas{U02:DL}?|Did the child die?
+B Ne.|No.
+B Ti sai bana{H02:L} darim mey{H02:R}.|Your mother protected that child.
+A Eho yelim?|Did she name the child?
+B Nei.|Yes.
+B Na{H02:L} yelim mey{H02:R} wep mi sai yel.|She named the child with my name.
+# Testimony
+A Ti{H02:L} we se mey{H02:R}?|Are you that child?
+B Nei.|I am.
+A Ti{H02:L} noor mi sai bana{H02:R} do liyur?|You saw my mother from the left bank?
+B Naye mi{H02:L} noor{U02:D} mi sai ram{H02:R}.|Let me correct that. I saw my own hand, as if from outside.
+B Mi{H02:L} ne noor liyur{H02:R}.|I never saw the bank.
+A Ti{H02:L} nemu maru{H02:R} do mon?|Where did you learn the song?
+B Do banir.|From my adoptive mother.
+A Mi sai bana{H02:L} girim ti{H02:R}?|My mother raised you?
+B Nei.|Yes.
+A Ti{H02:L} we mi sai shenesh{H02:R}.|Then you're family.
+# The missing line
+B Ti{H02:L} wora wolurim mi{H02:R}?|Must you enter me among the dead?
+A Ne.|No.
+A Mi{H02:L} yoi ser yel{H02:R} en wolir.|I'll put a name in the birth book.
+B Ti{H02:L} ser shay{H02:R}?|What will you write?
+A Ti sai yel{H02:R}.|Your name.
+B Min{H02:L} ser ten yel{H02:R}.|Let's write two names.
+A Rak{H02:L} yoi ser yel{H02:R}?|Who will write the other one?
+B Mi{H02:L}.|I will.
+B Mi{H02:L} ser mi sai bana sai yel{H02:R}.|I'll write my mother's name.
+A Mi{H02:L} yir nol{H02:R}.|I'll let you speak for yourself.
+# Both names
+B Nekū mãt lous.|There is something left to live for.
+B Mãt melu{R21:UL}.|Remember by the voice.
+A Teluye mi{H02:L} melu{R21:UL} bana{H02:R}.|To remember a mother by her voice.
+B Min{H02:L} yerel.|We sing together.
+A Der{H02:L} zesh, go ram{H02:L} piri.|Heavy the rope, small the hand.
+B Kan ram{H02:L} por tew{H02:R}.|One hand carries the water.
+A Ten ram{H02:L} por mey{H02:R}.|Two hands carry the child.
+B Ten ram{H02:L} ser ten yel{H02:R}.|Two hands write two names.
+A Mi{H02:L} nar ten taran{H02:R}.|I see two mats.
+B Mu taran{H02:L} el.|Neither is empty.

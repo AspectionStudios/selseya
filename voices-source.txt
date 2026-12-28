@@ -1,0 +1,394 @@
+# Kitchen and pantry
+N
+padur stockpot
+padel pot lid
+lomesh cooking spoon
+torin cutting board
+shuba kitchen knife
+mashu mortar for grinding
+mashul pestle
+dinal drinking straw
+mole yeast
+pamu crumb
+tomel crust of bread
+tomul unbaked dough
+tomas flatbread
+nerul tea leaves
+nedul kettle
+tumis bean paste
+balis dried fish
+balash fish bone
+sorn cooking oil
+doga vinegar
+pehu ground pepper
+peshul garlic clove
+nelishul spring onion
+mala soup broth
+lumelun honeycomb
+soth peel
+soriha aftertaste
+kemel cooking fire
+zeha ember
+gulor washing basin
+salah clean dishcloth
+kiral leftover portion
+V
+lomir simmer
+peles peel
+mashur crush
+domir knead
+tomir toast
+nolimel strain a liquid
+nerish infuse
+gulish rinse
+naruhe taste for seasoning
+sheru pour out
+deril wrap up
+madur add seasoning to
+I
+padum boil over
+tomar rise as dough
+zemel smolder
+kile drip
+ADJ
+melir undercooked
+tomesh dry and stale
+nuse overripe
+sulish sour to the taste
+dorel greasy
+pelin crisp
+berin bland
+lomes burnt on the bottom
+# Home and care
+N
+resel courtyard
+shelir door latch
+shelor door hinge
+resun roof beam
+dolen roof leak
+sural window shutter
+nemel windowsill
+taran sleeping mat
+sumel pillowcase
+sumal bedcover
+moral night lamp
+dolin gutter
+gulun drain
+beshel laundry
+beshal clothes peg
+tiram seam
+tirus patch of cloth
+sishal loose thread
+mirul ankle
+gosel wrist
+naris lower eyelid
+shanal earlobe
+yuth chin
+turel kneecap
+basil bruise
+kiran splinter
+shidel scar tissue
+namer sore throat
+shumal stuffy nose
+zihen ache
+hures dizzy spell
+nubel cough medicine
+kezul pressure bandage
+senim dose of medicine
+sumer nap
+meyel cradle
+banur nursing parent
+shenan family friend
+ramul home carer
+taren stepfather
+banel stepmother
+nenu foster child
+V
+shadir tuck in
+sumir rock to sleep
+ramish soothe
+tirusim patch
+mirel tuck away
+nuber swallow whole
+gulam scrub
+besher hang up to dry
+shemul sweep
+sihur dry with a cloth
+I
+sumen snore
+nuhim sneeze
+shumer cough
+morin shiver
+yamar yawn
+girel stretch on waking
+senul get better
+beshir get dressed
+ADJ
+nelish queasy
+bamer hot to the touch
+sumish drowsy
+tiril barefoot and cold
+golir slippery
+nameru hoarse
+narush blurry
+ramen tender to the touch
+# Market and travel
+N
+tanar small change
+tanul advance payment
+tanes refund
+gilem shopping list
+tanim price tag
+birem receipt for payment
+dorul market stall
+doral closing price
+gilor regular customer
+kirun shortfall
+gilus bargain price
+girelta spare part
+pamun packed lunch
+hador queue
+surel entrance fee
+shakir ticket stub
+nerash waiting room
+lames fork in the road
+dunal one-way fare
+rekal return fare
+suyel shortcut
+dorin detour
+baral final stop
+turul stopping place
+sulor arrival time
+wunel delay
+korin ferry route
+ramash mooring post
+deral loose end of rope
+koras boat hull
+balor fishing net
+dolash rain cape
+yorel street corner
+lureh side alley
+dorash back gate
+merk luggage
+kulal freight
+keshul road closure
+V
+tanulir reimburse
+gilel order in advance
+dorinim avoid
+doril trade away
+wunar keep waiting
+sheril unload
+tanur overcharge
+tanesim refund
+birel stamp a ticket
+sorel swap for an equivalent
+ramor moor
+I
+hadum line up
+rekum go back on foot
+shurem drift downstream
+wurem capsize
+korem disembark
+doreth take a detour
+ADJ
+kirish short of money
+gilis affordable
+ramis crowded
+lunin late for an appointment
+wehar available for hire
+dunesh out of service
+# Work and correspondence
+N
+garul work shift
+garel day off
+garen coworker
+yelen handwritten signature
+seris draft of a letter
+serol envelope
+wires unread message
+wirun reply to a letter
+selel margin of a page
+selas footnote
+selur copy of a record
+naril screen
+nolesh handset
+nolunir missed call
+nolal voicemail
+yubal charging cable
+zomal battery charge
+tiral power cut
+sarel signal strength
+kemur meeting place
+samar appointment
+keshal deadline
+dureh estimate of cost
+dorer contract for a job
+melush reminder
+senuhar break from work
+yurul shared responsibility
+larem trainee craft worker
+tharul tutor
+shilin classmate
+bimel reading lesson
+girem toolkit
+derun knot in a cord
+ramel handle of a tool
+V
+seram sign a document
+selum copy by hand
+selurim duplicate
+wirish forward a message
+yubim charge a battery
+nolur dial
+nolirum call back
+yelar spell out
+pemul replace a part
+duner postpone
+samel schedule
+torish tighten
+yiril loosen
+sorin cut short
+shilur rehearse
+I
+serin write back
+nolem ring out
+shiral take a break
+garemul work late
+ADJ
+soram busy with a task
+bimish legible
+serush unsigned
+girish unfinished
+zomes out of charge
+noleshun on the line
+# Company and conflict
+N
+yurel invitation
+sheral shared secret
+nimeh private worry
+shenur childhood friend
+meyur youngest sibling
+tadur eldest sibling
+lumash good news
+maral bad news
+shenir acquaintance
+shelar guest at the door
+ramenul helping hand
+berel apology
+berun second chance
+senuro awkward silence
+ganel compromise
+shemir broken promise
+ganur misunderstanding
+nelir relief
+murun homesickness
+gumer fright
+balar embarrassment
+sorul excuse
+loram debt of gratitude
+shemis confidence shared in private
+yoral public quarrel
+yurim reunion
+nemar suspicion
+melal keepsake
+V
+beram thank publicly
+nimer worry about
+marum disappoint
+giremur admire
+sherum invite home
+lorim welcome back
+yurelir introduce
+shirul cheer up
+sorun contradict
+durim reassure
+nemir doubt
+berinim blame
+ganor convince
+muril long for
+suban praise
+I
+berum apologize
+ganim make peace
+nimum calm down
+gumes panic
+murash feel left out
+yorem quarrel in public
+nemush change one's mind
+sorash pause before answering
+ADJ
+balaru embarrassed
+ganish willing to compromise
+melin nostalgic
+sherish trustworthy
+gumin uneasy
+yurish on good terms
+lorish grateful for hospitality
+berish sorry
+nuris impatient
+# Landscape and time
+N
+dolir drizzle
+dolar downpour
+dolun break in the rain
+worel gust of wind
+woral shelter from wind
+morul first light
+kunel midday heat
+moris sundown
+woresh wind direction
+shelun river bend
+shural sandbank
+thuril headwaters
+borelil shallow water
+mural deep channel
+korul wake of a boat
+lomul smoke from a fire
+womel scent carried on the wind
+sarelun warning signal
+balimel spawning season
+tamel low tide
+tamor high tide
+suner moonrise
+suril footpath
+deresh hanging vine
+telur seedling
+I
+doler drizzle
+wohim blow hard
+tamelir ebb
+tamur flood the banks
+morulir grow light
+shunum fall quiet
+kures thaw
+sirim brighten
+ADJ
+dolish damp from rain
+wori exposed to wind
+burish muddy
+shurish shallow enough to wade
+murish deep underwater
+ADV
+moren at dusk
+kunor at midday
+sirul on waking
+borelu well before sunrise
+yurash in pairs
+lurehe out of sight
+garuhe after work
+wenor at the last moment
+solihe at short notice
+wunore for the time being
+dorene on the way out
+nedur the day before yesterday
+rauri the day after tomorrow
+# Social distance
+ADV
+netha among family
+sorala with permission
+tudor in confidence
+yamesh as a favor
+sorah with respect
+nolumir in a whisper
+yarun in front of witnesses

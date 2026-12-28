@@ -1,0 +1,18 @@
+{
+  "nouns": 947,
+  "verbs": 354,
+  "fresh5000": {
+    "covered": 5000,
+    "labels": 5000,
+    "lexical": 5000
+  },
+  "fixed_host": {
+    "distinct": 151300,
+    "total": 151300,
+    "hosts_with_collisions": 0
+  },
+  "new_dialogue": [
+    1632,
+    1632
+  ]
+}

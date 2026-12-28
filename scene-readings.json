@@ -1,0 +1,3781 @@
+[
+  {
+    "scene": "The morning crossing",
+    "speaker": "A",
+    "text": "Ti{H02:L} ettu laru?",
+    "translation": "Are you ready?",
+    "note": "An interrupted address invites confirmation.",
+    "citation": "ˈlitɪ AYE-TOO-TAH ˈlaru ?",
+    "connected": "ˈlitɪ AYE-TOO-TAH ˈlaru ?",
+    "result": {
+      "force": "ask",
+      "event": {
+        "source": "B",
+        "relation": "laru",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": true,
+      "perspective": {
+        "proposition": "laru",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "ettu",
+        "laru"
+      ],
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "laru"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "The morning crossing",
+    "speaker": "B",
+    "text": "Mi{H02:L} laru.",
+    "translation": "I’m ready.",
+    "note": "The same person now speaks.",
+    "citation": "ˈlimɪ ˈlaru .",
+    "connected": "ˈlimɪ ˈlaru .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "B",
+        "relation": "laru",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": true,
+      "perspective": {
+        "proposition": "laru",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "laru"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "The morning crossing",
+    "speaker": "A",
+    "text": "Rak{H02:L} barim tew{H02:R}?",
+    "translation": "Who brought the water?",
+    "note": "The unknown occupies the source side.",
+    "citation": "ˈlorak ˈbarɪm tɛˈwəla ?",
+    "connected": "ˈlorak ˈbarɪm tɛˈwəla ?",
+    "result": {
+      "force": "ask",
+      "event": {
+        "source": "rak",
+        "target": "tew",
+        "relation": "barim",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": "source",
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "barim",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "barim",
+        "tew"
+      ],
+      "forecast": {
+        "positions": [
+          1,
+          2
+        ],
+        "words": [
+          "rak",
+          "barim"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "The morning crossing",
+    "speaker": "B",
+    "text": "Mi{H02:L}.",
+    "translation": "I did.",
+    "note": "The single source sign recalls the entire question.",
+    "citation": "ˈlimɪ .",
+    "connected": "ˈlimɪ .",
+    "result": {
+      "force": "answer",
+      "event": {
+        "source": "B",
+        "target": "tew",
+        "relation": "barim",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "barim",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [],
+        "words": [],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            2
+          ],
+          "negative": []
+        },
+        "traces": [
+          2
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          1
+        ],
+        "group": [],
+        "visits": [
+          3
+        ],
+        "dependencies": []
+      }
+    }
+  },
+  {
+    "scene": "The morning crossing",
+    "speaker": "A",
+    "text": "Ti{H02:L} nar rak{H02:R} en rama?",
+    "translation": "Who did you see at the landing?",
+    "note": "Now the missing person is on the other side.",
+    "citation": "ˈlitɪ ˈnar raˈkəla ˈɛn ˈrama ?",
+    "connected": "ˈlitɪ ˈnar raˈkəla ɛn ˈrama ?",
+    "result": {
+      "force": "ask",
+      "event": {
+        "source": "B",
+        "target": "rak",
+        "relation": "nar",
+        "frame": [],
+        "adjuncts": {
+          "en": "rama"
+        }
+      },
+      "negative": false,
+      "unknown": "target",
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "nar",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2,
+          3
+        ],
+        "words": [
+          "nar",
+          "rak"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          2,
+          3
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          3,
+          1,
+          0
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "The morning crossing",
+    "speaker": "B",
+    "text": "Shalu{H02:R}.",
+    "translation": "The boatkeeper.",
+    "note": "The landing remains in the answer through the question.",
+    "citation": "ʃaˈlula .",
+    "connected": "ʃaˈlula .",
+    "result": {
+      "force": "answer",
+      "event": {
+        "source": "B",
+        "target": "shalu",
+        "relation": "nar",
+        "frame": [],
+        "adjuncts": {
+          "en": "rama"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "nar",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          1
+        ],
+        "words": [
+          "shalu"
+        ],
+        "proposed_pair": [],
+        "basis": "medial fallback"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            3
+          ],
+          "negative": []
+        },
+        "traces": [
+          3
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          1
+        ],
+        "group": [],
+        "visits": [
+          3
+        ],
+        "dependencies": []
+      }
+    }
+  },
+  {
+    "scene": "The morning crossing",
+    "speaker": "A",
+    "text": "Kora{H02:L} ettu relu en rama?",
+    "translation": "Is the boat still at the landing?",
+    "note": "The question turns to the boat.",
+    "citation": "loˈkora AYE-TOO-TAH ˈrɛlu ˈɛn ˈrama ?",
+    "connected": "loˈkora AYE-TOO-TAH ˈrɛluw ɛn ˈrama ?",
+    "result": {
+      "force": "ask",
+      "event": {
+        "source": "kora",
+        "relation": "relu",
+        "frame": [],
+        "adjuncts": {
+          "en": "rama"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "relu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "relu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "The morning crossing",
+    "speaker": "B",
+    "text": "Ne.",
+    "translation": "No.",
+    "note": "The denial inherits the entire scene.",
+    "citation": "ˈnɛ .",
+    "connected": "ˈnɛ .",
+    "result": {
+      "force": "answer",
+      "event": {
+        "source": "kora",
+        "relation": "relu",
+        "frame": [],
+        "adjuncts": {
+          "en": "rama"
+        }
+      },
+      "negative": true,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "relu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          1
+        ],
+        "words": [
+          "ne"
+        ],
+        "proposed_pair": [],
+        "basis": "medial fallback"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "negative",
+          "positive": [],
+          "negative": [
+            4
+          ]
+        },
+        "traces": [
+          4
+        ]
+      },
+      "recalled": {
+        "source": "kora",
+        "relation": "relu",
+        "frame": [],
+        "adjuncts": {
+          "en": "rama"
+        }
+      },
+      "estimate": {
+        "peaks": [
+          1
+        ],
+        "group": [],
+        "visits": [
+          3
+        ],
+        "dependencies": []
+      }
+    }
+  },
+  {
+    "scene": "The morning crossing",
+    "speaker": "B",
+    "text": "Kora{H02:L} dun ga yela tash.",
+    "translation": "The boat went to town, I heard.",
+    "note": "The report is explicit.",
+    "citation": "loˈkora ˈduŋ ˈga ˈjɛla ˈtaʃ .",
+    "connected": "loˈkora ˈduŋ ga ˈjɛla ˈtaʃ .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "kora",
+        "relation": "dun",
+        "frame": [],
+        "adjuncts": {
+          "ga": "yela"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": "tash",
+      "state": false,
+      "perspective": {
+        "proposition": "dun",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "dun"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            5
+          ],
+          "negative": []
+        },
+        "traces": [
+          5
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "The morning crossing",
+    "speaker": "A",
+    "text": "Min{H02:L} dil ga rum.",
+    "translation": "We’ll walk to the bridge.",
+    "note": "The inclusive pronoun takes the listener along.",
+    "citation": "ˈlimɪn ˈdɪl ˈga ˈrum .",
+    "connected": "ˈlimɪn ˈdɪl ga ˈrum .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "min",
+        "relation": "dil",
+        "frame": [],
+        "adjuncts": {
+          "ga": "rum"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "dil",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "dil"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            6
+          ],
+          "negative": []
+        },
+        "traces": [
+          6
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "At the market",
+    "speaker": "A",
+    "text": "Ti{H02:L} walu shay{H02:R}?",
+    "translation": "What do you want?",
+    "note": "The question leaves the target open.",
+    "citation": "ˈlitɪ ˈwalu ʃaˈjəla ?",
+    "connected": "ˈlitɪ ˈwalu ʃaˈjəla ?",
+    "result": {
+      "force": "ask",
+      "event": {
+        "source": "B",
+        "target": "shay",
+        "relation": "walu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": "target",
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "walu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "walu",
+        "shay"
+      ],
+      "forecast": {
+        "positions": [
+          2,
+          3
+        ],
+        "words": [
+          "walu",
+          "shay"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "At the market",
+    "speaker": "B",
+    "text": "Toma{H02:R}.",
+    "translation": "Bread.",
+    "note": "The answer takes the target dock.",
+    "citation": "toˈmala .",
+    "connected": "toˈmala .",
+    "result": {
+      "force": "answer",
+      "event": {
+        "source": "B",
+        "target": "toma",
+        "relation": "walu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "walu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          1
+        ],
+        "words": [
+          "toma"
+        ],
+        "proposed_pair": [],
+        "basis": "medial fallback"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          1
+        ],
+        "group": [],
+        "visits": [
+          3
+        ],
+        "dependencies": []
+      }
+    }
+  },
+  {
+    "scene": "At the market",
+    "speaker": "A",
+    "text": "Ti{H02:L} ettu walu neru{H02:R}?",
+    "translation": "Do you want tea?",
+    "note": "The listener may accept or refuse.",
+    "citation": "ˈlitɪ AYE-TOO-TAH ˈwalu nɛˈrula ?",
+    "connected": "ˈlitɪ AYE-TOO-TAH ˈwalu nɛˈrula ?",
+    "result": {
+      "force": "ask",
+      "event": {
+        "source": "B",
+        "target": "neru",
+        "relation": "walu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "walu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "walu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "At the market",
+    "speaker": "B",
+    "text": "Mi{H02:L} walu neru{H02:R}.",
+    "translation": "I’d like tea.",
+    "note": "The offer is taken up explicitly.",
+    "citation": "ˈlimɪ ˈwalu nɛˈrula .",
+    "connected": "ˈlimɪ ˈwalu nɛˈrula .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "B",
+        "target": "neru",
+        "relation": "walu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "walu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "walu",
+        "neru"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "walu"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "open_slot": "source",
+      "retained": [
+        "relation",
+        "target"
+      ],
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            2
+          ],
+          "negative": []
+        },
+        "traces": [
+          2
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "At the market",
+    "speaker": "A",
+    "text": "Mi{H02:L} pu ten hama{H02:R} ga ti.",
+    "translation": "I’ll give you two cups.",
+    "note": "The numeral scopes over cups. The recipient is separate.",
+    "citation": "ˈlimɪ ˈpu ˈtɛn haˈmala ˈga ˈtɪ .",
+    "connected": "ˈlimɪ ˈpu ˈtɛn haˈmala ga ˈtɪ .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "target": {
+          "head": "hama",
+          "modifiers": [
+            "ten"
+          ]
+        },
+        "relation": "pu",
+        "frame": [],
+        "adjuncts": {
+          "ga": "B"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "pu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "pu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            3
+          ],
+          "negative": []
+        },
+        "traces": [
+          3
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3,
+          2,
+          1,
+          0,
+          0
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "At the market",
+    "speaker": "B",
+    "text": "Kan hama{H02:L} kes.",
+    "translation": "One cup is broken.",
+    "note": "The same vessel now bears a state.",
+    "citation": "ˈkan loˈhama ˈkɛs .",
+    "connected": "ˈkan loˈhama ˈkɛs .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": {
+          "head": "hama",
+          "modifiers": [
+            "kan"
+          ]
+        },
+        "relation": "kes",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": true,
+      "perspective": {
+        "proposition": "kes",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "hama",
+        "kes"
+      ],
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "kes"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            4
+          ],
+          "negative": []
+        },
+        "traces": [
+          4
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "At the market",
+    "speaker": "A",
+    "text": "Mi{H02:L} pem lu{H02:R} tara.",
+    "translation": "I’ll fix it soon.",
+    "note": "The cup becomes the object of repair.",
+    "citation": "ˈlimɪ ˈpɛm ˈlulo ˈtara .",
+    "connected": "ˈlimɪ ˈpɛm ˈlulo ˈtara .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "target": "lu",
+        "relation": "pem",
+        "frame": [
+          "tara"
+        ]
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "pem",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "pem"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            5
+          ],
+          "negative": []
+        },
+        "traces": [
+          5
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "At the market",
+    "speaker": "B",
+    "text": "Ti{H02:L} ne pem lu{H02:R}!",
+    "translation": "Don’t repair it!",
+    "note": "The injunction takes scope over the denial.",
+    "citation": "ˈlitɪ ˈnɛ ˈpɛm ˈlulo !",
+    "connected": "ˈlitɪ nɛ ˈpɛm ˈlulo !",
+    "result": {
+      "force": "directive",
+      "event": {
+        "source": "A",
+        "target": "lu",
+        "relation": "pem",
+        "frame": []
+      },
+      "negative": true,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "pem",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "pem"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "At the market",
+    "speaker": "B",
+    "text": "Mi{H02:L} walu yo hama{H02:R}.",
+    "translation": "I want that cup.",
+    "note": "The distal determiner selects a different cup.",
+    "citation": "ˈlimɪ ˈwalu ˈjo haˈmala .",
+    "connected": "ˈlimɪ ˈwalu ˈjo haˈmala .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "B",
+        "target": {
+          "head": "hama",
+          "modifiers": [
+            "yo"
+          ]
+        },
+        "relation": "walu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "walu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "walu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            6
+          ],
+          "negative": []
+        },
+        "traces": [
+          6
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "At the market",
+    "speaker": "A",
+    "text": "Lambu mazkad lambu mazkad.",
+    "translation": "I get it. I get it.",
+    "note": "The alternating pattern acknowledges understanding.",
+    "citation": "LAH-MAH-BAH-HOO MAH-ZUH-AH-KAH-DEE LAH-MAH-BAH-HOO MAH-ZUH-AH-KAH-DEE .",
+    "connected": "LAH-MAH-BAH-HOO MAH-ZUH-AH-KAH-DEE LAH-MAH-BAH-HOO MAH-ZUH-AH-KAH-DEE .",
+    "result": {
+      "force": "understanding",
+      "context": {
+        "self": {
+          "speaker": "A",
+          "position": 3,
+          "visited": true
+        },
+        "other": {
+          "listener": "B",
+          "basis": 10,
+          "position": 4,
+          "inherits": [
+            1,
+            2,
+            3
+          ]
+        },
+        "arrangement": "alternating",
+        "tree": [
+          [
+            "lambu",
+            "mazkad"
+          ],
+          [
+            "lambu",
+            "mazkad"
+          ]
+        ],
+        "reading": "understanding"
+      },
+      "steps": [
+        {
+          "at": 1,
+          "word": "lambu",
+          "count": 1,
+          "force": "self-recognition",
+          "effects": {
+            "self": {
+              "speaker": "A",
+              "position": 1,
+              "visited": true
+            }
+          }
+        },
+        {
+          "at": 2,
+          "word": "mazkad",
+          "count": 1,
+          "force": "recognition with implied self-knowledge",
+          "effects": {
+            "other": {
+              "listener": "B",
+              "basis": 10,
+              "position": 2
+            }
+          }
+        },
+        {
+          "at": 3,
+          "word": "lambu",
+          "count": 1,
+          "force": "self-recognition",
+          "effects": {
+            "self": {
+              "speaker": "A",
+              "position": 3,
+              "visited": true
+            }
+          }
+        },
+        {
+          "at": 4,
+          "word": "mazkad",
+          "count": 1,
+          "force": "recognition with implied self-knowledge",
+          "effects": {
+            "other": {
+              "listener": "B",
+              "basis": 10,
+              "position": 4,
+              "inherits": [
+                1,
+                2,
+                3
+              ]
+            }
+          }
+        }
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "mazkad"
+        ],
+        "proposed_pair": [],
+        "basis": "medial fallback"
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "When the fever broke",
+    "speaker": "A",
+    "text": "Mey{H02:L} ettu sum?",
+    "translation": "Is the child asleep?",
+    "note": "The child is the bearer of sleep.",
+    "citation": "lɛˈmɛjə AYE-TOO-TAH ˈsum ?",
+    "connected": "lɛˈmɛjə AYE-TOO-TAH ˈsum ?",
+    "result": {
+      "force": "ask",
+      "event": {
+        "source": "mey",
+        "relation": "sum",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "sum",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "ettu",
+        "sum"
+      ],
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "sum"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "When the fever broke",
+    "speaker": "B",
+    "text": "Na{H02:L} sum en posh.",
+    "translation": "They’re asleep in the room.",
+    "note": "The child remains salient.",
+    "citation": "ˈlona ˈsum ˈɛm ˈpoʃ .",
+    "connected": "ˈlona ˈsum ɛm ˈpoʃ .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "na",
+        "relation": "sum",
+        "frame": [],
+        "adjuncts": {
+          "en": "posh"
+        }
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "sum",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "sum"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "When the fever broke",
+    "speaker": "A",
+    "text": "Rak{H02:L} yal runa{H02:R}?",
+    "translation": "Who called the healer?",
+    "note": "The caller is open.",
+    "citation": "ˈlorak ˈjal ruˈnalo ?",
+    "connected": "ˈlorak ˈjal ruˈnalo ?",
+    "result": {
+      "force": "ask",
+      "event": {
+        "source": "rak",
+        "target": "runa",
+        "relation": "yal",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": "source",
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "yal",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "yal",
+        "runa"
+      ],
+      "forecast": {
+        "positions": [
+          1,
+          2
+        ],
+        "words": [
+          "rak",
+          "yal"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "When the fever broke",
+    "speaker": "B",
+    "text": "Bana{H02:L}.",
+    "translation": "Mother did.",
+    "note": "The answer supplies a caller.",
+    "citation": "loˈbana .",
+    "connected": "loˈbana .",
+    "result": {
+      "force": "answer",
+      "event": {
+        "source": "bana",
+        "target": "runa",
+        "relation": "yal",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "yal",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [],
+        "words": [],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            2
+          ],
+          "negative": []
+        },
+        "traces": [
+          2
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          1
+        ],
+        "group": [],
+        "visits": [
+          3
+        ],
+        "dependencies": []
+      }
+    }
+  },
+  {
+    "scene": "When the fever broke",
+    "speaker": "A",
+    "text": "Runa{H02:L} ettu sul?",
+    "translation": "Did the healer come?",
+    "note": "The prior target becomes a source.",
+    "citation": "luˈruna AYE-TOO-TAH ˈsul ?",
+    "connected": "luˈruna AYE-TOO-TAH ˈsul ?",
+    "result": {
+      "force": "ask",
+      "event": {
+        "source": "runa",
+        "relation": "sul",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "sul",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "ettu",
+        "sul"
+      ],
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "sul"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "When the fever broke",
+    "speaker": "B",
+    "text": "Runa{H02:L} sul oren.",
+    "translation": "The healer came. I saw it.",
+    "note": "Direct evidence closes the exchange.",
+    "citation": "luˈruna ˈsul ˈorɛn .",
+    "connected": "luˈruna ˈsul ˈorɛn .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "runa",
+        "relation": "sul",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": "oren",
+      "state": false,
+      "perspective": {
+        "proposition": "sul",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "sul",
+        "oren"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "sul"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            3
+          ],
+          "negative": []
+        },
+        "traces": [
+          3
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "When the fever broke",
+    "speaker": "B",
+    "text": "Mey{H02:L} sir.",
+    "translation": "The child woke up.",
+    "note": "The narrative moves ahead.",
+    "citation": "lɛˈmɛjə ˈsɪr .",
+    "connected": "lɛˈmɛjə ˈsɪr .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "mey",
+        "relation": "sir",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "sir",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "sir"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            4
+          ],
+          "negative": []
+        },
+        "traces": [
+          4
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "When the fever broke",
+    "speaker": "B",
+    "text": "Na{H02:L} din tew{H02:R}.",
+    "translation": "They drank water.",
+    "note": "The child continues as the topic.",
+    "citation": "ˈlona ˈdɪn tɛˈwəla .",
+    "connected": "ˈlona ˈdɪn tɛˈwəla .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "na",
+        "target": "tew",
+        "relation": "din",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "din",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "din",
+        "tew"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "din"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "open_slot": "source",
+      "retained": [
+        "relation",
+        "target"
+      ],
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            5
+          ],
+          "negative": []
+        },
+        "traces": [
+          5
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "When the fever broke",
+    "speaker": "A",
+    "text": "Ti{H02:L} ettu dunel?",
+    "translation": "Are you tired?",
+    "note": "The speaker turns from child to caregiver.",
+    "citation": "ˈlitɪ AYE-TOO-TAH ˈdunɛl ?",
+    "connected": "ˈlitɪ AYE-TOO-TAH ˈdunɛl ?",
+    "result": {
+      "force": "ask",
+      "event": {
+        "source": "B",
+        "relation": "dunel",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": true,
+      "perspective": {
+        "proposition": "dunel",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "ettu",
+        "dunel"
+      ],
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "dunel"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "proposed_motion": null,
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        }
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "When the fever broke",
+    "speaker": "B",
+    "text": "Mi{H02:L} dunel.",
+    "translation": "I’m tired.",
+    "note": "The caregiver answers directly.",
+    "citation": "ˈlimɪ ˈdunɛl .",
+    "connected": "ˈlimɪ ˈdunɛl .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "B",
+        "relation": "dunel",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": true,
+      "perspective": {
+        "proposition": "dunel",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": null,
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "dunel"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            6
+          ],
+          "negative": []
+        },
+        "traces": [
+          6
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [],
+        "visits": [
+          2,
+          3
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "What survived",
+    "speaker": "A",
+    "text": "Waggamashami ettu hoyoyin.",
+    "translation": "There you are. Hello.",
+    "note": "The experience stops and its record survives.",
+    "citation": "WAH-GEE-HAH-MAH-SHEE-MAH-HEE-ME AYE-TOO-TAH HOY-OH-YEE-IN .",
+    "connected": "WAH-GEE-HAH-MAH-SHEE-MAH-HEE-ME AYE-TOO-TAH HOY-OH-YEE-IN .",
+    "result": {
+      "force": "greet after return",
+      "experience": "orbit evoked by A",
+      "stopped": true,
+      "context": {
+        "orbit": {
+          "source": "induced",
+          "episode": 1,
+          "by": "A",
+          "listener": "B",
+          "status": "retained",
+          "departure": [],
+          "orbit": false,
+          "excursion": [
+            [
+              "near",
+              [],
+              false,
+              false
+            ],
+            [
+              "orbit",
+              [],
+              true,
+              false
+            ],
+            [
+              "back",
+              [],
+              false,
+              false
+            ]
+          ],
+          "waypoint": []
+        },
+        "group": [
+          2,
+          3
+        ]
+      },
+      "steps": [
+        {
+          "at": 1,
+          "word": "waggamashami",
+          "count": 1,
+          "force": "induce",
+          "effects": {
+            "orbit": {
+              "source": "induced",
+              "episode": 1,
+              "by": "A",
+              "listener": "B",
+              "status": "live",
+              "departure": [],
+              "orbit": false,
+              "excursion": [
+                [
+                  "near",
+                  [],
+                  false,
+                  false
+                ],
+                [
+                  "orbit",
+                  [],
+                  true,
+                  false
+                ],
+                [
+                  "back",
+                  [],
+                  false,
+                  false
+                ]
+              ],
+              "waypoint": []
+            }
+          }
+        },
+        {
+          "at": 2,
+          "word": "ettu",
+          "count": 1,
+          "force": "stop",
+          "effects": {
+            "orbit": {
+              "source": "induced",
+              "episode": 1,
+              "by": "A",
+              "listener": "B",
+              "status": "retained",
+              "departure": [],
+              "orbit": false,
+              "excursion": [
+                [
+                  "near",
+                  [],
+                  false,
+                  false
+                ],
+                [
+                  "orbit",
+                  [],
+                  true,
+                  false
+                ],
+                [
+                  "back",
+                  [],
+                  false,
+                  false
+                ]
+              ],
+              "waypoint": []
+            }
+          }
+        },
+        {
+          "at": 3,
+          "word": "hoyoyin",
+          "count": 1,
+          "force": "greeting",
+          "effects": {}
+        }
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "ettu"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "medial fallback"
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "What survived",
+    "speaker": "B",
+    "text": "Hoyoyin hoyoyin hoyoyin hoyoyin.",
+    "translation": "Hello after all this time.",
+    "note": "The fourth greeting signals reunion.",
+    "citation": "HOY-OH-YEE-IN HOY-OH-YEE-IN HOY-OH-YEE-IN HOY-OH-YEE-IN .",
+    "connected": "HOY-OH-YEE-IN HOY-OH-YEE-IN HOY-OH-YEE-IN HOY-OH-YEE-IN .",
+    "result": {
+      "force": "repetition",
+      "source": "repetition table",
+      "effect": "reunion",
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "hoyoyin"
+        ],
+        "proposed_pair": [],
+        "basis": "medial fallback"
+      },
+      "context": {
+        "recursion": [
+          {
+            "stage": 1,
+            "operation": "apply",
+            "inputs": []
+          },
+          {
+            "stage": 2,
+            "operation": "apply",
+            "inputs": [
+              1
+            ]
+          },
+          {
+            "stage": 3,
+            "operation": "apply",
+            "inputs": [
+              2
+            ]
+          },
+          {
+            "stage": 4,
+            "operation": "apply",
+            "inputs": [
+              3
+            ]
+          }
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": []
+      }
+    }
+  },
+  {
+    "scene": "What survived",
+    "speaker": "A",
+    "text": "Asnakazé thiel nekū mãt lous.",
+    "translation": "Remember that feeling. There is something to live to do.",
+    "note": "The earlier record frames a still-open action.",
+    "citation": "AH-SUH-NAH-EEH-KAH-AYE-ZEH Thy-KNEE-EEL NEH-ZUH-KUH-OO-USS MAH-EH-OH-AH-TUH LO-WAH-HAH-OW-ASS .",
+    "connected": "AH-SUH-NAH-EEH-KAH-AYE-ZEH Thy-KNEE-EEL NEH-ZUH-KUH-OO-USS MAH-EH-OH-AH-TUH LO-WAH-HAH-OW-ASS .",
+    "result": {
+      "force": "open purpose",
+      "operations": [
+        "narrow",
+        "action"
+      ],
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "nekū"
+        ],
+        "proposed_pair": [],
+        "basis": "medial fallback"
+      },
+      "ground": "orbit evoked by A",
+      "scope": "prospective",
+      "purpose_context": {
+        "ground": {
+          "source": "induced",
+          "episode": 1,
+          "by": "A",
+          "listener": "B",
+          "status": "retained",
+          "departure": [],
+          "orbit": false,
+          "excursion": [
+            [
+              "near",
+              [],
+              false,
+              false
+            ],
+            [
+              "orbit",
+              [],
+              true,
+              false
+            ],
+            [
+              "back",
+              [],
+              false,
+              false
+            ]
+          ],
+          "waypoint": []
+        },
+        "layers": [
+          "subset of (possible purposes)",
+          "actions within (subset of (possible purposes))"
+        ]
+      },
+      "transition": true,
+      "context": {
+        "appeal": {
+          "source": "induced",
+          "episode": 1,
+          "by": "A",
+          "listener": "B",
+          "status": "retained",
+          "departure": [],
+          "orbit": false,
+          "excursion": [
+            [
+              "near",
+              [],
+              false,
+              false
+            ],
+            [
+              "orbit",
+              [],
+              true,
+              false
+            ],
+            [
+              "back",
+              [],
+              false,
+              false
+            ]
+          ],
+          "waypoint": []
+        },
+        "shift": 1
+      },
+      "steps": [
+        {
+          "at": 1,
+          "word": "asnakazé",
+          "count": 1,
+          "force": "preduction",
+          "effects": {
+            "appeal": {
+              "source": "induced",
+              "episode": 1,
+              "by": "A",
+              "listener": "B",
+              "status": "retained",
+              "departure": [],
+              "orbit": false,
+              "excursion": [
+                [
+                  "near",
+                  [],
+                  false,
+                  false
+                ],
+                [
+                  "orbit",
+                  [],
+                  true,
+                  false
+                ],
+                [
+                  "back",
+                  [],
+                  false,
+                  false
+                ]
+              ],
+              "waypoint": []
+            }
+          }
+        },
+        {
+          "at": 2,
+          "word": "thiel",
+          "count": 1,
+          "force": "transition",
+          "effects": {
+            "shift": 1
+          }
+        },
+        {
+          "at": 3,
+          "word": "nekū",
+          "count": 1,
+          "force": "open purpose",
+          "effects": {},
+          "scope": []
+        },
+        {
+          "at": 4,
+          "word": "mãt",
+          "count": 1,
+          "force": "open purpose",
+          "effects": {},
+          "scope": [
+            "narrow"
+          ]
+        },
+        {
+          "at": 5,
+          "word": "lous",
+          "count": 1,
+          "force": "open purpose",
+          "effects": {},
+          "scope": [
+            "narrow",
+            "action"
+          ]
+        }
+      ],
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2,
+          1
+        ],
+        "dependencies": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "What survived",
+    "speaker": "B",
+    "text": "Nekū mi{H02:L} melu ti{H02:R}.",
+    "translation": "I have to live to remember you.",
+    "note": "The listener names the action.",
+    "citation": "NEH-ZUH-KUH-OO-USS ˈlimɪ ˈmɛlu ˈtɪlɪ .",
+    "connected": "NEH-ZUH-KUH-OO-USS ˈlimɪ ˈmɛlu ˈtɪlɪ .",
+    "result": {
+      "force": "named purpose",
+      "operations": [
+        "narrow",
+        "action"
+      ],
+      "forecast": {
+        "positions": [
+          3
+        ],
+        "words": [
+          "melu"
+        ],
+        "proposed_pair": [],
+        "basis": "relation and any interrogative"
+      },
+      "ground": "orbit evoked by A",
+      "scope": "prospective",
+      "purpose_context": {
+        "ground": {
+          "source": "induced",
+          "episode": 1,
+          "by": "A",
+          "listener": "B",
+          "status": "retained",
+          "departure": [],
+          "orbit": false,
+          "excursion": [
+            [
+              "near",
+              [],
+              false,
+              false
+            ],
+            [
+              "orbit",
+              [],
+              true,
+              false
+            ],
+            [
+              "back",
+              [],
+              false,
+              false
+            ]
+          ],
+          "waypoint": []
+        },
+        "layers": [
+          "subset of (possible purposes)",
+          "actions within (subset of (possible purposes))"
+        ]
+      },
+      "transition": true,
+      "value": {
+        "force": "assert",
+        "event": {
+          "source": "B",
+          "target": "A",
+          "relation": "melu",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null,
+        "evidence": null,
+        "state": false,
+        "perspective": {
+          "proposition": "melu",
+          "position": [
+            0,
+            0
+          ],
+          "construal": []
+        },
+        "group": [
+          "melu",
+          "ti"
+        ]
+      },
+      "context": {
+        "proposed_motion": null,
+        "introduction": {}
+      },
+      "estimate": {
+        "peaks": [
+          3
+        ],
+        "group": [],
+        "visits": [
+          1,
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      "introduction": "nekū",
+      "steps": []
+    }
+  },
+  {
+    "scene": "What survived",
+    "speaker": "A",
+    "text": "Ti{H02:R} melu mi{H02:L}.",
+    "translation": "You, I remember.",
+    "note": "The speaker puts the remembered person first.",
+    "citation": "ˈtɪlɪ ˈmɛlu ˈlimɪ .",
+    "connected": "ˈtɪlɪ ˈmɛlu ˈlimɪ .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "target": "B",
+        "source": "A",
+        "relation": "melu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "melu",
+        "position": [
+          0,
+          0
+        ],
+        "construal": []
+      },
+      "group": [
+        "melu",
+        "mi"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "melu"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "open_slot": "target",
+      "retained": [
+        "relation",
+        "source"
+      ],
+      "context": {
+        "route": [],
+        "endpoint": [
+          0,
+          0
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "traces": [
+          1
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "What survived",
+    "speaker": "B",
+    "text": "Mi{H02:L} melu{V03:D} ti{H02:R}.",
+    "translation": "I remember you through a trace you left.",
+    "note": "The lower fusion locates memory in a trace.",
+    "citation": "ˈlimɪ məˈluhə ˈtɪlɪ .",
+    "connected": "ˈlimɪ məˈluhə hˈtɪlɪ .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "B",
+        "target": "A",
+        "relation": "melu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "melu",
+        "construal": [
+          "V03:D"
+        ],
+        "position": [
+          0,
+          -1
+        ],
+        "arms": [
+          [
+            0,
+            -1
+          ]
+        ],
+        "interpretation": [
+          "inscription"
+        ],
+        "docks": [
+          {
+            "sign": "V03",
+            "path": "D",
+            "cell": 1
+          }
+        ]
+      },
+      "group": [
+        "melu",
+        "ti"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "melu"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "open_slot": "source",
+      "retained": [
+        "relation",
+        "target"
+      ],
+      "context": {
+        "route": [
+          "V03:D"
+        ],
+        "endpoint": [
+          0,
+          -1
+        ],
+        "arms": [
+          [
+            0,
+            -1
+          ]
+        ],
+        "interpretation": [
+          "inscription"
+        ],
+        "docks": [
+          {
+            "sign": "V03",
+            "path": "D",
+            "cell": 1
+          }
+        ],
+        "prior_support": {
+          "status": "neither",
+          "positive": [],
+          "negative": []
+        },
+        "movement": {
+          "subject": "B",
+          "before": "unlocated",
+          "phase": "at below · witnessed at a distance",
+          "orbit": false,
+          "path": [
+            "atD"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              0,
+              -1
+            ]
+          ],
+          "frames": [
+            [
+              "atD",
+              [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            2
+          ],
+          "negative": []
+        },
+        "traces": [
+          2
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "What survived",
+    "speaker": "A",
+    "text": "Mi{H02:L} melu{V03:U} ti{H02:R}.",
+    "translation": "I remember you in my mind.",
+    "note": "The upper fusion locates memory in recollection.",
+    "citation": "ˈlimɪ hiˈmilu ˈtɪlɪ .",
+    "connected": "ˈlimɪj hiˈmilu ˈtɪlɪ .",
+    "result": {
+      "force": "assert",
+      "event": {
+        "source": "A",
+        "target": "B",
+        "relation": "melu",
+        "frame": []
+      },
+      "negative": false,
+      "unknown": null,
+      "evidence": null,
+      "state": false,
+      "perspective": {
+        "proposition": "melu",
+        "construal": [
+          "V03:U"
+        ],
+        "position": [
+          0,
+          1
+        ],
+        "arms": [
+          [
+            0,
+            1
+          ]
+        ],
+        "interpretation": [
+          "recollection"
+        ],
+        "docks": [
+          {
+            "sign": "V03",
+            "path": "U",
+            "cell": 1
+          }
+        ]
+      },
+      "group": [
+        "melu",
+        "ti"
+      ],
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "melu"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "relation and any interrogative"
+      },
+      "open_slot": "source",
+      "retained": [
+        "relation",
+        "target"
+      ],
+      "context": {
+        "route": [
+          "V03:U"
+        ],
+        "endpoint": [
+          0,
+          1
+        ],
+        "arms": [
+          [
+            0,
+            1
+          ]
+        ],
+        "interpretation": [
+          "recollection"
+        ],
+        "docks": [
+          {
+            "sign": "V03",
+            "path": "U",
+            "cell": 1
+          }
+        ],
+        "prior_support": {
+          "status": "positive",
+          "positive": [
+            1
+          ],
+          "negative": []
+        },
+        "movement": {
+          "subject": "A",
+          "before": "unlocated",
+          "phase": "at above · coming into awareness",
+          "orbit": false,
+          "path": [
+            "atU"
+          ],
+          "recognized": false,
+          "places": [
+            [
+              0,
+              1
+            ]
+          ],
+          "frames": [
+            [
+              "atU",
+              [
+                [
+                  0,
+                  1
+                ]
+              ],
+              false,
+              false
+            ]
+          ],
+          "adopted": true
+        },
+        "support": {
+          "status": "positive",
+          "positive": [
+            1,
+            3
+          ],
+          "negative": []
+        },
+        "traces": [
+          3
+        ]
+      },
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "What survived",
+    "speaker": "B",
+    "text": "Hoyoyin ettu waggamashami?",
+    "translation": "Who are you?",
+    "note": "The reversed greeting asks for identity.",
+    "citation": "HOY-OH-YEE-IN AYE-TOO-TAH WAH-GEE-HAH-MAH-SHEE-MAH-HEE-ME ?",
+    "connected": "HOY-OH-YEE-IN AYE-TOO-TAH WAH-GEE-HAH-MAH-SHEE-MAH-HEE-ME ?",
+    "result": {
+      "force": "ask identity",
+      "forecast": {
+        "positions": [
+          2
+        ],
+        "words": [
+          "ettu"
+        ],
+        "proposed_pair": [
+          2,
+          3
+        ],
+        "basis": "medial fallback"
+      },
+      "context": {},
+      "estimate": {
+        "peaks": [
+          2
+        ],
+        "group": [
+          2,
+          3
+        ],
+        "visits": [
+          2,
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "What survived",
+    "speaker": "A",
+    "text": "Lambu mazkad.",
+    "translation": "I know what I am. So I know what you are, too.",
+    "note": "The answer turns self-recognition outward.",
+    "citation": "LAH-MAH-BAH-HOO MAH-ZUH-AH-KAH-DEE .",
+    "connected": "LAH-MAH-BAH-HOO MAH-ZUH-AH-KAH-DEE .",
+    "result": {
+      "force": "recognize the other through self-recognition",
+      "context": {
+        "self": {
+          "speaker": "A",
+          "position": 1,
+          "visited": true
+        },
+        "other": {
+          "listener": "B",
+          "basis": 9,
+          "position": 2,
+          "through": {
+            "source": "induced",
+            "episode": 1,
+            "by": "A",
+            "listener": "B",
+            "status": "retained",
+            "departure": [],
+            "orbit": false,
+            "excursion": [
+              [
+                "near",
+                [],
+                false,
+                false
+              ],
+              [
+                "orbit",
+                [],
+                true,
+                false
+              ],
+              [
+                "back",
+                [],
+                false,
+                false
+              ]
+            ],
+            "waypoint": []
+          },
+          "inherits": [
+            1
+          ]
+        }
+      },
+      "steps": [
+        {
+          "at": 1,
+          "word": "lambu",
+          "count": 1,
+          "force": "self-recognition",
+          "effects": {
+            "self": {
+              "speaker": "A",
+              "position": 1,
+              "visited": true
+            }
+          }
+        },
+        {
+          "at": 2,
+          "word": "mazkad",
+          "count": 1,
+          "force": "recognition with implied self-knowledge",
+          "effects": {
+            "other": {
+              "listener": "B",
+              "basis": 9,
+              "position": 2,
+              "through": {
+                "source": "induced",
+                "episode": 1,
+                "by": "A",
+                "listener": "B",
+                "status": "retained",
+                "departure": [],
+                "orbit": false,
+                "excursion": [
+                  [
+                    "near",
+                    [],
+                    false,
+                    false
+                  ],
+                  [
+                    "orbit",
+                    [],
+                    true,
+                    false
+                  ],
+                  [
+                    "back",
+                    [],
+                    false,
+                    false
+                  ]
+                ],
+                "waypoint": []
+              },
+              "inherits": [
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "forecast": {
+        "positions": [
+          1
+        ],
+        "words": [
+          "lambu"
+        ],
+        "proposed_pair": [],
+        "basis": "medial fallback"
+      },
+      "estimate": {
+        "peaks": [
+          1
+        ],
+        "group": [],
+        "visits": [
+          3,
+          2
+        ],
+        "dependencies": [
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "scene": "What survived",
+    "speaker": "B",
+    "text": "Hoyoyin waggamashami.",
+    "translation": "We both know.",
+    "note": "The two acknowledge shared knowledge.",
+    "citation": "HOY-OH-YEE-IN WAH-GEE-HAH-MAH-SHEE-MAH-HEE-ME .",
+    "connected": "HOY-OH-YEE-IN WAH-GEE-HAH-MAH-SHEE-MAH-HEE-ME .",
+    "result": {
+      "force": "acknowledge shared knowledge",
+      "forecast": {
+        "positions": [
+          1
+        ],
+        "words": [
+          "hoyoyin"
+        ],
+        "proposed_pair": [],
+        "basis": "medial fallback"
+      },
+      "context": {},
+      "estimate": {
+        "peaks": [
+          1
+        ],
+        "group": [],
+        "visits": [
+          3,
+          2
+        ],
+        "dependencies": []
+      }
+    }
+  }
+]

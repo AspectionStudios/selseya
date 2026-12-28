@@ -1,0 +1,25 @@
+case	reading order	contacts	anchors or grouping
+ABC	lambu mazkad asnakazé	1 2 2	Mazkad anchor. Asnakazé receives strongest two contacts. A B C C B.
+ABCD	lambu mazkad asnakazé nekū	1 4 3 1	Mazkad anchor. User confirmed back-and-forth between B and C. A=1 inferred.
+ABCDE	lambu mazkad asnakazé nekū mãt	2 2 3 2 1	Asnakazé anchor. A B C D E D C B A C confirmed.
+ABCDEF	lambu mazkad asnakazé nekū mãt lous	1 2 3 2 1 0	Asnakazé anchor. Lous influences.
+ABCDEFG	lambu mazkad asnakazé nekū mãt lous thiel	1 2 3 3 2 1 0	Asnakazé and Nekū anchor simultaneously. Thiel influences.
+ABCDEFGH	lambu mazkad asnakazé nekū mãt lous thiel ettu	1 2 3 3 2 2 1 0	Asnakazé and Nekū retained in prior analysis. Ettu influences.
+ABCDEFGHI	lambu mazkad asnakazé nekū mãt lous thiel ettu hoyoyin	1 3 3 3 2 2 0 2 3	Mazkad and Asnakazé anchor.
+ABCDEFGHIJ	lambu mazkad asnakazé nekū mãt lous thiel ettu hoyoyin waggamashami	1 3 3 3 2 2 2 1 3 4	Mazkad and Asnakazé anchor simultaneously.
+original	waggamashami ettu hoyoyin thiel nekū mãt lous asnakazé lambu mazkad	2 1 3 0 1 1 1 3 1 3	Asnakazé and Mazkad anchor simultaneously.
+omit mazkad	waggamashami ettu hoyoyin thiel nekū mãt lous asnakazé lambu	3 1 3 1 2 2 1 3 0	Only Waggamashami anchors.
+omit asnakazé	waggamashami ettu hoyoyin thiel nekū mãt lous lambu mazkad	3 2 3 2 1 1 0 2 3	Waggamashami and Mazkad anchor simultaneously.
+omit both	waggamashami ettu hoyoyin thiel nekū mãt lous lambu	3 1 3 2 2 1 0 0	Only Waggamashami anchors.
+continuation	waggamashami asnakazé mazkad	2 3 2	Asnakazé and Mazkad are nearby simultaneous anchors.
+continuation	asnakazé waggamashami mazkad	2 3 2	Waggamashami and Mazkad group. Simultaneity drops away.
+continuation	waggamashami mazkad asnakazé	2 3 2	Mazkad and Asnakazé group.
+continuation	mazkad asnakazé waggamashami	? 3 ?	Asnakazé and Waggamashami group.
+continuation	asnakazé mazkad waggamashami	? 3 ?	Mazkad and Waggamashami group.
+continuation	mazkad waggamashami asnakazé	? 3 ?	Waggamashami and Asnakazé group.
+continuation	nekū mãt lous	? 3 ?	Mãt and Lous group. Initial answer was 'same as earlier test'.
+continuation	lous mãt nekū	? 3 ?	Mãt and Nekū group. User described the pattern as order-independent in this trio.
+continuation	waggamashami asnakazé mazkad lambu	2 3 3 1	Asnakazé and Mazkad group.
+continuation	waggamashami asnakazé mazkad lambu hoyoyin	2 3 3 1 0	Asnakazé and Mazkad group. Hoyoyin influences.
+continuation	waggamashami asnakazé mazkad hoyoyin lambu	2 3 3 1 0	Asnakazé and Mazkad group. Lambu confirmed at zero, full vector inferred from 'same thing'.
+continuation	waggamashami asnakazé hoyoyin mazkad lambu	? 3 2 3 ?	Asnakazé and Hoyoyin group.

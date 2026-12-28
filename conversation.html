@@ -1,0 +1,363 @@
+<style>
+#live{margin:20px 0 36px;font:16px/1.45 system-ui;color:#2c332e;overflow-wrap:anywhere}
+#live h2{font:32px/1.1 Georgia;margin:12px 0}
+#live p{margin:7px 0}
+#live .bar{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:9px 0}
+#live :is(button,select,textarea){font:15px/1.35 system-ui;border-radius:5px;border:1px solid #acac96;color:#203b34;background:#fffaf0;max-width:100%;padding:7px 10px;cursor:pointer}
+#live textarea{width:100%;cursor:text;resize:vertical;display:block}
+#live button:is(.active,.main){background:#1b584d;color:white;border-color:#1b584d}
+#live button:hover{border-color:#1b584d}
+#live .bar select:first-child{flex:auto}
+#live .tab{display:flex;gap:5px;flex-wrap:wrap}
+#live .bad{color:#96351e;border:1px solid #96351e}
+#live #issue{color:#8c311a;font-weight:600}
+#live .card{background:#fffbf2;border:1px solid #cfbfa2;padding:14px;border-radius:9px;margin:12px 0}
+#live #page svg{width:100%;max-height:160px;margin:9px 0;background:#f5edda}
+#live #page .line{font:23px/1.3 Georgia}
+#live .hint{font-size:14px;color:#645746}
+#live #places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+#live #places button{padding:9px 2px;font-size:14px}
+#live #places span{font:11px system-ui;display:block}
+#live #places .held{box-shadow:inset 0 -4px #b75a33}
+#live #places .current{background:#cde4da}
+#live #inspect{max-height:280px;overflow:auto;white-space:pre-wrap;font:13px/1.4 monospace}
+#live #page ul{margin:7px 0;padding-left:20px}
+#live details{margin:10px 0}
+#live #issue:empty{display:none}
+#live #ledger button{width:100%;text-align:left;margin:3px 0}
+#live label{display:inline-flex;gap:5px;align-items:center}
+#live #both{width:auto}
+#live #status{font-size:14px;color:#235d51}
+#live summary{font-weight:600}
+#keys .rack{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:4px;margin:6px 0 14px}
+#keys .rack button{padding:4px;font-size:13px}#keys .rack svg{height:37px;width:100%;margin:auto}
+#keys button:disabled{opacity:.27}
+#live #seat{width:55px}#draftink svg{max-height:150px}
+#comparisons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+#live #comparisons button{padding:5px 2px;font-size:14px}
+#comparisons svg{width:100%;height:auto;display:block;margin:5px auto}
+#comparisons small{display:block;font-size:12px}
+#live [hidden]{display:none!important}
+#live #proposal svg{width:100%;max-height:110px}
+#live #finishlabel{display:flex;flex-wrap:wrap}#live #finish{max-width:100%}
+#live #ledgernav label{max-width:100%;display:block}
+</style>
+<section id="live">
+<h2>One conversation</h2>
+<p id="lesson">B remembers a friend. A speaks the original ten words. Choose a different corner for B’s memory and follow what changes in A’s greeting and B’s final reply.</p>
+<div class="bar"><select id="scene" aria-label="Dialogue"></select><select id="hand" aria-label="Hand"><option>manuscript</option><option>everyday</option><option>ancestral</option></select><select id="register" aria-label="Spoken form"><option value="sound">Everyday</option><option value="distinct">Distinct</option><option value="expanded">Expanded</option><option value="careful">Careful</option><option value="upland">Upland</option></select><button id="reset">Restore scene</button></div>
+<!--PARTS-->
+<div id="tabs" class="tab"></div><p id="status" role="status">Starting the offline language engine…</p>
+<div id="issue" role="alert"></div>
+<p id="telling" style="font:italic 20px Georgia;color:#76502e"></p>
+<div id="page"></div>
+<details id="districts"><summary>Compare regional wording and pronunciation</summary>
+<p class="hint">Choose a version to put it in the conversation. The local spelling will appear in the native hand. Undo edit brings back the earlier wording. Court gives the full forms. Heights is the upland variety.</p>
+<div id="regional"></div></details>
+<!--PANEL-->
+<div id="direction">
+<div class="bar"><b>Choose a word</b><select id="predicate" aria-label="Predicate"></select><button id="plain">Remove selected join</button></div>
+<div class="bar"><label>Join<select id="partner"></select></label><label>Host cell<input id="hostcell" type="number" min="1" step="1" value="1" style="width:4em"></label></div>
+<div id="places"></div>
+<details id="compare"><summary>Compare all 18 root placements</summary>
+<p class="hint" id="pairhint"></p><div id="comparisons"></div></details>
+<div class="bar" id="alternates" hidden><select id="via" aria-label="Other placements"></select><button id="dock">Place</button><button id="stack">Overlay</button></div>
+<p class="hint">Choose a root to move it around the selected word. Count host cells from the right. The center crosses the letters. Overlay raises the second one. Use the sign keyboard to add further roots.</p>
+<p class="hint">Green marks the written position. Rust marks the subject’s location after this turn. Select a cell to change a fusion in the sentence. Later turns will be read again.</p>
+<details><summary>Continue the same word through more stages</summary>
+<div class="bar"><select id="operation" aria-label="Operation"></select><select id="axis" aria-label="Destination"></select><label><input id="both" type="checkbox">Same instant</label><button id="extend">Add</button><button id="pop">Undo stage</button></div>
+<p class="hint">A bent route such as R&gt;U has one seat. Two separate moves have two. The spoken ending and the writing follow that choice.</p>
+</details></div>
+<div class="bar"><strong id="turn">Turn</strong><select id="who" aria-label="Speaker"><option>A</option><option>B</option></select><button id="new">New turn</button><button id="remove">Remove turn</button><button id="undo">Undo edit</button></div>
+<textarea id="utterance" rows="2" aria-label="Utterance" spellcheck="false"></textarea>
+<div class="bar"><button id="apply" class="main">Read this turn</button><button id="saveText">Save conversation</button><button id="saveSVG">Save script</button><button id="empty">New conversation</button></div>
+<details id="writer"><summary>Write with the 48 signs</summary>
+<p class="hint">Choose signs in speaking order. The script grows to the left. A fusion goes on the current word. Choose H02 with L for the source and R for the target. Put a space between words. A history sign completes its vowel.</p>
+<div class="bar"><label><input id="asRoot" type="checkbox">Attach next roots</label><label>Route<select id="keydir"></select></label><label>Cell<input type="number" id="seat" value="1" min="1" step="1"></label></div>
+<div id="keys"></div><div class="bar"><button id="space">Space</button><button id="comma">Pause</button><button id="erase">Erase</button><button id="blank">Clear line</button><button id="preview">Read signs</button></div>
+<div id="draftink" aria-live="polite"></div>
+</details>
+<details id="exchange"><summary>Read a saved SVG or conversation</summary>
+<p>Load a turn as a draft from this reader’s native SVG, or restore a saved conversation from text. The decoder reads the vector shapes and joints. It needs their original groups.</p>
+<input type="file" id="readerfile" accept=".svg,.txt"><p id="notice" role="status"></p>
+</details>
+<p class="hint">Enter native spelling or begin with &gt; for a simple English draft. Edits stay on this page until you close it. Save to keep a copy. A rejected turn pauses the reading until repaired.</p>
+<details><summary>All turns and memory</summary><div id="ledger"></div><pre id="inspect"></pre></details>
+<details><summary>Reading these results</summary><p>The original placement judgments come from the transcript. Regional forms, idioms and the italic literary translations are new. An idiom offers a possible reading. The event underneath keeps its literal participants. Using Mãt asnakazé to require the listener’s recorded position is a proposed extension. The ordinary ten-word opening alone leaves the action open. Purpose, questions and reported claims can describe motion without moving the speaker. English glosses are approximate.</p>
+<p>Change a turn to see its effect on the rest. The original scene can be restored at any time. The dictionary below can insert a word into the current turn. Use the longer reference sections for source comparisons.</p></details>
+</section>
+<script>
+(()=>{
+const $=id=>document.getElementById(id),esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const {scenes,modes,axes,keys,literary,chapters,families,refs}=/*SCENES*/
+const fill=(id,items)=>$(id).replaceChildren(...items.map(([v,n])=>new Option(n,v)))
+fill('scene',Object.keys(scenes).map(n=>[n,n]))
+fill('operation',Object.entries(modes).map(([op,v])=>[op,op+' · '+v[2]]))
+function axis(){
+ const k=modes[$('operation').value][1]
+ fill('axis',k==='none'?[['','—']]:axes.filter(a=>k==='place'||a!=='C').map(a=>[a,a]))
+ $('axis').disabled=k==='none'
+}
+axis();$('operation').onchange=axis
+let turns=[],at=0,items=[],draft=null,error='',ready=false,version=0,stack=[],pending=false
+const button=(label,fn,cls='')=>{const el=document.createElement('button');el.textContent=label;el.className=cls;el.onclick=fn;return el}
+const opt=(text,v)=>new Option(text,v)
+function run(){
+ discard()
+ $('status').textContent=ready?'Reading…':'Starting the offline language engine…'
+ pending=true
+ if(ready)worker.postMessage({turns,hand:$('hand').value,version:++version})
+}
+function remember(){stack.push([structuredClone(turns),at]);if(stack.length>80)stack.shift()}
+function change(line){remember();turns[at]=[$('who').value,line];run()}
+function load(){
+ const key=$('scene').value
+ $('partner').value='U02';$('hostcell').value=1;turns=structuredClone(scenes[key]);stack=[];at=0
+ $('lesson').textContent=key===Object.keys(scenes)[0]?'B remembers a friend. A speaks the original ten words. Change the corner of B’s memory, then follow its effect on A’s greeting and the last reply.':'Every turn shares a history. Select a turn to read, change or continue it.'
+ run()
+}
+function select(i){at=i;$('partner').value='U02';$('hostcell').value=1;$('both').checked=false;show()}
+fill('partner',[['U02','U02 · viewpoint'],...keys['Root signs'].map(([id,key])=>[id,id+' · '+key])])
+fill('via',axes.filter(a=>a.includes('>')).map(a=>[a,a.replace('>',' then ')]))
+function host(){return Math.max(1,Math.trunc(Number($('hostcell').value)||1))}
+function findLink(w){
+ const guest=$('partner').value!='U02'
+ return [...w.matchAll(/\{(R\d\d|U02):([LRUDCO>]+)(?:@(\d+))?\}/g)].find(m=>(m[1]!='U02')===guest&&Number(m[3]||1)===host()&&(!guest||m[1]===$('partner').value))
+}
+function linked(w,d){
+   const [a,...tail]=w.split('~'),old=findLink(a)
+   const mark='{'+$('partner').value+':'+d+(host()>1?'@'+host():'')+'}'
+   return [old?a.replace(old[0],mark):a+mark,...tail].join('~')
+}
+function moveLink(d){replaceWord(w=>linked(w,d))}
+let pairseq=0
+function compare(){
+ const seq=++pairseq
+ if(!$('compare').open)return
+ const item=items[at]||(at===items.length?draft:null),word=item?.tokens[$('predicate').value]
+ $('comparisons').replaceChildren()
+ if(!word||$('partner').value==='U02'){
+  $('pairhint').textContent='Select one of the 24 root letters under Join to see the pair in this word.'
+  return
+ }
+ $('pairhint').textContent='Reading…'
+ const words=['UL','U','UR','L','C','R','DL','D','DR','O',...axes.filter(d=>d.includes('>'))].map(d=>[d,linked(word,d)])
+ worker.postMessage({compare:true,seq,words,host:host(),guest:$('partner').value,hand:$('hand').value})
+}
+$('compare').ontoggle=compare
+function showPairs(data){
+ if(data.seq!==pairseq)return
+ $('pairhint').textContent='The drawing isolates the two roots. Read the whole word below it. Select a form to use it in the conversation. C crosses the roots. O overlays them.'
+ const box=$('comparisons');box.replaceChildren()
+ for(const [d,ink,sound,note,host] of data.rows){
+   const b=button('',()=>moveLink(d))
+   b.dataset.join=d;b.disabled=!ink
+   b.innerHTML='<b>'+esc(host+' · '+d)+'</b>'+(ink||'')+esc(sound)+'<small>'+esc(note)+'</small>'
+   box.append(b)
+ }
+}
+$('partner').onchange=map;$('hostcell').oninput=map
+$('dock').onclick=()=>moveLink($('via').value)
+$('stack').onclick=()=>moveLink('O')
+function map(){
+ compare()
+ const item=items[at]||(at===items.length?draft:null),word=item?.tokens[$('predicate').value]||'',dest=findLink(word)?.[2]
+ $('alternates').hidden=false;$('stack').hidden=$('partner').value=='U02'
+ if(dest?.includes('>'))$('via').value=dest
+ const motion=item?.analysis?.context?.movement,held=motion?.adopted?motion.places:[]
+ $('places').replaceChildren()
+ for(const [d,name,x,y] of [['UL','Remembrance',-1,1],['U','Discovery',0,1],['UR','Imagining',1,1],['L','Resurrection',-1,0],['C','Reality',0,0],['R','Undiscovered',1,0],['DL','Death',-1,-1],['D','Witnessing',0,-1],['DR','Birth',1,-1]]){
+ const b=button(d,()=>moveLink(d))
+ b.innerHTML+='<span>'+name+'</span>';b.dataset.dir=d
+ if(dest===d)b.classList.add('current')
+ if(held.some(([u,v])=>x===u&&y===v))b.classList.add('held')
+ $('places').append(b)
+ }
+}
+function replaceWord(fn){
+ if(pending)return
+ const item=items[at]||(at===items.length?draft:null);if(!item)return
+ const t=item.tokens.slice(),index=+$('predicate').value
+ t[index]=fn(t[index])
+ const updated=t.join(' ').replace(/ ([.?!…,†‽])/g,'$1')
+ $('predicate').dataset.text=updated;change(updated)
+}
+function historyDiagram(item){
+ const r=item.analysis,c=r.context||{},m=c.movement||c.proposed_motion
+ const episode=c.orbit||c.appeal
+ const frames=m?.frames||(episode?.excursion?.length?[['departure',episode.departure,episode.orbit],...episode.excursion]:null)||((episode?.departure?.length)?[['departure',episode.departure,false,false],['orbit',[],true,false],['back',episode.departure,episode.orbit,false]]:[])
+ if(!frames.length)return ''
+ const point=([x,y])=>[x*62,-y*62],coord=a=>a.join(',')
+ let layers=[],last=[],active=false
+ for(let [code,places,orbit,known] of frames){
+  let pos=places.map(point),d=''
+  if(code==='orbit'){
+    let pts=Array.from({length:97},(_,j)=>{let a=j*Math.PI/48,r=40+8*Math.sin(3*a);return [r*Math.cos(a),r*Math.sin(a)]})
+    d='M'+pts.map(coord).join(' L');pos=[[40,0]]
+  }
+  if(code==='near')pos=[[20,-12]]
+  if(!pos.length&&['resume','cut','stop','halt'].includes(code))pos=last
+  if(!last.length&&/^(go|out|leap|bend)/.test(code))last=[[0,0]]
+  if(!/^(at|from|departure)/.test(code)&&pos.length&&last.length){
+   for(let i=0;i<Math.max(pos.length,last.length);i++){
+    let a=last[i%last.length],b=pos[i%pos.length]
+    const route=code.split('&')[i]||code
+    d+=' M'+coord(a)
+    const corner=route.match(/([UDLR])>/)
+    const via=corner?[point(({U:[0,1],D:[0,-1],L:[-1,0],R:[1,0]})[corner[1]])]:route.startsWith('cross')?[[0,0]]:[]
+    for(const end of [...via,b]){
+     if((orbit||active||code==='near')&&Math.hypot(...a)&&Math.hypot(...end)){
+      let t=Math.atan2(a[1],a[0]),diff=Math.atan2(end[1],end[0])-t
+      if(diff>Math.PI)diff-=2*Math.PI
+      if(diff<-Math.PI)diff+=2*Math.PI
+      for(let j=1;j<=32;j++){
+       const f=j/32,r=Math.hypot(...a)*(1-f)+Math.hypot(...end)*f
+       d+=' L'+coord([r*Math.cos(t+diff*f),r*Math.sin(t+diff*f)])
+      }
+     }else if(route.startsWith('bend')||route==='turn')d+=' Q'+(end[0]+30)+','+(a[1]-18)+' '+coord(end)
+     else d+=' L'+coord(end)
+     a=end
+    }
+   }
+  }
+  last=pos;active=orbit
+  layers.push('<g><path fill="none" stroke="currentColor" stroke-width="2.4" d="'+d+'" '+(code.startsWith('leap')?'stroke-dasharray="4 4"':'')+'/>'+pos.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="4" fill="currentColor"/>').join('')+'</g>')
+ }
+ return '<details class="journey"><summary>'+(m?'Follow this subject’s path':'Follow the listener’s return')+'</summary><svg viewBox="-98 -98 196 196" role="img" aria-label="Successive positions"><path stroke="#c3b394" d="M-85 0H85M0 -85V85"/><circle r="3" fill="#655045"/>'+layers.join('')+'</svg><input aria-label="Stage" type="range" min="1" max="'+frames.length+'" value="'+frames.length+'"><div class="phase"></div><div class="hint">Earlier stages fade. The drawing is schematic. The written signs carry the reading.</div></details>'
+}
+function scrub(item){
+ const j=$('page').querySelector('.journey');if(!j)return
+ const c=item.analysis.context,m=c.movement||c.proposed_motion,e=c.orbit||c.appeal
+ const frames=m?.frames||(e?.excursion?.length?[['departure',e.departure,e.orbit],...e.excursion]:null)||[['departure',e.departure,false],['orbit',[],true],['return',e.departure,e.orbit]]
+ const slider=j.querySelector('input')
+ slider.oninput=()=>{
+ const i=+slider.value-1
+ j.querySelectorAll('svg g').forEach((g,k)=>{g.style.opacity=k>i?0:k===i?1:.28;g.style.color=k===i?'#a03b17':'#155c51'})
+ const [code,ps,orbit]=frames[i]
+ j.querySelector('.phase').textContent=(i+1)+' / '+frames.length+' · '+code+'　'+ps.map(p=>'('+p.join(', ')+')').join(' ∥ ')+(orbit?' · orbit active':'')
+ }
+ slider.oninput()
+}
+
+function show(){
+ const prev=$('predicate').dataset.turn==at && $('predicate').dataset.text===turns[at]?.[1]?$('predicate').value:''
+ $('predicate').dataset.text=turns[at]?.[1]||''
+ $('predicate').dataset.turn=at
+ let item=items[at],row=turns[at]||[at?turns[at-1][0]==='A'?'B':'A':'A','']
+ $('who').value=row[0];$('utterance').value=row[1];$('turn').textContent='Turn '+(at+1)
+ if($('writer').open){keyboard();previewSigns()}
+ discard()
+ $('carry').hidden=!item
+ $('respond').value=row[0]==='A'?'B':'A'
+ fill('backref',item?.records||[])
+ questions()
+ const book=$('scene').value==='The Salt Ledger'&&turns.length===90
+ $('ledgernav').hidden=!book
+ $('part').value=String(10*Math.floor(at/10))
+ $('tabs').replaceChildren();$('ledger').replaceChildren()
+ turns.forEach(([s,t],i)=>{
+ const cl=(at===i?'active ':'')+(error&&i===items.length?'bad':'')
+ if(!book||Math.floor(at/10)===Math.floor(i/10))$('tabs').append(button((i+1)+' '+s+(error&&i===items.length?' !':''),()=>select(i),cl))
+ $('ledger').append(button(s+'  '+t,()=>select(i),cl))
+ })
+ $('status').textContent=items.length+' of '+turns.length+' turns read · '+(items.at(-1)?.purpose?'purpose open':'no outstanding purpose')
+ $('issue').textContent=error?'Turn '+(items.length+1)+' · '+error:''
+ if(error&&at!==items.length)$('issue').append(' ',button('Go to turn '+(items.length+1),()=>select(items.length)))
+ $('page').innerHTML=''
+ $('telling').textContent=''
+ $('districts').hidden=!item
+ $('regional').replaceChildren()
+ if(item){
+   const name=$('scene').value
+   if(literary[name]&&turns.slice(0,at+1).every((t,i)=>JSON.stringify(t)===JSON.stringify(scenes[name][i])))$('telling').textContent=literary[name][at]||''
+   for(const [k,[line,sound]] of Object.entries(item.varieties)){
+    const div=document.createElement('article')
+    const b=button('Use '+k,()=>{change(line)})
+    b.dataset.district=k
+    div.append(b)
+    for(const phrase of [line,sound]){
+      const el=document.createElement('p');el.textContent=phrase;div.append(el)
+    }
+    $('regional').append(div)
+   }
+ }
+ $('direction').hidden=!item?.roots.length
+ $('inspect').textContent=item?JSON.stringify(item.analysis,null,2):''
+ $('saveSVG').disabled=!item;$('remove').disabled=!turns[at]
+ if(!item){
+   if(at===items.length&&draft){
+    $('page').innerHTML='<div class="card"><small>Proposed reply · not adopted</small>'+draft.svg+'<b>'+esc(draft.line)+'</b><div class="say">'+esc(draft.sound)+'</div></div>'
+    $('direction').hidden=!draft.roots.length;fill('predicate',draft.roots);map()
+   }
+   return
+ }
+ let c=item.contacts||item.estimate
+ let persons=Object.entries(item.people).map(([s,v])=>esc(s)+' · '+esc(v.loc||v.phase)+(v.orbit?' · orbit active':'')+(v.known?' · recognized':''))
+ $('page').innerHTML='<div class="card"><small>'+row[0]+'　 /　 '+esc(item.force)+'</small>'+item.svg+'<b>'+esc(item.line)+'</b><div class="say">'+esc(item[$('register').value])+'</div><p class="line">'+esc(item.sense)+'</p>'+(item.notes.length?'<ul>'+item.notes.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul>':'')+historyDiagram(item)+(persons.length?'<p class="hint">After this turn　'+persons.join('　 /　 ')+'</p>':'')+'<p class="hint">'+(item.contacts?'Trial record · includes inferences':'Estimated visits')+'　'+c.map(x=>x??'?').join(' · ')+(item.contacts?'<br>Model estimate　'+item.estimate.join(' · '):'')+'</p></div>'
+ if($('register').value==='distinct'){
+   const note=document.createElement('p');note.className='hint'
+   note.textContent=(item.distinct===item.sound?'Same as everyday here.':'Everyday · '+item.sound)+'  Hold zː for the place mark. Keep short z for the change root. Give separated consonants their own beat.'
+   $('page').append(note)
+ }
+ if(item.tour){
+  const tour=document.createElement('p');tour.className='hint'
+  tour.textContent=item.tour.status+' · '+item.tour.route.join(' → ');$('page').append(tour)
+ }
+ scrub(item);fill('predicate',item.roots);if(item.roots.some(([i])=>String(i)===prev))$('predicate').value=prev
+ if(!prev)chooseLink();else map()
+}
+function chooseLink(){
+ const t=items[at]?.tokens[$('predicate').value]||''
+ const link=t.match(/\{(R\d\d|U02):[LRUDCO>]+(?:@(\d+))?\}/)
+ $('partner').value=link?.[1]||'U02';$('hostcell').value=link?.[2]||1;map()
+}
+$('predicate').onchange=chooseLink
+$('scene').onchange=$('reset').onclick=load;$('hand').onchange=run
+$('extend').onclick=()=>replaceWord(w=>w+($('both').checked?'&':'~')+$('operation').value+$('axis').value)
+$('plain').onclick=()=>replaceWord(w=>{const m=findLink(w);return m?w.replace(m[0],''):w.split('~')[0]})
+$('pop').onclick=()=>replaceWord(w=>w.replace(/[~&][^~&]+$/,''))
+$('apply').onclick=()=>{if($('utterance').value.trim())change($('utterance').value.trim())}
+$('remove').onclick=()=>{remember();turns.splice(at,1);at=Math.max(0,Math.min(at,turns.length-1));run()}
+$('new').onclick=()=>{select(turns.length);$('utterance').focus()}
+$('empty').onclick=()=>{remember();turns=[];at=0;run()}
+$('undo').onclick=()=>{if(stack.length){[turns,at]=stack.pop();run()}}
+function download(name,content,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+$('saveText').onclick=()=>download('conversation.txt',turns.map(([s,l])=>s+' '+l).join('\n'),'text/plain')
+$('saveSVG').onclick=()=>download('turn-'+(at+1)+'.svg',items[at].svg,'image/svg+xml')
+document.addEventListener('click',ev=>{
+ if(ev.target.matches('button[data-use]')){
+  remember();turns=JSON.parse(ev.target.dataset.use);at=turns.length-1;run()
+  $('lesson').textContent='Dictionary exercise. This frame tests how the word fits. Undo edit restores your conversation.'
+  $('live').scrollIntoView();return
+ }
+ if(!ev.target.matches('button[data-insert]'))return
+ const t=$('utterance'),w=ev.target.dataset.insert
+ t.setRangeText(w,t.selectionStart,t.selectionEnd,'end');t.focus();t.scrollIntoView({block:'center'})
+})
+/*CARRY*/
+/*TYPEJS*/
+$('register').onchange=show
+/*ENGINE*/
+worker.onmessage=({data})=>{
+ if(data.operation==='reply'){showReply(data);return}
+ if(data.operation==='pairs'){showPairs(data);return}
+ if(data.operation==='draft'){
+  if(data.original!==$('utterance').value)return
+  if(data.problem)$('draftink').textContent=data.problem
+  else $('draftink').innerHTML=data.writing+'<div>'+esc(data.reading)+'</div><div>'+esc(data.long)+'</div>'
+  return
+ }
+ if(data.operation==='import'){
+  if(data.problem){$('notice').textContent=data.problem;return}
+  $('utterance').value=data.transcription;$('notice').textContent='Read in the '+data.script+' hand. Select a speaker and read the draft.'
+  previewSigns();return
+ }
+ if(data.failed){$('status').textContent=data.failed;return}
+ if(data.ready){ready=true;run();return}
+ if(data.version!==version)return
+ pending=false;items=data.rows;draft=data.draft;error=data.error;show()
+}
+worker.onerror=event=>$('status').textContent='Local engine error · '+event.message
+load()
+})()
+</script>

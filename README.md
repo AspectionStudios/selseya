@@ -9,6 +9,12 @@ The name is a new compound. Write **Selseya** in English, enter **`Sel+seya`** i
 > `Mi{H02:L} halu sel+seya{H02:R}.`  
 > I speak Selseya.
 
+## Learn Selseya from the beginning
+
+[First voices](beginner/README.md) starts with two signs and builds toward a conversation. Follow eight lessons, trace all 48 signs, compare 18 ways to join two roots and practice with 30 synthetic sound clips.
+
+[Interactive course](beginner/start.html) · [Printable workbook and answers](beginner/First-voices.pdf)
+
 ## See how a memory changes a sentence
 
 Download [reader.html](reader.html) and open the saved file in a modern browser. It works offline. Choose **Who sings? · friend** and then **Who sings? · child**. Compare the third turn in each scene.

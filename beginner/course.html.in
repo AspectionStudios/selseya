@@ -1,0 +1,98 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Selseya · First voices</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#202f30;background:#fbf7ef;font:18px/1.53 Georgia,serif}header{background:#123e40;color:#fff8e4;padding:20px 0 0}main,.wrap{width:min(94%,900px);margin:auto}main{padding:26px 0 60px}header .brand,.line,.bar,nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.brand,.line{justify-content:space-between}.brand strong{font:31px Georgia;letter-spacing:1px}nav{margin-top:16px;gap:1px}nav button{border:0;border-radius:5px 5px 0 0;background:none;color:#fff8e4}nav button.on,nav button:hover{background:#fbf7ef;color:#123e40}h1,h2,h3,p{margin:0 0 14px}h1{font:normal clamp(31px,5vw,46px)/1.1 Georgia}h2{font:normal 27px Georgia}h3{font-size:20px}small,button,select,.hint,label,summary,footer{font:15px/1.4 system-ui}small{color:#914326;text-transform:uppercase;letter-spacing:1.5px;font-weight:bold;font-size:12px;display:block;margin-bottom:6px}header small{color:#edd59d;margin:0}.hint,footer{color:#455d5b}button,select{background:#fffdf7;border:1px solid #8aa29c;border-radius:7px;color:#174e4a;padding:10px 13px;cursor:pointer;max-width:100%}button:hover,button.on{background:#d4e8de}button.primary{background:#175953;color:white}button:disabled{opacity:.58;cursor:default}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #bc653c;outline-offset:2px}section,.tile,details{border:1px solid #ddd3be;border-radius:12px;padding:18px;background:#fffcf6;margin:16px 0}summary{cursor:pointer;color:#155951;font-weight:600}details[open] summary{margin-bottom:14px}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:14px;margin:16px 0}.tile{margin:0;padding:12px;min-width:0}.ink{display:flex;background:#f5edda;align-items:center;justify-content:center;border-radius:7px;margin-bottom:10px;padding:4px}.ink svg{display:block;width:100%;height:auto;max-height:114px}.ipa{color:#175953;font:17px/1.45 'DejaVu Sans',sans-serif}code{font:15px/1.5 monospace;overflow-wrap:anywhere}p,button{overflow-wrap:anywhere}.tile p{margin:7px 0 0}.note{padding:14px;border-left:3px solid #ad5731;background:#f3e9d4;margin:16px 0}.quiz{margin:14px 0;border-top:1px solid #ddd3be;padding-top:14px}.reply{margin:9px 0 0;color:#8a361f}.correct{color:#176048}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:15px 0}.grid button{padding:6px}.grid svg{width:100%;height:68px;display:block}.grid button.on{box-shadow:inset 0 0 0 2px #175953}.grid button.on svg rect{fill:#d4e8de}.study{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.study>*{min-width:0}.board{position:relative;max-width:320px;aspect-ratio:1;background:#f5edda;border-radius:10px;margin:12px auto}.board svg,canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}.ghost{opacity:.13}footer{border-top:1px solid #ddd3be;padding:16px 0;margin-top:24px}progress{accent-color:#175953;max-width:100%}a{color:#175953}.paper{display:none}
+@media(max-width:660px){.study{grid-template-columns:1fr}nav{display:grid;grid-template-columns:repeat(3,1fr)}nav button{font-size:14px;padding:9px;border-radius:6px}section{padding:12px}.brand strong{font-size:25px}}
+@page{size:A4;margin:15mm}
+@media print{header,main,.listen,button{display:none}.paper{display:block}article{break-after:page}article:last-child{break-after:auto}body{font-size:15px;line-height:1.4;-webkit-print-color-adjust:exact}h1{font-size:33px}.tiles{grid-template-columns:1fr 1fr}.tile{padding:9px}.ink svg{max-height:84px}.quiz{margin:8px 0;padding-top:7px}.paper .ink svg{max-height:100%}.paper .tiles .ink svg{max-height:84px}.paper .grid{grid-template-columns:repeat(3,1fr)}.paper .grid div{border:1px solid #ddd3be;padding:5px;text-align:center}.paper .grid svg{height:59px}.paper h3{font-size:16px}code,.ipa{font-size:13px}}
+</style>
+<header><div class="wrap"><div class="brand"><strong>Selseya</strong><small>First voices　 /　 Book one</small></div><nav aria-label="Course"></nav></div></header>
+<main><div id="app"></div><footer>Sounding edition　·　Manuscript hand　·　Offline study<br>Audio uses approximate synthetic pronunciation. The IPA line is the reference. Progress stays in this browser when storage is available.</footer></main>
+<div class="paper"></div>
+<script>
+const D=/*DATA*/, $=id=>document.getElementById(id), pages=['Lessons','Map','Writing','Practice','Listen','Reading']
+let memo={};try{memo=JSON.parse(localStorage.getItem('firstvoices1'))||{}}catch{}
+let lesson=memo.lesson||0,route='UR',root='R21',sign='R17',step=1,mode=0,player,tab=0
+function save(){try{localStorage.setItem('firstvoices1',JSON.stringify(memo))}catch{}}
+function esc(t){return String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')}
+const btn=(t,f,c='')=>'<button class="'+c+'" onclick="'+f+'">'+esc(t)+'</button>'
+const options=(list,value)=>list.map(([k,v])=>'<option value="'+k+'" '+(k==value?'selected':'')+'>'+esc(v)+'</option>').join('')
+const jump=(i)=>{if(player)player.pause();tab=i;document.querySelector('nav').innerHTML=pages.map((n,j)=>btn(n,'jump('+j+')',i==j?'on':'')).join('');[lessons,map,write,practice,listen,read][i]();window.scrollTo(0,0)}
+function play(w){if(player)player.pause();player=new Audio('data:audio/mpeg;base64,'+D.audio[w]);player.play().catch(()=>alert('Playback unavailable. Try another browser.'))}
+function card(w,g,level=0){
+ let [ink,ipa]=D.words[w], text='<code>'+esc(w)+'</code><div class="ipa">'+ipa+'</div>'
+ return '<div class="tile"><div class="ink">'+ink+'</div>'+(level==2?'<details><summary>Read the sounds</summary>'+text+'</details>':text)+(D.audio[w]?btn('▶︎ Listen',"play('"+w+"')",'listen'):'')+(level?'<details><summary>Check meaning</summary>'+esc(g)+'</details>':'<p>'+esc(g)+'</p>')+'</div>'
+}
+function quiz(i,q){return '<div class="quiz"><h3>'+esc(q[0])+'</h3><div class="bar">'+[1,2].sort((a,b)=>(a-b)*((lesson+i)%2?1:-1)).map(n=>btn(q[n],'answer('+i+','+n+')')).join('')+'</div><div class="reply" aria-live="polite" id="reply'+i+'"></div></div>'}
+function answer(i,n){
+ const q=D.lessons[lesson][4][i],r=$('reply'+i)
+ r.className='reply '+(n==1?'correct':'')
+ r.textContent=(n==1?'Yes. ':'Try once more. ')+q[3]
+ if(n==1){memo['q'+lesson+i]=true;save();$('count').textContent=total()}
+}
+function total(){return Object.keys(memo).filter(k=>k.startsWith('q')).length+' / 16 checks answered correctly'}
+function move(n){memo.lesson=lesson=Number(n);save();jump(0)}
+function lessons(){
+ const [title,goal,para,items,task,checks]=D.lessons[lesson]
+ $('app').innerHTML='<div class="line"><select aria-label="Lesson" onchange="move(this.value)">'+options(D.lessons.map((l,i)=>[i,(i+1)+' · '+l[0]]),lesson)+'</select><span class="hint" id="count">'+total()+'</span></div><section><small>Lesson '+(lesson+1)+' of 8</small><h1>'+goal+'</h1><p>'+para+'</p><div class="tiles">'+items.map(([w,g])=>card(w,g)).join('')+'</div><div class="note">'+esc(task)+'</div>'+checks.map((q,i)=>quiz(i,q)).join('')+'</section><div class="line">'+(lesson?btn('← Previous','move('+(lesson-1)+')'):'')+btn(lesson==7?'Read a story →':'Next lesson →',lesson==7?'jump(5)':'move('+(lesson+1)+')','primary')+'</div>'
+}
+const direction={U:'notice',D:'witness',L:'recall',R:'anticipate',C:'share',O:'compare accounts'}
+function explain(a){return a.split('>').map(part=>part.split('').map(x=>direction[x]).join(' and ')).join(' then ')}
+const keys=Object.keys(D.pairs),all=keys.flatMap(k=>D.routes.map(a=>[k,a]))
+function map(){
+ let [w,s]=D.pairs[root][route]
+ $('app').innerHTML='<small>Placement lab</small><h1>One cell, eighteen readings</h1><p>Keep m, the first sign in melu. Change the root attached to it. The first nine tiles follow physical directions. O is an alternative at the center. The last eight trace two steps in order.</p><label>Attached root　<select onchange="root=this.value;map()">'+options(keys.map(k=>[k,D.signs[k][0]+' · '+D.lenses[k]]),root)+'</select></label><div class="study"><div class="grid">'+D.routes.map((a,i)=>'<button class="'+(a==route?'on':'')+'" onclick="route=D.routes['+i+'];map()">'+D.pairs[root][a][2]+esc(a)+'</button>').join('')+'</div><section><small>Read the entire word</small>'+card(w,s)+'<div class="note">'+explain(route)+' · '+D.lenses[root]+'</div><p class="hint">These are short cues for the join. The sentence determines what remembering this detail means.</p>'+btn('Practice placements','jump(3)')+'</section></div>'
+}
+function write(){
+ let [name,ink,strokes]=D.signs[sign],line=strokes[step-1]
+ $('app').innerHTML='<small>Writing workshop</small><h1>Follow the pen</h1><label>Sign　<select aria-label="Sign" onchange="sign=this.value;step=1;write()">'+options(Object.entries(D.signs).map(([k,v])=>[k,k+' · '+v[0]]),sign)+'</select></label><div class="study"><section><small>Stroke '+step+' of '+strokes.length+'</small><div class="board"><svg viewBox="0 0 100 100"><g class="ghost">'+ink+'</g>'+strokes.slice(0,step).map((pts,i)=>'<polyline points="'+pts.join(' ')+'" fill="none" stroke="'+(i==step-1?'#a24b26':'#175953')+'" stroke-width="3" stroke-linejoin="round"/>').join('')+'<circle cx="'+line[0][0]+'" cy="'+line[0][1]+'" r="4" fill="#a24b26"/><circle cx="'+line.at(-1)[0]+'" cy="'+line.at(-1)[1]+'" r="3" fill="white" stroke="#a24b26"/></svg></div><div class="bar">'+btn('Restart','step=1;write()')+btn(step==strokes.length?'Repeat':'Next stroke','step=step%'+strokes.length+'+1;write()','primary')+'</div></section><section><small>Your turn</small><div class="board"><svg viewBox="0 0 100 100" class="ghost" id="ghost">'+ink+'</svg><canvas aria-label="Drawing surface" width="600" height="600"></canvas></div><div class="bar">'+btn('Toggle guide',"$('ghost').style.opacity=$('ghost').style.opacity==='0'?'.13':'0'")+btn('Clear ink','clearInk()')+'</div></section></div><p>Start at the solid dot. Follow the rust line to the hollow circle, lift the pen, then advance. Trace the pale model with a finger or mouse. Hide the guide and try again.</p><p class="hint">The pen order follows the stored drawing paths as a teaching suggestion. The final hand curves and tapers the straight guides. Changing steps clears your sketch.</p>'
+ const c=document.querySelector('canvas'),ctx=c.getContext('2d')
+ ctx.strokeStyle='#175953';ctx.lineWidth=15;ctx.lineCap='round';ctx.lineJoin='round'
+ function mark(e,start){let r=c.getBoundingClientRect(),x=(e.clientX-r.left)*600/r.width,y=(e.clientY-r.top)*600/r.height;if(start){ctx.beginPath();ctx.moveTo(x,y)}else{ctx.lineTo(x,y);ctx.stroke()}}
+ c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);mark(e,true)}
+ c.onpointermove=e=>{if(c.hasPointerCapture(e.pointerId))mark(e,false)}
+}
+function clearInk(){document.querySelector('canvas').getContext('2d').clearRect(0,0,600,600)}
+let index=memo.index||0,listening=memo.listening||0
+function choices(id){
+ const [k,a]=all[id],end=a.replace('>',''),near=D.routes.filter(r=>r!=a&&[...r.replace('>','')].sort().join('')==[...end].sort().join(''))
+ const others=[...new Set([...near,...(a==='C'?['O']:a==='O'?['C']:[]),D.routes[(id+1)%18],D.routes[(id+4)%18],D.routes[(id+7)%18]])].filter(r=>r!=a)
+ const options=others.slice(0,2);options.splice((id+Math.floor(id/3))%3,0,a)
+ return options
+}
+function practice(){
+ const [k,a]=all[index], [w,s,pic]=D.pairs[k][a],picked=choices(index)
+ $('app').innerHTML='<small>Practice　 /　 '+Object.keys(memo).filter(t=>t.startsWith('done')).length+' of 216 solved</small><h1>Find the join</h1><div class="bar">'+btn('Read the sign','mode=0;practice()',mode?'':'on')+btn('Choose the sign','mode=1;practice()',mode?'on':'')+btn('Shuffle unsolved','shuffle()')+'</div><section><p>Root '+D.signs[k][0]+' · '+D.lenses[k]+'</p>'+(mode?'<h2>'+s+'</h2>':'<div class="ink">'+pic+'</div>')+'<div class="grid">'+picked.map((r,j)=>'<button onclick="grade('+j+')">'+(mode?D.pairs[k][r][2]:explain(r))+'</button>').join('')+'</div><div aria-live="polite" id="result"></div></section><div class="line">'+btn('← Back','setIndex(index+215)')+'<span class="hint">Item '+(index+1)+' / 216</span>'+btn('Next →','setIndex(index+1)','primary')+'</div>'
+}
+function setIndex(n){index=memo.index=n%216;save();practice()}
+function shuffle(){let ids=all.map((_,i)=>i).filter(i=>!memo['done'+i]);setIndex(ids.length?ids[Math.floor(Math.random()*ids.length)]:Math.floor(Math.random()*216))}
+function grade(j){
+ let [k,a]=all[index],r=choices(index)[j], [w,s]=D.pairs[k][a]
+ if(a==r){memo['done'+index]=true;save();practice()}
+ $('result').innerHTML=a==r?'<p class="correct">Yes. '+esc(a)+' means '+explain(a)+'. Here is the join in melu.</p>'+card(w,s):'<p class="reply">Your choice gives '+esc(r)+' · '+explain(r)+'. '+(a.includes('>')?'Look for two ordered movements.':a.length==2?'Both aspects arrive together.':a=='C'||a=='O'?'Check whether the strokes cross.':'Find the single side of the host.')+' Try again.</p>'
+}
+const sounds=Object.keys(D.audio)
+function listen(){
+ let w=sounds[listening],start=listening<12?0:12,n=start?18:12
+ let set=[w,sounds[start+(listening-start+1)%n],sounds[start+(listening-start+3)%n]]
+ if(start&&w.includes('>'))set[1]=w.replace(/([UDLR])>([UDLR])/,'$2>$1')
+ if(new Set(set).size<3)set[2]=sounds[start+(listening-start+6)%n]
+ let right=(listening*7+2+Math.floor(listening/3))%3
+ set.splice(right,0,set.shift())
+ $('app').innerHTML='<small>Ear training　 /　 '+(listening+1)+' of 30</small><h1>Which word did you hear?</h1><p>The first twelve prompts use single words. The next eighteen use one voice root on melu. Listen before revealing the reading.</p><section>'+btn('▶︎ Play sound',"play('"+w+"')",'primary')+'<div class="bar" style="margin-top:16px">'+set.map(t=>btn(t,"hear('"+t+"')")).join('')+'</div><div id="heard" aria-live="polite"></div></section><div class="line">'+btn('← Back','nextSound(29)')+btn('Voice joins','nextSound(12-listening)')+btn('Next →','nextSound(1)','primary')+'</div><details><summary>Sound key</summary><p>ˈ marks the stressed syllable. Read ɛ as in bed, ɪ as in sit, j as the first sound of yes, ʃ as sh and ə as the first sound in about. A synthetic voice may approximate a vowel. Compare the printed IPA.</p>'+sounds.slice(0,12).map(t=>'<p>'+t+' · '+D.words[t][1]+' · '+D.meanings[t]+'</p>').join('')+'</details>'
+}
+function hear(t){let w=sounds[listening];$('heard').innerHTML=t==w?'<p class="correct">Yes.</p>'+card(w,D.meanings[w]||D.pairs.R21[D.routes.find(a=>D.pairs.R21[a][0]==w)][1]):'<p class="reply">Try again. Your choice sounds like '+D.words[t][1]+'.</p>'+btn('Play your choice',"play('"+t+"')")}
+function nextSound(n){if(player)player.pause();listening=memo.listening=(listening+n)%30;save();listen()}
+function read(){
+ $('app').innerHTML='<small>Three short readings</small><h1>Back to the river</h1><p>At the bank you have a translation. At the door, uncover the English after you read. In the last scene try the script alone first.</p>'+D.readings.map(([name,lines,q,ans],i)=>'<section><h2>'+name+'</h2>'+lines.map(([w,g])=>card(w,g,i)).join('')+'<div class="note">'+q+'</div><details><summary>Check your reading</summary>'+ans+'</details></section>').join('')+'<h2>Make a fourth scene</h2><p>Choose two people and a corner. Give the first person a voice root and the second a place mark there. Write a reply that makes the first person sing. Then reverse the sightings and explain both possible replies.</p><details><summary>One solution</summary>'+['Mi{H02:L} nar{R21:UR} shen{H02:R}.','Mi{H02:L} nar{U02:UR} mey{H02:R}.','Ehi{R21:UR} yer.'].map(w=>'<p><code>'+w+'</code></p>').join('')+'The friend sings. After reversal, both the voice at UR and the latest arrival there pick out the friend.</details>'
+}
+function paper(){
+ let html=D.lessons.map(([title,goal,p,items,task,checks],i)=>'<article><small>Selseya　 /　 First voices　 /　 0'+(i+1)+'</small><h1>'+title+'</h1><h2>'+goal+'</h2><p>'+p+'</p><div class="tiles">'+items.map(([w,g])=>card(w,g)).join('')+'</div><div class="note">'+esc(task)+'</div>'+checks.map(([q,a,b],j)=>'<div class="quiz"><h3>'+q+'</h3>'+((i+j)%2?[a,b]:[b,a]).map(esc).join('　　 /　　 ')+'</div>').join('')+'</article>').join('')
+ html+='<article><small>Selseya　 /　 09　 /　 Reference</small><h1>One voice, eighteen joins</h1><p>Here w attaches to m. The first nine follow the physical map. Read the remaining tiles by their labels. Use a sheet of paper to hide the captions.</p><div class="grid">'+D.routes.map(a=>'<div>'+D.pairs.R21[a][2]+esc(a)+' · '+explain(a)+'</div>').join('')+'</div></article>'
+ html+='<article><small>Selseya　 /　 10　 /　 Read independently</small><h1>Back to the river</h1>'+D.readings.map(([t,lines,q])=>'<h3>'+t+'</h3>'+lines.map(([w])=>'<div class="ink" style="height:66px">'+D.words[w][0]+'</div>').join('')+'<p>'+q+'</p>').join('')+'</article>'
+ html+='<article><small>Selseya　 /　 11　 /　 Key</small><h1>Check your choices</h1>'+D.lessons.map(([t,,,,,checks],i)=>'<div class="quiz"><h3>'+(i+1)+'　'+t+'</h3>'+checks.map(([,a,,why])=>'<b>'+esc(a)+'</b> · '+why).join('<br>')+'</div>').join('')+'</article>'
+ html+='<article><small>Selseya　 /　 12　 /　 Key</small><h1>Check your reading</h1>'+D.readings.map(([t,lines,q,ans])=>'<h2>'+t+'</h2>'+lines.map(([w,g])=>'<p><code>'+w+'</code>　'+g+'</p>').join('')+'<div class="note">'+ans+'</div>').join('')+'<p>For sound samples, step-by-step writing, the map and 216 practice items open start.html. In the main reader try the two Who sings? scenes and The same voice.</p></article>'
+ document.querySelector('.paper').innerHTML=html
+}
+jump(0);paper()
+</script></html>

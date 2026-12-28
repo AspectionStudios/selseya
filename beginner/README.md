@@ -22,6 +22,10 @@ Try a few **Practice** items after each session. The 216 items combine 12 guest 
 
 **Writing** follows the manuscript skeletons in [strokes.txt](../script/strokes.txt). The stroke sequence is a suggested practice order. **Listen** gives 12 single words and the 18 voice joins. The synthetic clips use eSpeak NG with approximated vowels and stress. Use the printed IPA for reference. They are teaching aids, with no claim of native-speaker validation.
 
+## Speak a new line
+
+[**Selseya Speak**](../tts/README.md) can synthesize a phrase you write. Hear the [Fenrir](../tts/am_fenrir.wav) and [Heart](../tts/af_heart.wav) samples. Each reads the name, “I see a friend,” the three upper-right routes and the two singer replies. Compare the length of the z in the final pair.
+
 ## Continue in the full language
 
 Open the main [offline reader](../reader.html) to edit sentences. Start with *Who sings? · friend* and *Who sings? · child*. Compare Everyday and Distinct. Read [the quadrant plates](../manuscript/quadrants.pdf) for orbit and interruption, then [the paired roots](../manuscript/joins.pdf) to compare all three hands. The [grammar](../grammar.md) explains where the examples come from.

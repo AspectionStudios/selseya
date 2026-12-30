@@ -1,0 +1,193 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selseya · Voice Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf5ea;color:#173639;font:17px/1.5 system-ui}main,.brand{width:min(92%,840px);margin:auto}header{background:#103d40;color:#fff6df;padding:18px 0}.brand,.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.brand{justify-content:space-between;font:30px Georgia}.brand span,small{color:#97512f;font:600 12px system-ui;letter-spacing:1.5px;text-transform:uppercase}.brand span{color:#f1d29d}h1{font:normal clamp(34px,6vw,53px)/1.1 Georgia;margin:26px 0 10px}section,article{background:#fffdf7;border:1px solid #ded1b6;padding:18px;border-radius:13px;margin:18px 0}textarea,select,button,a{color:#124d4b;border:1px solid #94aaa4;border-radius:8px;background:#fffdf7;font:inherit;font-size:15px;padding:10px}button,a,select{cursor:pointer}button:hover,a:hover{background:#e1eee6}a{text-decoration:none}button:disabled{opacity:.56;cursor:wait}textarea{width:100%;min-height:146px;font:18px/1.6 monospace;margin:10px 0}label{flex:1;font-size:13px;min-width:125px}select{display:block;width:100%;margin:5px 0}#go{background:#155854;color:white;padding:12px 26px}#status,.hint,details{font-size:14px;color:#536666}#status{margin:8px 0 0}audio{width:100%;position:sticky;top:8px;z-index:2}p{margin:8px 0}svg{display:block;width:100%;height:auto;max-height:225px}code{font-size:16px;overflow-wrap:anywhere}.ipa{font:22px/1.5 'DejaVu Sans',sans-serif;color:#1b625d;overflow-wrap:anywhere}summary{cursor:pointer}footer{padding:16px 0 35px;border-top:1px solid #cfc6ae}#examples button{padding:7px 11px}.playing{border-color:#26796b;box-shadow:0 0 0 2px #26796b}.error{color:#a22f1d!important}
+#saved{border-left:4px solid #b56840;padding:12px 16px;background:#f8f0e3;margin:0 0 14px}
+#saved p,#current{font-size:14px;overflow-wrap:anywhere}#saved audio{position:static}#saved summary{font-size:14px}
+#saved pre{font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}mark{color:#103d40;background:#f2dbac;border-radius:4px;padding:2px}
+.pause{color:#a55530;font-weight:700}article code{line-height:1.9}#results .hint{margin-bottom:12px}
+#presets button{padding:6px 12px}#presets{margin:6px 0 16px}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #b56840}
+</style>
+<header><div class="brand">Selseya<span>Flow 8　/　Offline</span></div></header>
+<main><h1>Voice Studio</h1>
+<p>Write in Selseya. Start lines with <b>A:</b> and <b>B:</b> for two speakers. Follow the signs from right to left.</p>
+<section><small>Try a reading</small><div class="bar" id="examples" style="margin-top:10px"></div>
+<textarea id="text" aria-label="Selseya text" spellcheck="false" maxlength="900">Selseya. Mi{H02:L} nar shen{H02:R}.</textarea>
+<small>Direct the current line</small>
+<div class="bar" id="notes" style="margin:8px 0 15px"></div>
+
+<small>Cast the scene</small>
+<div class="bar" id="presets"></div>
+<div class="bar"><label>Speaker A<select id="voice"><option value="am_fenrir">Fenrir</option><option value="af_heart">Heart</option></select></label>
+<label>A · Delivery<select id="delivery"><option value="warm">Warm</option><option value="bright">Lively</option><option value="classic">Flow 4</option></select></label><label>B · Delivery<select id="reply"><option value="same">Match A</option><option value="warm">Warm</option><option value="bright">Lively</option><option value="classic">Flow 4</option></select></label></div>
+<div class="bar"><label>Reading<select id="register"><option value="distinct">Distinct</option><option value="everyday">Everyday</option></select></label>
+<label>Tempo<select id="speed"><option value=".7">Study</option><option selected value=".85">Natural</option><option value=".97">Brisk</option></select></label><label>Expression<select id="depth"><option value=".55">Subtle</option><option selected value="1">Balanced</option><option value="1.45">Animated</option></select></label></div>
+<div class="bar" style="margin-top:13px"><button id="go" disabled>Speak</button><button id="stop" hidden>Cancel</button><button hidden id="pin">Keep take</button><a id="save" download="Selseya.wav" hidden>Save WAV</a><a id="nlp" download="Selseya.json" hidden>Save NLP data</a></div>
+<p id="status" role="status">Loading local files…</p></section>
+<section hidden id="saved"><small>Kept take</small>
+<p id="keptSettings"></p><audio controls id="ref" aria-label="Kept take"></audio>
+<details><summary>Show the kept script</summary><pre id="keptText"></pre></details>
+<div class="bar"><button id="restore">Restore settings and script</button><a id="downloadRef" download="Selseya-kept.wav">Save kept WAV</a><button id="discard">Discard</button></div></section>
+<p id="current" hidden></p>
+<audio controls hidden id="player" aria-label="Current take"></audio><div id="results"></div>
+<footer><details open><summary>Reading notes</summary>
+<p>Use <b>Keep take</b> before changing a performance. Only one comparison is held in this tab and it disappears on reload. Playback of either take pauses the other.</p>
+<p>In the reading guide, <mark>gold</mark> marks the planned focus. A <b class="pause">‖</b> marks a suggested breathing point. Both are performance choices, separate from the native signs.</p><p>Try <b>A quiet yes</b> with Heart as speaker A, Warm for A and Lively for B. Click inside a line and choose a direction above. Bracketed directions are silent. Choose Clear note to restore the speaker’s delivery.</p><p>Try <b>When the sound fades</b> with Heart as speaker A, Warm for A and Lively for B. Listen for the pause before <i>Nei</i>. Choose Flow 4 for the earlier delivery.</p><p><b>Six endings</b> reads the same name as a statement (.), disclosure (‽), lament (…), command (!), question (?) and ritual seal (†).</p><p>In <b>Who sings?</b> the first reply reaches for the change root and the second reaches for the place. Distinct holds the second z longer. Everyday allows both to sound alike.</p>
+<p><b>One corner</b> plays a direct join, up then right, and right then up. The corner stays the same. Listen to where w falls.</p>
+<p><b>Save NLP data</b> includes the canonical reading, approximate performance pronunciation and phrase times in seconds. The reading comes from your script. No microphone or speech recognition is involved.</p><p>Use a full stop or comma for a pause. This tool reads aloud without checking sentence grammar. Unknown spellings can receive a regular pronunciation. The ten original spoken cues have approximate performance readings. Use the IPA as a guide. The voices may color vowels and consonants differently.</p></details>
+<p class="hint">Offline · 24 kHz mono · Selseya rules and modified Kokoro 82M · Synthetic audio</p></footer></main>
+<script>
+const $=id=>document.getElementById(id),files={}
+function loadPart(k,b){
+ let data=new Uint8Array(Math.floor(b.length*3/4)),j=0
+ for(let i=0;i<b.length;i+=65536){let t=atob(b.slice(i,i+65536));for(let q=0;q<t.length;q++)data[j++]=t.charCodeAt(q)}
+ files[k]=data.subarray(0,j)
+}
+function msg(s,error=false){$('status').textContent=s;$('status').className=error?'error':''}
+let ready=false,busy=false,parts=[],blocks=[],url
+const player=$('player'),ref=$('ref')
+const fields=['voice','delivery','reply','register','speed','depth']
+let kept=null
+function settings(){
+ return Object.fromEntries(fields.map(k=>[k,$(k).value]))
+}
+function describe(){
+ const value=k=>$(k).selectedOptions[0].textContent
+ const a=value('voice'),b=a==='Heart'?'Fenrir':'Heart'
+ return a+' · '+value('delivery')+'  /  '+b+' · '+($('reply').value==='same'?value('delivery'):value('reply'))+'  —  '+['register','speed','depth'].map(value).join(' · ')
+}
+for(const [name,voice,a,b] of [['Quiet exchange','af_heart','warm','same'],['Contrasting voices','af_heart','warm','bright'],['Trade places','am_fenrir','bright','warm']]){
+ const button=document.createElement('button')
+ button.textContent=name
+ button.onclick=()=>{reset();$('voice').value=voice;$('delivery').value=a;$('reply').value=b}
+ $('presets').append(button)
+}
+function discard(){
+ ref.pause();ref.removeAttribute('src');ref.load()
+ if(kept)URL.revokeObjectURL(kept.url)
+ kept=null;$('saved').hidden=true;$('pin').textContent='Keep take'
+ $('keptSettings').textContent='';$('keptText').textContent='';$('downloadRef').removeAttribute('href')
+}
+$('discard').onclick=discard
+$('pin').onclick=()=>{
+ discard()
+ kept={url:wav(),text:$('text').value,settings:settings()}
+ ref.src=kept.url;$('downloadRef').href=kept.url
+ $('keptSettings').textContent=describe();$('keptText').textContent=kept.text
+ $('saved').hidden=false;$('pin').textContent='Replace kept take'
+}
+$('restore').onclick=()=>{
+ reset();$('text').value=kept.text
+ for(const k of fields)$(k).value=kept.settings[k]
+ msg('Restored. Press Speak to make another take.')
+}
+ref.onplay=()=>player.pause()
+player.onplay=()=>ref.pause()
+function reset(){
+ if($('nlp').hasAttribute('href'))URL.revokeObjectURL($('nlp').href)
+ $('nlp').hidden=true;$('nlp').removeAttribute('href')
+ $('pin').hidden=true;$('current').hidden=true
+ if(window.stopClip)window.stopClip()
+ player.pause();player.hidden=true;player.removeAttribute('src');$('save').hidden=true
+ if(url)URL.revokeObjectURL(url)
+ $('results').replaceChildren();parts=[];blocks=[]
+ if(ready)msg('Ready to speak.')
+}
+for(let [name,text] of Object.entries({"Short and long z":"Ehi{R08:L} yer. Ehi{U02:L} yer.","Marked question":"rima{H02:R} ne beru{R01:U} lena{H02:L}?","When the fever broke": "A: Mey{H02:L} ettu sum?\nB: Na{H02:L} sum en posh.\nA: Rak{H02:L} yal runa{H02:R}?\nB: Bana{H02:L}.\nA: Runa{H02:L} ettu sul?\nB: Runa{H02:L} sul oren.\nB: Mey{H02:L} sir.\nB: Na{H02:L} din tew{H02:R}.\nA: Ti{H02:L} ettu dunel?\nB: Mi{H02:L} dunel.", "Ten cues": "Waggamashami ettu hoyoyin thiel nekū mãt lous asnakazé lambu mazkad.", "On the steps": "A: Sah?\nB: Sah.\nA: Wun lawo!\nB: Wim lawo!","A quiet yes":"A: [hesitant] Mi{H02:L} weel{R21:U@2} nol{H02:R}.\nB: [urgent] Ti{H02:L} reelu{R17:UL@2} shen{H02:R}?\nA: [relieved] Nei.\nA: [gentle] Seela{H02:L} seeli{R22:D}.\n","Four readings":"A: [hesitant] Mi{H02:L} nar shen{H02:R}.\nA: [urgent] Mi{H02:L} nar shen{H02:R}.\nA: [relieved] Mi{H02:L} nar shen{H02:R}.\nA: [gentle] Mi{H02:L} nar shen{H02:R}.\n",'When the sound fades':"A: Mi{H02:L} weel{R21:U@2} nol{H02:R}.\nB: Ti{H02:L} reelu{R17:UL@2} shen{H02:R}?\nA: Nei.\nA: Seela{H02:L} seeli{R22:D}.",'In the doorway':"A: Mi{H02:L} ler{R21:L} nol{H02:R}.\nB: Ti{H02:L} ne ler{R21:R} nol{H02:R}.\nA: Mi{H02:L} ler{R21:O} nol{H02:R}.\nB: Ti{H02:L} ler{R21:C} nol{H02:R}?\nA: Nei.",'Keep her voice':"A: Nek\u016b m\u00e3t lous.\nA: M\u00e3t melu{R21:UL}.\nB: Teluye mi{H02:L} melu{R21:UL} shen{H02:R}.",'Six endings':'Selseya. Selseya‽ Selseya… Selseya! Selseya? Selseya†','Rapid replies':'A: Nei?\nB: Nei.\nA: Nei?\nB: Nei.','Reopening':'lambu mazkad asnakazé nekū mãt lous thiel ettu hoyoyin waggamashami.','A correction':"A: Mi{H02:L} melu{U02:UL} shen{H02:R}.\nB: Asnakaz\u00e9 mey{H02:L}?\nA: Nei.\nA: Naye mey{H02:L} melu{U02:UR} shen{H02:R}.",'The return':"A: Waggamashami ettu hoyoyin.\nB: Hoyoyin ettu waggamashami?\nA: Lambu mazkad.\nB: Thiel nek\u016b m\u00e3t lous.\nB: M\u00e3t shen{H02:R}.\nA: Teluye ti{H02:L} melu shen{H02:R}.\nA: Mi{H02:L} rek ga neth.\nA: Mi{H02:L} relu en neth.\nA: Mi{H02:L} tori{Q02:UR}.\nB: Ti{H02:L} mas.",'The name':'Selseya.','Greeting':'Hoyoyin.','I see a friend':'Mi{H02:L} nar shen{H02:R}.','One corner':'melu{R21:UR}. melu{R21:U>R}. melu{R21:R>U}.','An orbit':'Mi{H02:L} rimu~goU~turn~bendDL~orbit~leapL~resume.'})){
+ let b=document.createElement('button');b.textContent=name;b.onclick=()=>{reset();$('text').value=text};$('examples').append(b)
+}
+for(const note of ['Hesitant','Urgent','Relieved','Gentle','Clear note']){
+ const btn=document.createElement('button')
+ btn.textContent=note
+ btn.onclick=()=>{
+  const t=$('text'),src=t.value,pos=t.selectionStart
+  const i=src.slice(0,pos).lastIndexOf('\n')+1,j=src.indexOf('\n',pos)
+  const line=src.slice(i,j<0?src.length:j)
+  const tag=line.match(/^\s*(?:[AB]:\s*)?/)[0]
+  const body=line.slice(tag.length).replace(/^\[[^\]]+\]\s*/,'')
+  const cue=note==='Clear note'?'':'['+note.toLowerCase()+'] '
+  const replacement=tag+cue+body
+  if(src.length+replacement.length-line.length>900){msg('This note would exceed 900 characters.',true);return}
+  reset();t.setRangeText(replacement,i,i+line.length,'end');t.focus()
+ }
+ $('notes').append(btn)
+}
+for(let e of document.querySelectorAll('textarea,select'))e.oninput=reset
+function lock(b){busy=b;$('stop').hidden=!b;for(let e of document.querySelectorAll('button,textarea,select'))e.disabled=b&&e.id!=='stop';$('go').disabled=b||!ready}
+function wav(){
+ let size=blocks.reduce((n,b)=>n+b.length,0),buffer=new ArrayBuffer(44+size*2),d=new DataView(buffer)
+ function put(i,t){for(let c of t)d.setUint8(i++,c.charCodeAt(0))}
+ put(0,'RIFF');d.setUint32(4,36+size*2,true);put(8,'WAVEfmt ');d.setUint32(16,16,true)
+ d.setUint16(20,1,true);d.setUint16(22,1,true);d.setUint32(24,24000,true);d.setUint32(28,48000,true)
+ d.setUint16(32,2,true);d.setUint16(34,16,true);put(36,'data');d.setUint32(40,size*2,true)
+ let peak=.01,i=44
+ for(let b of blocks)for(let x of b)peak=Math.max(peak,Math.abs(x))
+ for(let b of blocks)for(let x of b){d.setInt16(i,x*30000/peak,true);i+=2}
+ return URL.createObjectURL(new Blob([buffer],{type:'audio/wav'}))
+}
+function display(p,i){
+ let a=document.createElement('article')
+ a.innerHTML='<small>'+p.speaker+(p.intent?' · '+p.intent:'')+' · Phrase '+(i+1)+'</small>'+p.ink+'<code></code><p class="ipa"></p><p class="hint"></p>'
+ const code=a.querySelector('code')
+ p.text.split(/\s+/).forEach((w,j)=>{
+   if(j)code.append(' ')
+   if(j===p.focus){
+      let m=document.createElement('mark');m.textContent=w;code.append(m)
+   }else code.append(w)
+   if(p.breaks.includes(j)){
+      let sep=document.createElement('span');sep.className='pause';sep.textContent=' ‖';sep.title='Breath group';code.append(sep)
+   }
+ })
+ a.querySelector('small').textContent+=' · '+p.actor
+ a.querySelector('.ipa').textContent=p.ipa
+ a.querySelector('.hint').textContent=p.cues.map(x=>x[1]).join(' · ')+(p.hold.length?'   Hold the marked z.':'')
+ $('results').append(a)
+}
+player.onpause=()=>document.querySelectorAll('.playing').forEach(a=>a.classList.remove('playing'))
+player.ontimeupdate=()=>document.querySelectorAll('article').forEach((a,i)=>a.classList.toggle('playing',!player.paused && player.currentTime>=parts[i]?.start && player.currentTime<parts[i]?.end))
+let worker,workerURL,cutTimer
+function init(){
+ ready=false;lock(false)
+ clearInterval(cutTimer)
+ if(!files.engine||!files.model)throw Error('Extract the whole folder before opening Speak.html.')
+ workerURL??=URL.createObjectURL(new Blob([files.engine],{type:'text/javascript'}))
+ worker=new Worker(workerURL)
+ $('stop').onclick=()=>{
+   worker.terminate();reset();init();msg('Cancelled. Reloading the local engine…')
+ }
+ worker.onerror=e=>{msg('Voice engine error. '+e.message,true);lock(false)}
+ worker.onmessage=({data:d})=>{
+  if(d.error){reset();msg(d.error,true);lock(false);return}
+  if(d.ready){ready=true;msg('Ready to speak.');lock(false)}
+  if(d.status)msg(d.status)
+  if(d.parts){parts=d.parts;parts.forEach(display)}
+  if(d.pcm){
+   if(d.gap)blocks.push(new Float32Array(d.gap*24))
+   const base=blocks.reduce((n,b)=>n+b.length,0)
+   for(let j=1;j<d.cuts.length;j++){
+    let p=parts[d.i+j-1]
+    p.start=(base+d.cuts[j-1])/24000;p.end=(base+d.cuts[j])/24000
+   }
+   blocks.push(d.pcm)
+  }
+  if(d.done){
+   $('pin').hidden=false;$('current').hidden=false;$('current').textContent='Current take · '+describe()
+   const phrases=parts.map(({speaker,text,reading,ipa,intent,start,end})=>({speaker,text,reading,performance:ipa,intent,start,end}))
+   $('nlp').href=URL.createObjectURL(new Blob([JSON.stringify({register:$('register').value,phrases},null,2)],{type:'application/json'}))
+   $('nlp').hidden=false
+   url=wav();player.src=url;player.hidden=false;$('save').href=url;$('save').hidden=false
+   msg('Ready · '+parts.length+' phrase'+(parts.length===1?'':'s'));lock(false)
+   document.querySelectorAll('article').forEach((el,i)=>{
+    let b=document.createElement('button');b.textContent='Replay this phrase';b.onclick=()=>{player.currentTime=parts[i].start;until=parts[i].end;player.play()};el.append(b)
+   })
+   player.play().catch(()=>msg('Press play to hear the reading.'))
+  }
+ }
+ let until=Infinity;window.stopClip=()=>{until=Infinity}
+ cutTimer=setInterval(()=>{if(!player.paused&&player.currentTime>=until){player.pause();until=Infinity}},15)
+ $('go').onclick=()=>{if(!ready||busy)return;reset();until=Infinity;lock(true);msg('Reading the signs…');worker.postMessage({text:$('text').value,delivery:$('delivery').value,reply:$('reply').value,clear:$('register').value==='distinct',depth:+$('depth').value,speed:+$('speed').value,voice:$('voice').value})}
+ msg('Loading Selseya…');worker.postMessage({files})
+}
+</script>
+<!--parts-->
+<script>try{init()}catch(e){msg(e.message,true)}</script></html>

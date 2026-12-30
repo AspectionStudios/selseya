@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selseya · Speak</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf5ea;color:#173639;font:17px/1.5 system-ui}main,.brand{width:min(92%,840px);margin:auto}header{background:#103d40;color:#fff6df;padding:18px 0}.brand,.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.brand{justify-content:space-between;font:30px Georgia}.brand span,small{color:#97512f;font:600 12px system-ui;letter-spacing:1.5px;text-transform:uppercase}.brand span{color:#f1d29d}h1{font:normal clamp(34px,6vw,53px)/1.1 Georgia;margin:26px 0 10px}section,article{background:#fffdf7;border:1px solid #ded1b6;padding:18px;border-radius:13px;margin:18px 0}textarea,select,button,a{color:#124d4b;border:1px solid #94aaa4;border-radius:8px;background:#fffdf7;font:inherit;font-size:15px;padding:10px}button,a,select{cursor:pointer}button:hover,a:hover{background:#e1eee6}a{text-decoration:none}button:disabled{opacity:.56;cursor:wait}textarea{width:100%;min-height:106px;font:18px/1.6 monospace;margin:10px 0}label{flex:1;font-size:13px;min-width:125px}select{display:block;width:100%;margin:5px 0}#go{background:#155854;color:white;padding:12px 26px}#status,.hint,details{font-size:14px;color:#536666}#status{margin:8px 0 0}audio{width:100%}p{margin:8px 0}svg{display:block;width:100%;height:auto;max-height:225px}code{font-size:16px;overflow-wrap:anywhere}.ipa{font:22px/1.5 'DejaVu Sans',sans-serif;color:#1b625d;overflow-wrap:anywhere}summary{cursor:pointer}footer{padding:16px 0 35px;border-top:1px solid #cfc6ae}#examples button{padding:7px 11px}.playing{border-color:#26796b;box-shadow:0 0 0 2px #26796b}.error{color:#a22f1d!important}
+</style>
+<header><div class="brand">Selseya<span>First voices　/　Speech</span></div></header>
+<main><h1>Give the signs a voice</h1>
+<p>Type a word or a line of Selseya. Choose a reading and follow the script from right to left.</p>
+<section><small>Try a reading</small><div class="bar" id="examples" style="margin-top:10px"></div>
+<textarea id="text" aria-label="Selseya text" spellcheck="false" maxlength="900">Selseya. Mi{H02:L} nar shen{H02:R}.</textarea>
+<div class="bar"><label>Voice<select id="voice"><option value="am_fenrir">Fenrir</option><option value="af_heart">Heart</option></select></label>
+<label>Reading<select id="register"><option value="distinct">Distinct</option><option value="everyday">Everyday</option></select></label>
+<label>Tempo<select id="speed"><option value=".7">Study</option><option selected value=".89">Measured</option><option value="1.05">Flowing</option></select></label></div>
+<div class="bar" style="margin-top:13px"><button id="go" disabled>Speak</button><a id="save" download="Selseya.wav" hidden>Save WAV</a></div>
+<p id="status" role="status">Loading local files…</p></section>
+<audio controls hidden id="player"></audio><div id="results"></div>
+<footer><details open><summary>Reading notes</summary>
+<p>In <b>Who sings?</b> the first reply reaches for the change root and the second reaches for the place. Distinct holds the second z longer. Everyday allows both to sound alike.</p>
+<p><b>One corner</b> plays a direct join, up then right, and right then up. The corner stays the same. Listen to where w falls.</p>
+<p>Use a full stop or comma for a pause. This tool reads aloud without checking sentence grammar. Unknown spellings can receive a regular pronunciation. The ten original spoken cues have approximate performance readings. Use the IPA as a guide. The voices may color vowels and consonants differently.</p></details>
+<p class="hint">Offline · 24 kHz mono · Selseya rules and modified Kokoro 82M · Synthetic audio</p></footer></main>
+<script>
+const $=id=>document.getElementById(id),files={}
+function loadPart(k,b){
+ let data=new Uint8Array(Math.floor(b.length*3/4)),j=0
+ for(let i=0;i<b.length;i+=65536){let t=atob(b.slice(i,i+65536));for(let q=0;q<t.length;q++)data[j++]=t.charCodeAt(q)}
+ files[k]=data.subarray(0,j)
+}
+function msg(s,error=false){$('status').textContent=s;$('status').className=error?'error':''}
+let ready=false,busy=false,parts=[],blocks=[],url
+const player=$('player')
+function reset(){
+ player.pause();player.hidden=true;player.removeAttribute('src');$('save').hidden=true
+ if(url)URL.revokeObjectURL(url)
+ $('results').replaceChildren();parts=[];blocks=[]
+ if(ready)msg('Ready to speak.')
+}
+for(let [name,text] of Object.entries({'The name':'Selseya.','Greeting':'Hoyoyin.','I see a friend':'Mi{H02:L} nar shen{H02:R}.','One corner':'melu{R21:UR}. melu{R21:U>R}. melu{R21:R>U}.','Who sings?':'Ehi{R08:L} yer. Ehi{U02:L} yer.','An orbit':'Mi{H02:L} rimu~goU~turn~bendDL~orbit~leapL~resume.'})){
+ let b=document.createElement('button');b.textContent=name;b.onclick=()=>{reset();$('text').value=text};$('examples').append(b)
+}
+for(let e of document.querySelectorAll('textarea,select'))e.oninput=reset
+function lock(b){busy=b;for(let e of document.querySelectorAll('button,textarea,select'))e.disabled=b;$('go').disabled=b||!ready}
+function wav(){
+ let size=blocks.reduce((n,b)=>n+b.length,0),buffer=new ArrayBuffer(44+size*2),d=new DataView(buffer)
+ function put(i,t){for(let c of t)d.setUint8(i++,c.charCodeAt(0))}
+ put(0,'RIFF');d.setUint32(4,36+size*2,true);put(8,'WAVEfmt ');d.setUint32(16,16,true)
+ d.setUint16(20,1,true);d.setUint16(22,1,true);d.setUint32(24,24000,true);d.setUint32(28,48000,true)
+ d.setUint16(32,2,true);d.setUint16(34,16,true);put(36,'data');d.setUint32(40,size*2,true)
+ let peak=.01,i=44
+ for(let b of blocks)for(let x of b)peak=Math.max(peak,Math.abs(x))
+ for(let b of blocks)for(let x of b){d.setInt16(i,x*30000/peak,true);i+=2}
+ return URL.createObjectURL(new Blob([buffer],{type:'audio/wav'}))
+}
+function display(p,i){
+ let a=document.createElement('article')
+ a.innerHTML='<small>Phrase '+(i+1)+'</small>'+p.ink+'<code></code><p class="ipa"></p><p class="hint"></p>'
+ a.querySelector('code').textContent=p.text
+ a.querySelector('.ipa').textContent=p.ipa
+ a.querySelector('.hint').textContent=p.cues.map(x=>x[1]).join(' · ')+(p.hold.length?'   Hold the marked z.':'')
+ $('results').append(a)
+}
+player.ontimeupdate=()=>document.querySelectorAll('article').forEach((a,i)=>a.classList.toggle('playing',!player.paused && player.currentTime>=parts[i]?.start && player.currentTime<parts[i]?.end))
+function init(){
+ if(!files.engine||!files.model)throw Error('Extract the whole folder before opening Speak.html.')
+ const worker=new Worker(URL.createObjectURL(new Blob([files.engine],{type:'text/javascript'})))
+ worker.onerror=e=>{msg('Voice engine error. '+e.message,true);lock(false)}
+ worker.onmessage=({data:d})=>{
+  if(d.error){msg(d.error,true);lock(false);return}
+  if(d.ready){ready=true;msg('Ready to speak.');lock(false)}
+  if(d.status)msg(d.status)
+  if(d.parts){parts=d.parts;parts.forEach(display)}
+  if(d.pcm){
+   let p=parts[d.i];p.start=blocks.reduce((n,b)=>n+b.length,0)/24000;p.end=p.start+d.pcm.length/24000
+   blocks.push(d.pcm,new Float32Array(p.model.endsWith(',')?2400:7200))
+  }
+  if(d.done){
+   url=wav();player.src=url;player.hidden=false;$('save').href=url;$('save').hidden=false
+   msg('Ready · '+parts.length+' phrase'+(parts.length===1?'':'s'));lock(false)
+   document.querySelectorAll('article').forEach((el,i)=>{
+    let b=document.createElement('button');b.textContent='Replay this phrase';b.onclick=()=>{player.currentTime=parts[i].start;until=parts[i].end;player.play()};el.append(b)
+   })
+   player.play().catch(()=>msg('Press play to hear the reading.'))
+  }
+ }
+ let until=Infinity
+ player.addEventListener('timeupdate',()=>{if(player.currentTime>=until){player.pause();until=Infinity}})
+ $('go').onclick=()=>{if(!ready||busy)return;reset();until=Infinity;lock(true);msg('Reading the signs…');worker.postMessage({text:$('text').value,clear:$('register').value==='distinct',speed:+$('speed').value,voice:$('voice').value})}
+ msg('Loading Selseya…');worker.postMessage({files},Object.values(files).map(x=>x.buffer))
+}
+</script>
+<!--parts-->
+<script>try{init()}catch(e){msg(e.message,true)}</script></html>

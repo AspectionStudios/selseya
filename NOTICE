@@ -1,0 +1,6 @@
+This reader embeds the unmodified pyodide 0.27.7 runtime files from the pyodide npm release.
+Pyodide contributors · https://github.com/pyodide/pyodide/tree/0.27.7 · Mozilla Public License 2.0
+Corresponding sources including build recipes and dependencies are available at that URL.
+CPython · Python Software Foundation · https://github.com/python/cpython/tree/3.12
+Emscripten · https://github.com/emscripten-core/emscripten · MIT and University of Illinois/NCSA licenses.
+Runtime licensing is separate from the language materials. The reader runs locally.

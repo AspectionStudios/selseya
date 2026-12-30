@@ -1,0 +1,14 @@
+{
+  "register": "distinct",
+  "phrases": [
+    {
+      "speaker": "A",
+      "text": "rima{H02:R} ne beru{R01:U} lena{H02:L}?",
+      "reading": "rɪˈmalɪ nɛj piˈbɛru lɛˈlɛna ?",
+      "performance": "rɪˈmalɪ nɛj piˈbɛru lɛˈlɛna",
+      "intent": "",
+      "start": 0,
+      "end": 2.395
+    }
+  ]
+}

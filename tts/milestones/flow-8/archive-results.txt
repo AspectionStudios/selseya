@@ -1,0 +1,5 @@
+distinct {'cases': 1500, 'matching_IPA': 1500, 'same_candidates': 1500, 'included': 1500, 'unique_correct': 1500}
+everyday {'cases': 1500, 'matching_IPA': 1500, 'same_candidates': 1500, 'included': 1500, 'unique_correct': 1483}
+holdout {'cases': 10000, 'matching_IPA': 10000, 'included': 10000, 'unique_correct': 10000}
+dialogue {'cases': 544, 'grammar_target': 544, 'tree_grammar': 544, 'Harbor': 544}
+scenes {'scenes': 143, 'turns': 543, 'question_slots': 21, 'phrases': 1100, 'cue_phrases': 200, 'same_parse': 1086}

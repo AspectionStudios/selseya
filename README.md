@@ -9,6 +9,12 @@ The name is a new compound. Write **Selseya** in English, enter **`Sel+seya`** i
 > `Mi{H02:L} halu sel+seya{H02:R}.`  
 > I speak Selseya.
 
+## Offline voice studio
+
+[Download Flow 8](https://github.com/AspectionStudios/selseya/releases/tag/flow-8) · [Studio guide](tts/studio/README.md) · [Test results](tts/milestones/flow-8/Results.md) · [Listen to Flow 7 and 8](tts/milestones/flow-8/Compare.wav)
+
+Extract the whole archive and open Speak.html. Select a scene and press Speak. Save NLP data exports the planned reading and timing alongside the WAV. The release includes both voices, local inference and offline verification scripts. The tag `flow-8` preserves this baseline as work continues on `voice-development`.
+
 ## Learn Selseya from the beginning
 
 [First voices](beginner/README.md) starts with two signs and builds toward a conversation. Follow eight lessons, trace all 48 signs, compare 18 ways to join two roots and practice with 30 synthetic sound clips.

@@ -1,0 +1,23 @@
+{
+  "register": "distinct",
+  "phrases": [
+    {
+      "speaker": "A",
+      "text": "Ehi{R08:L} yer.",
+      "reading": "zɛˈɛhɪ ˈjɛr .",
+      "performance": "zɛˈɛhɪ ˈjɛr",
+      "intent": "",
+      "start": 0,
+      "end": 1.32
+    },
+    {
+      "speaker": "A",
+      "text": "Ehi{U02:L} yer.",
+      "reading": "zːɛˈɛhɪ ˈjɛr .",
+      "performance": "zːɛˈɛhɪ ˈjɛr",
+      "intent": "",
+      "start": 1.471,
+      "end": 2.8329166666666667
+    }
+  ]
+}

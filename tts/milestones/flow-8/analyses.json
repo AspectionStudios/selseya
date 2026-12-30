@@ -1,0 +1,231 @@
+{
+  "web-Ten cues": [
+    {
+      "grammar": {
+        "force": "greet after return"
+      },
+      "text": "Waggamashami ettu hoyoyin thiel nekū mãt lous asnakazé lambu mazkad.",
+      "speaker": "A",
+      "matches": true,
+      "marked_analyses": []
+    }
+  ],
+  "final8-Marked question": [
+    {
+      "grammar": {
+        "force": "ask confirmation",
+        "event": {
+          "target": "rima",
+          "source": "lena",
+          "relation": "beru",
+          "frame": []
+        },
+        "negative": true,
+        "unknown": null
+      },
+      "text": "rima{H02:R} ne beru{R01:U} lena{H02:L}?",
+      "speaker": "A",
+      "matches": true,
+      "marked_analyses": [
+        {
+          "source": "lena",
+          "target": "rima",
+          "relation": "beru",
+          "sign": "R01",
+          "path": "U",
+          "negative": true,
+          "question": true,
+          "transcription": "rima{H02:R} ne beru{R01:U} lena{H02:L}?"
+        }
+      ]
+    }
+  ],
+  "final8-Short and long z": [
+    {
+      "grammar": {
+        "unresolved": "No surviving assertion at that place or with that root"
+      },
+      "text": "Ehi{R08:L} yer.",
+      "speaker": "A",
+      "matches": true,
+      "marked_analyses": []
+    },
+    {
+      "grammar": {
+        "unresolved": "No surviving assertion at that place or with that root"
+      },
+      "text": "Ehi{U02:L} yer.",
+      "speaker": "A",
+      "matches": true,
+      "marked_analyses": []
+    }
+  ],
+  "web-When the fever broke": [
+    {
+      "grammar": {
+        "force": "ask",
+        "event": {
+          "source": "mey",
+          "relation": "sum",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null
+      },
+      "text": "Mey{H02:L} ettu sum?",
+      "speaker": "A",
+      "matches": true,
+      "marked_analyses": []
+    },
+    {
+      "grammar": {
+        "force": "assert",
+        "event": {
+          "source": "na",
+          "relation": "sum",
+          "frame": [],
+          "adjuncts": {
+            "en": "posh"
+          }
+        },
+        "negative": false,
+        "unknown": null
+      },
+      "text": "Na{H02:L} sum en posh.",
+      "speaker": "B",
+      "matches": true,
+      "marked_analyses": []
+    },
+    {
+      "grammar": {
+        "force": "ask",
+        "event": {
+          "source": "rak",
+          "target": "runa",
+          "relation": "yal",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": "source"
+      },
+      "text": "Rak{H02:L} yal runa{H02:R}?",
+      "speaker": "A",
+      "matches": true,
+      "marked_analyses": []
+    },
+    {
+      "grammar": {
+        "force": "answer",
+        "event": {
+          "source": "bana",
+          "target": "runa",
+          "relation": "yal",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null
+      },
+      "text": "Bana{H02:L}.",
+      "speaker": "B",
+      "matches": true,
+      "marked_analyses": []
+    },
+    {
+      "grammar": {
+        "force": "ask",
+        "event": {
+          "source": "runa",
+          "relation": "sul",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null
+      },
+      "text": "Runa{H02:L} ettu sul?",
+      "speaker": "A",
+      "matches": true,
+      "marked_analyses": []
+    },
+    {
+      "grammar": {
+        "force": "assert",
+        "event": {
+          "source": "runa",
+          "relation": "sul",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null
+      },
+      "text": "Runa{H02:L} sul oren.",
+      "speaker": "B",
+      "matches": true,
+      "marked_analyses": []
+    },
+    {
+      "grammar": {
+        "force": "assert",
+        "event": {
+          "source": "mey",
+          "relation": "sir",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null
+      },
+      "text": "Mey{H02:L} sir.",
+      "speaker": "B",
+      "matches": true,
+      "marked_analyses": []
+    },
+    {
+      "grammar": {
+        "force": "assert",
+        "event": {
+          "source": "na",
+          "target": "tew",
+          "relation": "din",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null
+      },
+      "text": "Na{H02:L} din tew{H02:R}.",
+      "speaker": "B",
+      "matches": true,
+      "marked_analyses": []
+    },
+    {
+      "grammar": {
+        "force": "ask",
+        "event": {
+          "source": "B",
+          "relation": "dunel",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null
+      },
+      "text": "Ti{H02:L} ettu dunel?",
+      "speaker": "A",
+      "matches": true,
+      "marked_analyses": []
+    },
+    {
+      "grammar": {
+        "force": "assert",
+        "event": {
+          "source": "B",
+          "relation": "dunel",
+          "frame": []
+        },
+        "negative": false,
+        "unknown": null
+      },
+      "text": "Mi{H02:L} dunel.",
+      "speaker": "B",
+      "matches": true,
+      "marked_analyses": []
+    }
+  ]
+}

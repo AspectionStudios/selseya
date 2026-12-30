@@ -21,6 +21,7 @@ def plan(text,clear=True):
         if len(line)>40:raise ValueError('Put a pause after at most 40 words.')
         body=' '.join(line)
         ipa=connected(body,clear=clear).split()
+        reading=" ".join(ipa+[end] if end else ipa)
         expanded=[]
         for i,w in enumerate(line):
             if w.lower() in cues:
@@ -32,7 +33,7 @@ def plan(text,clear=True):
         held=re.sub('ˈ([ptkbdɡgθʃshzŻmlnrwj])',r'\1ˈ',ipa.replace('zː','Ż')).replace('ˌ','').replace('·','')
         hold=[i+1 for i,x in enumerate(held) if x=='Ż']
         assert all(model[i-1]=='z' for i in hold)
-        parts.append(dict(hold=hold,text=body+end,ipa=ipa,model=model,cues=expanded,ink=render_lines([body+end],'Manuscript',2100)))
+        parts.append(dict(reading=reading,hold=hold,text=body+end,ipa=ipa,model=model,cues=expanded,ink=render_lines([body+end],'Manuscript',2100)))
         line.clear()
     for w in tokenize(text):
         if w in PUNCTUATION:finish(w)

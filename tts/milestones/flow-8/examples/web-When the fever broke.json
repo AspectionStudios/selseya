@@ -1,0 +1,95 @@
+{
+  "register": "distinct",
+  "phrases": [
+    {
+      "speaker": "A",
+      "text": "Mey{H02:L} ettu sum?",
+      "reading": "lɛˈmɛjə AYE-TOO-TAH ˈsum ?",
+      "performance": "lɛˈmɛjə eɪˈtuta ˈsum",
+      "intent": "",
+      "start": 0,
+      "end": 1.785
+    },
+    {
+      "speaker": "B",
+      "text": "Na{H02:L} sum en posh.",
+      "reading": "ˈlona ˈsum ɛn ˈpoʃ .",
+      "performance": "ˈlona ˈsum ɛn ˈpoʃ",
+      "intent": "",
+      "start": 1.987,
+      "end": 3.767
+    },
+    {
+      "speaker": "A",
+      "text": "Rak{H02:L} yal runa{H02:R}?",
+      "reading": "ˈlorak ˈjal ruˈnalo ?",
+      "performance": "ˈlorak ˈjal ruˈnalo",
+      "intent": "",
+      "start": 4.004,
+      "end": 5.599
+    },
+    {
+      "speaker": "B",
+      "text": "Bana{H02:L}.",
+      "reading": "loˈbana .",
+      "performance": "loˈbana",
+      "intent": "",
+      "start": 5.758,
+      "end": 6.558
+    },
+    {
+      "speaker": "A",
+      "text": "Runa{H02:L} ettu sul?",
+      "reading": "luˈruna AYE-TOO-TAH ˈsul ?",
+      "performance": "luˈruna eɪˈtuta ˈsul",
+      "intent": "",
+      "start": 6.769,
+      "end": 8.369
+    },
+    {
+      "speaker": "B",
+      "text": "Runa{H02:L} sul oren.",
+      "reading": "luˈruna ˈsul ˈorɛn .",
+      "performance": "luˈruna ˈsul ˈorɛn",
+      "intent": "",
+      "start": 8.53,
+      "end": 10.4325
+    },
+    {
+      "speaker": "B",
+      "text": "Mey{H02:L} sir.",
+      "reading": "lɛˈmɛjə ˈsɪr .",
+      "performance": "lɛˈmɛjə ˈsɪr",
+      "intent": "",
+      "start": 10.4325,
+      "end": 11.8
+    },
+    {
+      "speaker": "B",
+      "text": "Na{H02:L} din tew{H02:R}.",
+      "reading": "ˈlona ˈdɪn tɛˈwəla .",
+      "performance": "ˈlona ˈdɪn tɛˈwəla",
+      "intent": "",
+      "start": 11.8,
+      "end": 13.36
+    },
+    {
+      "speaker": "A",
+      "text": "Ti{H02:L} ettu dunel?",
+      "reading": "ˈlitɪ AYE-TOO-TAH ˈdunɛl ?",
+      "performance": "ˈlitɪ eɪˈtuta ˈdunɛl",
+      "intent": "",
+      "start": 13.656,
+      "end": 15.386
+    },
+    {
+      "speaker": "B",
+      "text": "Mi{H02:L} dunel.",
+      "reading": "ˈlimɪ ˈdunɛl .",
+      "performance": "ˈlimɪ ˈdunɛl",
+      "intent": "",
+      "start": 15.566,
+      "end": 16.916
+    }
+  ]
+}
